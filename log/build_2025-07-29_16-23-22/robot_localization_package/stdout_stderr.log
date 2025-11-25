@@ -1,0 +1,12 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o[0m
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kvoid ParticleFilter::[01;32m[KresampleParticles[m[K(ResamplingAmount, ResamplingMethod)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1168:33:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static member function ‘[01m[Kvoid ParticleFilter::[01;32m[KreplaceWorstParticles_smart[m[K(double)[m[K’
+ 1168 | rstParticles_smart([01;31m[KreplaceWorstParticles_smart[m[K);
+      |                    [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:410:6:[m[K [01;36m[Knote: [m[Kdeclared here
+  410 | void [01;36m[KParticleFilter[m[K::replaceWorstParticles_smart(double percentage)
+      |      [01;36m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

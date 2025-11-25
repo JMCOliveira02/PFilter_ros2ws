@@ -1,0 +1,23 @@
+[1.531s] Invoking command in '/home/joao/ros2_ws/src/robot_pointnet': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_pointnet/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_pointnet build --build-base /home/joao/ros2_ws/build/robot_pointnet/build install --record /home/joao/ros2_ws/build/robot_pointnet/install.log --single-version-externally-managed install_data
+[1.880s] running egg_info
+[1.907s] writing ../../build/robot_pointnet/robot_pointnet.egg-info/PKG-INFO
+[1.907s] writing dependency_links to ../../build/robot_pointnet/robot_pointnet.egg-info/dependency_links.txt
+[1.908s] writing entry points to ../../build/robot_pointnet/robot_pointnet.egg-info/entry_points.txt
+[1.908s] writing requirements to ../../build/robot_pointnet/robot_pointnet.egg-info/requires.txt
+[1.908s] writing top-level names to ../../build/robot_pointnet/robot_pointnet.egg-info/top_level.txt
+[1.965s] reading manifest file '../../build/robot_pointnet/robot_pointnet.egg-info/SOURCES.txt'
+[1.966s] writing manifest file '../../build/robot_pointnet/robot_pointnet.egg-info/SOURCES.txt'
+[1.966s] running build
+[1.966s] running build_py
+[1.967s] running install
+[1.973s] running install_lib
+[2.001s] running install_data
+[2.001s] running install_egg_info
+[2.032s] removing '/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet-0.0.0-py3.12.egg-info' (and everything under it)
+[2.032s] Copying ../../build/robot_pointnet/robot_pointnet.egg-info to /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet-0.0.0-py3.12.egg-info
+[2.033s] running install_scripts
+[2.227s] Installing dataset_maker script to /home/joao/ros2_ws/install/robot_pointnet/lib/robot_pointnet
+[2.227s] Installing fake_segmentator script to /home/joao/ros2_ws/install/robot_pointnet/lib/robot_pointnet
+[2.228s] Installing pointnet_segmentator script to /home/joao/ros2_ws/install/robot_pointnet/lib/robot_pointnet
+[2.228s] writing list of installed files to '/home/joao/ros2_ws/build/robot_pointnet/install.log'
+[2.281s] Invoked command in '/home/joao/ros2_ws/src/robot_pointnet' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_pointnet/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_pointnet build --build-base /home/joao/ros2_ws/build/robot_pointnet/build install --record /home/joao/ros2_ws/build/robot_pointnet/install.log --single-version-externally-managed install_data

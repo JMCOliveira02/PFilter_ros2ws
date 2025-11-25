@@ -1,0 +1,211 @@
+[0.000000] (-) TimerEvent: {}
+[0.000690] (-) JobUnselected: {'identifier': 'feature_amcl'}
+[0.000729] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.000755] (-) JobUnselected: {'identifier': 'robot_feature_detector'}
+[0.000775] (-) JobUnselected: {'identifier': 'robot_msgs'}
+[0.000794] (-) JobUnselected: {'identifier': 'robot_pointnet'}
+[0.000813] (-) JobUnselected: {'identifier': 'robot_waypoint_follower'}
+[0.000832] (-) JobUnselected: {'identifier': 'robot_worlds'}
+[0.000854] (robot_localization_package) JobQueued: {'identifier': 'robot_localization_package', 'dependencies': OrderedDict({'robot_msgs': '/home/joao/ros2_ws/install/robot_msgs'})}
+[0.000884] (robot_localization_package) JobStarted: {'identifier': 'robot_localization_package'}
+[0.014062] (robot_localization_package) JobProgress: {'identifier': 'robot_localization_package', 'progress': 'cmake'}
+[0.014982] (robot_localization_package) JobProgress: {'identifier': 'robot_localization_package', 'progress': 'build'}
+[0.015748] (robot_localization_package) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/joao/ros2_ws/build/robot_localization_package', '--', '-j16', '-l16'], 'cwd': '/home/joao/ros2_ws/build/robot_localization_package', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/5061-7-joao-IdeaPad-3-15ALC6_TIME29769480', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'joao', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/joao', 'OLDPWD': '/home/joao/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '4729', 'SYSTEMD_EXEC_PID': '5061', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2173948', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/joao/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'joao', 'JOURNAL_STREAM': '9:41078', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'joao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/joao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/joao/dev/android-studio-2025.1.1.13-linux/android-studio/bin', 'SESSION_MANAGER': 'local/joao-IdeaPad-3-15ALC6:@/tmp/.ICE-unix/5011,unix/joao-IdeaPad-3-15ALC6:/tmp/.ICE-unix/5011', 'INVOCATION_ID': '0e6a051f26ca493480cabfb8297dc7b1', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.EMV392', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/mcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:88d363eb-ea1a-4ef2-a09d-1aff4ba64786', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'WEBOTS_HOME': '/usr/local/webots', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/joao/ros2_ws/build/robot_localization_package', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/joao/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy'}), 'shell': False}
+[0.099816] (-) TimerEvent: {}
+[0.105443] (robot_localization_package) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o\x1b[0m\n'}
+[0.199972] (-) TimerEvent: {}
+[0.300357] (-) TimerEvent: {}
+[0.400731] (-) TimerEvent: {}
+[0.501152] (-) TimerEvent: {}
+[0.601785] (-) TimerEvent: {}
+[0.702206] (-) TimerEvent: {}
+[0.802624] (-) TimerEvent: {}
+[0.903089] (-) TimerEvent: {}
+[1.003508] (-) TimerEvent: {}
+[1.103957] (-) TimerEvent: {}
+[1.204349] (-) TimerEvent: {}
+[1.304746] (-) TimerEvent: {}
+[1.405151] (-) TimerEvent: {}
+[1.505557] (-) TimerEvent: {}
+[1.605994] (-) TimerEvent: {}
+[1.706426] (-) TimerEvent: {}
+[1.806875] (-) TimerEvent: {}
+[1.907291] (-) TimerEvent: {}
+[2.007745] (-) TimerEvent: {}
+[2.108153] (-) TimerEvent: {}
+[2.208570] (-) TimerEvent: {}
+[2.309013] (-) TimerEvent: {}
+[2.409415] (-) TimerEvent: {}
+[2.509822] (-) TimerEvent: {}
+[2.610230] (-) TimerEvent: {}
+[2.710633] (-) TimerEvent: {}
+[2.811072] (-) TimerEvent: {}
+[2.911462] (-) TimerEvent: {}
+[3.011825] (-) TimerEvent: {}
+[3.112238] (-) TimerEvent: {}
+[3.212685] (-) TimerEvent: {}
+[3.313101] (-) TimerEvent: {}
+[3.413505] (-) TimerEvent: {}
+[3.513946] (-) TimerEvent: {}
+[3.614367] (-) TimerEvent: {}
+[3.714776] (-) TimerEvent: {}
+[3.815175] (-) TimerEvent: {}
+[3.915590] (-) TimerEvent: {}
+[4.016034] (-) TimerEvent: {}
+[4.116438] (-) TimerEvent: {}
+[4.216815] (-) TimerEvent: {}
+[4.317226] (-) TimerEvent: {}
+[4.417622] (-) TimerEvent: {}
+[4.518060] (-) TimerEvent: {}
+[4.618446] (-) TimerEvent: {}
+[4.718786] (-) TimerEvent: {}
+[4.819201] (-) TimerEvent: {}
+[4.919630] (-) TimerEvent: {}
+[5.020301] (-) TimerEvent: {}
+[5.120749] (-) TimerEvent: {}
+[5.221157] (-) TimerEvent: {}
+[5.321551] (-) TimerEvent: {}
+[5.421988] (-) TimerEvent: {}
+[5.522440] (-) TimerEvent: {}
+[5.622837] (-) TimerEvent: {}
+[5.723251] (-) TimerEvent: {}
+[5.823695] (-) TimerEvent: {}
+[5.924089] (-) TimerEvent: {}
+[6.024490] (-) TimerEvent: {}
+[6.124914] (-) TimerEvent: {}
+[6.225332] (-) TimerEvent: {}
+[6.325745] (-) TimerEvent: {}
+[6.426152] (-) TimerEvent: {}
+[6.526555] (-) TimerEvent: {}
+[6.627009] (-) TimerEvent: {}
+[6.727436] (-) TimerEvent: {}
+[6.827867] (-) TimerEvent: {}
+[6.928267] (-) TimerEvent: {}
+[7.028721] (-) TimerEvent: {}
+[7.129086] (-) TimerEvent: {}
+[7.229426] (-) TimerEvent: {}
+[7.329830] (-) TimerEvent: {}
+[7.430254] (-) TimerEvent: {}
+[7.530667] (-) TimerEvent: {}
+[7.631035] (-) TimerEvent: {}
+[7.731455] (-) TimerEvent: {}
+[7.831991] (-) TimerEvent: {}
+[7.932379] (-) TimerEvent: {}
+[8.032808] (-) TimerEvent: {}
+[8.133231] (-) TimerEvent: {}
+[8.233692] (-) TimerEvent: {}
+[8.334063] (-) TimerEvent: {}
+[8.434456] (-) TimerEvent: {}
+[8.535020] (-) TimerEvent: {}
+[8.635423] (-) TimerEvent: {}
+[8.735806] (-) TimerEvent: {}
+[8.836211] (-) TimerEvent: {}
+[8.936597] (-) TimerEvent: {}
+[9.037177] (-) TimerEvent: {}
+[9.137593] (-) TimerEvent: {}
+[9.238026] (-) TimerEvent: {}
+[9.338421] (-) TimerEvent: {}
+[9.438821] (-) TimerEvent: {}
+[9.539230] (-) TimerEvent: {}
+[9.639621] (-) TimerEvent: {}
+[9.740044] (-) TimerEvent: {}
+[9.840433] (-) TimerEvent: {}
+[9.940835] (-) TimerEvent: {}
+[10.041229] (-) TimerEvent: {}
+[10.141641] (-) TimerEvent: {}
+[10.242076] (-) TimerEvent: {}
+[10.342473] (-) TimerEvent: {}
+[10.442882] (-) TimerEvent: {}
+[10.543281] (-) TimerEvent: {}
+[10.643729] (-) TimerEvent: {}
+[10.744136] (-) TimerEvent: {}
+[10.844549] (-) TimerEvent: {}
+[10.944990] (-) TimerEvent: {}
+[11.045401] (-) TimerEvent: {}
+[11.145807] (-) TimerEvent: {}
+[11.246221] (-) TimerEvent: {}
+[11.346624] (-) TimerEvent: {}
+[11.447065] (-) TimerEvent: {}
+[11.547466] (-) TimerEvent: {}
+[11.647865] (-) TimerEvent: {}
+[11.748255] (-) TimerEvent: {}
+[11.848696] (-) TimerEvent: {}
+[11.949106] (-) TimerEvent: {}
+[12.049501] (-) TimerEvent: {}
+[12.149935] (-) TimerEvent: {}
+[12.250316] (-) TimerEvent: {}
+[12.350761] (-) TimerEvent: {}
+[12.451158] (-) TimerEvent: {}
+[12.551542] (-) TimerEvent: {}
+[12.651976] (-) TimerEvent: {}
+[12.752385] (-) TimerEvent: {}
+[12.852795] (-) TimerEvent: {}
+[12.953213] (-) TimerEvent: {}
+[13.053625] (-) TimerEvent: {}
+[13.154062] (-) TimerEvent: {}
+[13.254477] (-) TimerEvent: {}
+[13.354905] (-) TimerEvent: {}
+[13.455304] (-) TimerEvent: {}
+[13.555748] (-) TimerEvent: {}
+[13.656159] (-) TimerEvent: {}
+[13.756549] (-) TimerEvent: {}
+[13.856966] (-) TimerEvent: {}
+[13.957372] (-) TimerEvent: {}
+[14.057788] (-) TimerEvent: {}
+[14.158213] (-) TimerEvent: {}
+[14.258704] (-) TimerEvent: {}
+[14.359112] (-) TimerEvent: {}
+[14.459530] (-) TimerEvent: {}
+[14.559999] (-) TimerEvent: {}
+[14.660391] (-) TimerEvent: {}
+[14.689600] (robot_localization_package) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable particle_filter\x1b[0m\n'}
+[14.760613] (-) TimerEvent: {}
+[14.861112] (-) TimerEvent: {}
+[14.961591] (-) TimerEvent: {}
+[15.062052] (-) TimerEvent: {}
+[15.162573] (-) TimerEvent: {}
+[15.263092] (-) TimerEvent: {}
+[15.363513] (-) TimerEvent: {}
+[15.463950] (-) TimerEvent: {}
+[15.564362] (-) TimerEvent: {}
+[15.664787] (-) TimerEvent: {}
+[15.765212] (-) TimerEvent: {}
+[15.797214] (robot_localization_package) StdoutLine: {'line': b'[100%] Built target particle_filter\n'}
+[15.813281] (robot_localization_package) CommandEnded: {'returncode': 0}
+[15.813866] (robot_localization_package) JobProgress: {'identifier': 'robot_localization_package', 'progress': 'install'}
+[15.825668] (robot_localization_package) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/joao/ros2_ws/build/robot_localization_package'], 'cwd': '/home/joao/ros2_ws/build/robot_localization_package', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/5061-7-joao-IdeaPad-3-15ALC6_TIME29769480', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'joao', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/joao', 'OLDPWD': '/home/joao/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '4729', 'SYSTEMD_EXEC_PID': '5061', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2173948', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/joao/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'joao', 'JOURNAL_STREAM': '9:41078', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'joao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/joao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/joao/dev/android-studio-2025.1.1.13-linux/android-studio/bin', 'SESSION_MANAGER': 'local/joao-IdeaPad-3-15ALC6:@/tmp/.ICE-unix/5011,unix/joao-IdeaPad-3-15ALC6:/tmp/.ICE-unix/5011', 'INVOCATION_ID': '0e6a051f26ca493480cabfb8297dc7b1', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.EMV392', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/mcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:88d363eb-ea1a-4ef2-a09d-1aff4ba64786', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'WEBOTS_HOME': '/usr/local/webots', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/joao/ros2_ws/build/robot_localization_package', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/joao/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy'}), 'shell': False}
+[15.836140] (robot_localization_package) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.836417] (robot_localization_package) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[15.836670] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/lib/robot_localization_package/particle_filter\n'}
+[15.836933] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package//launch/amcl_launch.py\n'}
+[15.837096] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package//launch/pf_launch.py\n'}
+[15.837249] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package//launch/pf_log_launch.py\n'}
+[15.837473] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package//launch/trial_launch.py\n'}
+[15.837663] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package//rviz/amcl.rviz\n'}
+[15.837822] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package//rviz/mm_pf.rviz\n'}
+[15.837971] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package//rviz/pf.rviz\n'}
+[15.838123] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package//rviz/pf_3d.rviz\n'}
+[15.838368] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package//rviz/tf.rviz\n'}
+[15.838482] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package//rviz/tf_and_map.rviz\n'}
+[15.838561] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package//rviz/tf_map_and_features.rviz\n'}
+[15.838637] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/config/amcl_params.yaml\n'}
+[15.838727] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/config/particle_filter_params.yaml\n'}
+[15.838805] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/ament_index/resource_index/package_run_dependencies/robot_localization_package\n'}
+[15.838948] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/ament_index/resource_index/parent_prefix_path/robot_localization_package\n'}
+[15.839029] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/environment/ament_prefix_path.sh\n'}
+[15.839108] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/environment/ament_prefix_path.dsv\n'}
+[15.839185] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/environment/path.sh\n'}
+[15.839323] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/environment/path.dsv\n'}
+[15.839404] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/local_setup.bash\n'}
+[15.839486] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/local_setup.sh\n'}
+[15.839607] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/local_setup.zsh\n'}
+[15.839726] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/local_setup.dsv\n'}
+[15.839797] (robot_localization_package) StdoutLine: {'line': b'-- Symlinking: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.dsv\n'}
+[15.851707] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/ament_index/resource_index/packages/robot_localization_package\n'}
+[15.852094] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/cmake/robot_localization_packageConfig.cmake\n'}
+[15.852253] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/cmake/robot_localization_packageConfig-version.cmake\n'}
+[15.852475] (robot_localization_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.xml\n'}
+[15.854419] (robot_localization_package) CommandEnded: {'returncode': 0}
+[15.865357] (-) TimerEvent: {}
+[15.867279] (robot_localization_package) JobEnded: {'identifier': 'robot_localization_package', 'rc': 0}
+[15.868110] (-) EventReactorShutdown: {}

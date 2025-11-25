@@ -1,0 +1,14 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o[0m
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kvoid ParticleFilter::[01;32m[KstoreMapMessage[m[K(robot_msgs::msg::FeatureArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:433:5:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K}[m[K’ token
+  433 |     [01;31m[K}[m[K
+      |     [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:432:15:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+  432 |         return
+      |               [01;31m[K^[m[K
+      |               [32m[K;[m[K
+  433 |     [32m[K}[m[K
+      |     [32m[K~[m[K          
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

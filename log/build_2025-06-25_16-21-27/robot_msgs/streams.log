@@ -1,0 +1,58 @@
+[0.032s] Invoking command in '/home/joao/ros2_ws/build/robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/joao/ros2_ws/src/robot_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/joao/ros2_ws/install/robot_msgs
+[0.333s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.333s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.334s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.334s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.334s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.335s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.335s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.335s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.366s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.377s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.754s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.096s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.239s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.241s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.613s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[1.668s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.685s] -- Configuring done (1.6s)
+[1.761s] -- Generating done (0.1s)
+[1.783s] -- Build files have been written to: /home/joao/ros2_ws/build/robot_msgs
+[1.796s] Invoked command in '/home/joao/ros2_ws/build/robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/joao/ros2_ws/src/robot_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/joao/ros2_ws/install/robot_msgs
+[1.797s] Invoking command in '/home/joao/ros2_ws/build/robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_msgs -- -j16 -l16
+[1.875s] [  1%] Built target robot_msgs__rosidl_generator_type_description
+[1.889s] [  1%] Built target ament_cmake_python_symlink_robot_msgs
+[1.911s] [  2%] Built target robot_msgs__cpp
+[1.942s] Fatal Python error: init_import_site: Failed to import the site module
+[1.942s] Python runtime state: initialized
+[1.943s] Traceback (most recent call last):
+[1.943s]   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[1.943s]   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+[1.943s]   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+[1.943s]   File "<frozen importlib._bootstrap>", line 1176, in exec_module
+[1.943s]   File "<frozen site>", line 643, in <module>
+[1.943s]   File "<frozen site>", line 630, in main
+[1.943s]   File "<frozen site>", line 413, in addsitepackages
+[1.943s]   File "<frozen site>", line 242, in addsitedir
+[1.944s]   File "<frozen site>", line 201, in addpackage
+[1.944s]   File "<string>", line 1, in <module>
+[1.944s]   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[1.944s]   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+[1.944s]   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+[1.944s]   File "<frozen importlib._bootstrap>", line 1176, in exec_module
+[1.944s]   File "<frozen importlib.util>", line 16, in <module>
+[1.945s]   File "/usr/lib/python3.12/threading.py", line 6, in <module>
+[1.951s]     import functools
+[1.951s]   File "/usr/lib/python3.12/functools.py", line 18, in <module>
+[1.951s]     from collections import namedtuple
+[1.951s]   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[1.951s]   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+[1.951s]   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+[1.952s]   File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+[1.952s]   File "<frozen importlib._bootstrap_external>", line 1124, in get_code
+[1.952s]   File "<frozen importlib._bootstrap_external>", line 753, in _compile_bytecode
+[1.952s] KeyboardInterrupt
+[1.952s] gmake[1]: *** [CMakeFiles/Makefile2:242: CMakeFiles/robot_msgs__rosidl_generator_c.dir/all] Interrupt
+[1.955s] gmake[2]: *** [CMakeFiles/ament_cmake_python_build_robot_msgs_egg.dir/build.make:70: CMakeFiles/ament_cmake_python_build_robot_msgs_egg] Interrupt
+[1.955s] gmake[1]: *** [CMakeFiles/Makefile2:478: CMakeFiles/ament_cmake_python_build_robot_msgs_egg.dir/all] Interrupt
+[1.956s] gmake: *** [Makefile:146: all] Interrupt

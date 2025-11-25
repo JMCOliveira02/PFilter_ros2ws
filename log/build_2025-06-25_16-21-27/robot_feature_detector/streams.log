@@ -1,0 +1,53 @@
+[1.448s] Invoking command in '/home/joao/ros2_ws/build/robot_feature_detector': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_feature_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_feature_detector/build --no-deps symlink_data --force
+[1.928s] Traceback (most recent call last):
+[1.928s]   File "/home/joao/ros2_ws/build/robot_feature_detector/setup.py", line 7, in <module>
+[1.928s]     setup(
+[1.928s]   File "/usr/lib/python3/dist-packages/setuptools/__init__.py", line 107, in setup
+[1.930s]     return distutils.core.setup(**attrs)
+[1.930s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.930s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/core.py", line 172, in setup
+[1.930s]     ok = dist.parse_command_line()
+[1.930s]          ^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.930s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/dist.py", line 475, in parse_command_line
+[1.930s]     args = self._parse_command_opts(parser, args)
+[1.930s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.931s]   File "/usr/lib/python3/dist-packages/setuptools/dist.py", line 1133, in _parse_command_opts
+[1.938s]     nargs = _Distribution._parse_command_opts(self, parser, args)
+[1.938s]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.938s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/dist.py", line 534, in _parse_command_opts
+[1.938s]     cmd_class = self.get_command_class(command)
+[1.938s]                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.938s]   File "/usr/lib/python3/dist-packages/setuptools/dist.py", line 980, in get_command_class
+[1.938s]     self.cmdclass[command] = cmdclass = ep.load()
+[1.939s]                                         ^^^^^^^^^
+[1.939s]   File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 205, in load
+[1.939s]     module = import_module(match.group('module'))
+[1.939s]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.939s]   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[1.939s]     return _bootstrap._gcd_import(name[level:], package, level)
+[1.939s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.939s]   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+[1.940s]   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[1.940s]   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+[1.940s]   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+[1.940s]   File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+[1.940s]   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+[1.940s]   File "/usr/lib/python3/dist-packages/setuptools/command/develop.py", line 8, in <module>
+[1.940s]     from setuptools.command.easy_install import easy_install
+[1.940s]   File "/usr/lib/python3/dist-packages/setuptools/command/easy_install.py", line 50, in <module>
+[1.940s]     from setuptools.sandbox import run_setup
+[1.941s]   File "/usr/lib/python3/dist-packages/setuptools/sandbox.py", line 13, in <module>
+[1.941s]     import pkg_resources
+[1.941s]   File "/usr/lib/python3/dist-packages/pkg_resources/__init__.py", line 3327, in <module>
+[1.942s]     @_call_aside
+[1.942s]      ^^^^^^^^^^^
+[1.942s]   File "/usr/lib/python3/dist-packages/pkg_resources/__init__.py", line 3302, in _call_aside
+[1.942s]     f(*args, **kwargs)
+[1.942s]   File "/usr/lib/python3/dist-packages/pkg_resources/__init__.py", line 3360, in _initialize_master_working_set
+[1.942s]     list(map(working_set.add_entry, sys.path))
+[1.942s]   File "/usr/lib/python3/dist-packages/pkg_resources/__init__.py", line 672, in add_entry
+[1.942s]     self.add(dist, entry, False)
+[1.942s]   File "/usr/lib/python3/dist-packages/pkg_resources/__init__.py", line 741, in add
+[1.942s]     def add(self, dist, entry=None, insert=True, replace=False):
+[1.942s] 
+[1.943s] KeyboardInterrupt

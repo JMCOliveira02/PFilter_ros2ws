@@ -1,0 +1,25 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o[0m
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:4[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kvoid ParticleFilter::[01;32m[KreplaceWorstParticles_smart[m[K(double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:410:21:[m[K [01;31m[Kerror: [m[K‘[01m[Klogger_[m[K’ was not declared in this scope
+  410 |         RCLCPP_WARN([01;31m[Klogger_[m[K, "No prior map poses available. Falling back to random replacement.");
+      |                     [01;31m[K^~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:410:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  410 |         [01;31m[KRCLCPP_WARN[m[K(logger_, "No prior map poses available. Falling back to random replacement.");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:410:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  410 |         [01;31m[KRCLCPP_WARN[m[K(logger_, "No prior map poses available. Falling back to random replacement.");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:410:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  410 |         [01;31m[KRCLCPP_WARN[m[K(logger_, "No prior map poses available. Falling back to random replacement.");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:411:9:[m[K [01;31m[Kerror: [m[K‘[01m[KreplaceWorstParticles_random[m[K’ was not declared in this scope; did you mean ‘[01m[KreplaceWorstParticles_pgm[m[K’?
+  411 |         [01;31m[KreplaceWorstParticles_random[m[K(percentage);
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |         [32m[KreplaceWorstParticles_pgm[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

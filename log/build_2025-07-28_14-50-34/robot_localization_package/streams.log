@@ -1,0 +1,32 @@
+[0.015s] Invoking command in '/home/joao/ros2_ws/build/robot_localization_package': AMENT_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_localization_package -- -j16 -l16
+[0.096s] [ 66%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/MapLoader.cpp.o[0m
+[0.096s] [ 66%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o[0m
+[2.768s] [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In constructor ‘[01m[KParticleFilter::[01;32m[KParticleFilter[m[K()[m[K’:
+[2.768s] [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:117:5:[m[K [01;31m[Kerror: [m[K‘[01m[KMapLoader[m[K’ has not been declared
+[2.768s]   117 |     [01;31m[KMapLoader[m[K::buildLikelihoodFieldAdaptive(0.05, 1.5, 0.15);
+[2.768s]       |     [01;31m[K^~~~~~~~~[m[K
+[2.818s] [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kdouble ParticleFilter::[01;32m[KcomputeLikelihoodFeatureKDtree[m[K(const Particle&, double, double, double, double, double, double, double, double, const std::string&, double)[m[K’:
+[2.819s] [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:702:34:[m[K [01;31m[Kerror: [m[K‘[01m[KMapLoader[m[K’ has not been declared
+[2.819s]   702 |     double distance_likelihood = [01;31m[KMapLoader[m[K::getLikelihoodInterpolated(double x, double y);
+[2.819s]       |                                  [01;31m[K^~~~~~~~~[m[K
+[2.819s] [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:702:71:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+[2.819s]   702 |  distance_likelihood = MapLoader::getLikelihoodInterpolated([01;31m[Kdouble[m[K x, double y);
+[2.819s]       |                                                             [01;31m[K^~~~~~[m[K
+[2.819s] 
+[2.819s] [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:702:81:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+[2.819s]   702 | _likelihood = MapLoader::getLikelihoodInterpolated(double x, [01;31m[Kdouble[m[K y);
+[2.819s]       |                                                              [01;31m[K^~~~~~[m[K
+[2.820s] 
+[2.825s] [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:720:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klikelihood[m[K’ was not declared in this scope
+[2.825s]   720 |         [01;31m[Klikelihood[m[K = angle_likelihood * distance_likelihood;
+[2.825s]       |         [01;31m[K^~~~~~~~~~[m[K
+[2.832s] [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:722:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klikelihood[m[K’ was not declared in this scope
+[2.832s]   722 |         [01;31m[Klikelihood[m[K = distance_likelihood;
+[2.832s]       |         [01;31m[K^~~~~~~~~~[m[K
+[2.839s] [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:725:12:[m[K [01;31m[Kerror: [m[K‘[01m[Klikelihood[m[K’ was not declared in this scope
+[2.839s]   725 |     return [01;31m[Klikelihood[m[K;
+[2.839s]       |            [01;31m[K^~~~~~~~~~[m[K
+[7.447s] gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+[7.448s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+[7.448s] gmake: *** [Makefile:146: all] Error 2
+[7.452s] Invoked command in '/home/joao/ros2_ws/build/robot_localization_package' returned '2': AMENT_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_localization_package -- -j16 -l16

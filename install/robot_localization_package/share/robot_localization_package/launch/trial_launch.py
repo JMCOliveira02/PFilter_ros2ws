@@ -1,0 +1,1 @@
+/home/joao/ros2_ws/src/robot_localization_package/launch/trial_launch.py

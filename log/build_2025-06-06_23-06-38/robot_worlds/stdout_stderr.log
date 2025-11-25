@@ -1,0 +1,15 @@
+[ 42%] Built target path_tracker
+[ 71%] Built target fake_detector
+[ 85%] [32mBuilding CXX object CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o[0m
+In file included from [01m[K/opt/ros/jazzy/include/pluginlib/pluginlib/class_loader_imp.hpp:57[m[K,
+                 from [01m[K/opt/ros/jazzy/include/pluginlib/pluginlib/class_loader.hpp:334[m[K,
+                 from [01m[K/opt/ros/jazzy/include/webots_ros2_driver/WebotsNode.hpp:26[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/RobotController.hpp:12[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:1[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K In lambda function:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:56:99:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing geometry_msgs::msg::PoseStamped_<std::allocator<void> >::_header_type = struct std_msgs::msg::Header_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct std_msgs::msg::Header_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kseq[m[K’
+   56 |         RCLCPP_INFO(node_->get_logger(), "Received set_position command with ID: %d", msg->header.[01;31m[Kseq[m[K);
+      |                                                                                                   [01;31m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/robot_worlds.dir/build.make:76: CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_worlds.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

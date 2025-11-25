@@ -1,0 +1,32 @@
+In file included from [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:253:106:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+  253 |      double delta_scan_x, double delta_scan_y, double delta_scan_theta[01;31m[K)[m[K
+      |                                                                       [01;31m[K^[m[K
+      |                                                                        [32m[K;[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kmap_features::Feature ParticleFilter::[01;32m[KtransformToGlobal[m[K(double, double, double, const std::string&, const Particle&, double, double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:587:82:[m[K [01;31m[Kerror: [m[K‘[01m[Kparticle_y[m[K’ was not declared in this scope; did you mean ‘[01m[Kparticles_[m[K’?
+  587 |  cos_scan_p_theta * feature_x_particle - sin_scan_p_theta * [01;31m[Kparticle_y[m[K + scan_p_x;
+      |                                                             [01;31m[K^~~~~~~~~~[m[K
+      |                                                             [32m[Kparticles_[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:590:27:[m[K [01;31m[Kerror: [m[K‘[01m[KtransformAngleToGlobaFrame[m[K’ was not declared in this scope; did you mean ‘[01m[KtransformAngleToGlobalFrame[m[K’?
+  590 |     double global_theta = [01;31m[KtransformAngleToGlobaFrame[m[K(feature_theta_particle, p.theta)
+      |                           [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                           [32m[KtransformAngleToGlobalFrame[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:593:1:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+  593 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kdouble ParticleFilter::[01;32m[KtransformAngleToGlobalFrame[m[K(double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:673:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeature_theta_map[m[K’ was not declared in this scope; did you mean ‘[01m[Kfeature_theta_particle[m[K’?
+  673 |     [01;31m[Kfeature_theta_map[m[K = feature_theta_map * (M_PI / 180.0);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+      |     [32m[Kfeature_theta_particle[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kdouble ParticleFilter::[01;32m[KcomputeAngleLikelihood[m[K(double, double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:694:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmeasured_angle[m[K’ was not declared in this scope
+  694 |     if ([01;31m[Kmeasured_angle[m[K > M_PI)
+      |         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:696:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmeasured_angle[m[K’ was not declared in this scope
+  696 |     if ([01;31m[Kmeasured_angle[m[K < -M_PI)
+      |         [01;31m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

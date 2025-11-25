@@ -1,0 +1,154 @@
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:59:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kright_motor[m[K’ does not name a type
+   59 |   [01;31m[Kright_motor[m[K = wb_robot_get_device("right wheel motor");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:60:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kleft_motor[m[K’ does not name a type
+   60 |   [01;31m[Kleft_motor[m[K = wb_robot_get_device("left wheel motor");
+      |   [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:62:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kright_encoder[m[K’ does not name a type
+   62 |   [01;31m[Kright_encoder[m[K = wb_robot_get_device("right wheel encoder");
+      |   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:63:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kleft_encoder[m[K’ does not name a type
+   63 |   [01;31m[Kleft_encoder[m[K = wb_robot_get_device("left wheel encoder");
+      |   [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:69:28:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+   69 |   wb_position_sensor_enable[01;31m[K([m[Kright_encoder, TIME_STEP);
+      |                            [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:70:28:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+   70 |   wb_position_sensor_enable[01;31m[K([m[Kleft_encoder, TIME_STEP);
+      |                            [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:73:24:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+   73 |   wb_motor_set_position[01;31m[K([m[Kleft_motor, INFINITY);
+      |                        [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:74:24:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+   74 |   wb_motor_set_velocity[01;31m[K([m[Kleft_motor, 0.0);
+      |                        [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:76:24:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+   76 |   wb_motor_set_position[01;31m[K([m[Kright_motor, INFINITY);
+      |                        [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:77:24:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+   77 |   wb_motor_set_velocity[01;31m[K([m[Kright_motor, 0.0);
+      |                        [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:80:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_vel_subscription_[m[K’ does not name a type; did you mean ‘[01m[Krmw_subscription_t[m[K’?
+   80 |   [01;31m[Kcmd_vel_subscription_[m[K = node->create_subscription<geometry_msgs::msg::Twist>(
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+      |   [32m[Krmw_subscription_t[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:88:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K)[m[K’ token
+   88 |   [01;31m[K)[m[K;
+      |   [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:90:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_pub_[m[K’ does not name a type
+   90 |   [01;31m[Kodom_pub_[m[K = node->create_publisher<nav_msgs::msg::Odometry>("/odom", rclcpp::QoS(10));
+      |   [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:92:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_x[m[K’ does not name a type
+   92 |   [01;31m[Kest_x[m[K = 0.0;
+      |   [01;31m[K^~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:93:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_y[m[K’ does not name a type
+   93 |   [01;31m[Kest_y[m[K = 0.0;
+      |   [01;31m[K^~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:94:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_theta[m[K’ does not name a type
+   94 |   [01;31m[Kest_theta[m[K = 0.0;
+      |   [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:95:3:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_left_wheel_pos[m[K’ does not name a type
+   95 |   [01;31m[Klast_left_wheel_pos[m[K = 0.0;
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:96:3:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_right_wheel_pos[m[K’ does not name a type
+   96 |   [01;31m[Klast_right_wheel_pos[m[K = 0.0;
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:97:3:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_broadcaster_relative[m[K’ does not name a type
+   97 |   [01;31m[Ktf_broadcaster_relative[m[K = std::make_shared<tf2_ros::TransformBroadcaster>(node);
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:100:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_position_confirmation_[m[K’ does not name a type
+  100 |   [01;31m[Kset_position_confirmation_[m[K = node->create_publisher<std_msgs::msg::Int64>(
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:103:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_position_subscription_[m[K’ does not name a type
+  103 |   [01;31m[Kset_position_subscription_[m[K = node->create_subscription<geometry_msgs::msg::PoseStamped>(
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:118:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K)[m[K’ token
+  118 |   [01;31m[K)[m[K;
+      |   [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:120:3:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_broadcaster_real[m[K’ does not name a type
+  120 |   [01;31m[Ktf_broadcaster_real[m[K = std::make_shared<tf2_ros::TransformBroadcaster>(node);
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:121:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kthis[m[K’
+  121 |   [01;31m[Kthis[m[K->node_ = node;
+      |   [01;31m[K^~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:127:6:[m[K [01;31m[Kerror: [m[K‘[01m[KRobotController[m[K’ has not been declared
+  127 | void [01;31m[KRobotController[m[K::step() {
+      |      [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K step[m[K()[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:150:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kspawn_pose_[m[K’ was not declared in this scope
+  150 |     std::cout << "Initializing position: x " <<  [01;31m[Kspawn_pose_[m[K[0] <<" y: " << spawn_pose_[1]<< std::endl;
+      |                                                  [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:154:65:[m[K [01;31m[Kerror: [m[K‘[01m[Krobot_node[m[K’ was not declared in this scope; did you mean ‘[01m[Krobot_controller::robot_node[m[K’?
+  154 |     WbFieldRef translation_field = wb_supervisor_node_get_field([01;31m[Krobot_node[m[K, "translation");
+      |                                                                 [01;31m[K^~~~~~~~~~[m[K
+      |                                                                 [32m[Krobot_controller::robot_node[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:16:11:[m[K [01;36m[Knote: [m[K‘[01m[Krobot_controller::robot_node[m[K’ declared here
+   16 | WbNodeRef [01;36m[Krobot_node[m[K = wb_supervisor_node_get_from_def("ROBOT_1");
+      |           [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:166:60:[m[K [01;31m[Kerror: [m[K‘[01m[Krobot_node[m[K’ was not declared in this scope; did you mean ‘[01m[Krobot_controller::robot_node[m[K’?
+  166 |   const double *position = wb_supervisor_node_get_position([01;31m[Krobot_node[m[K);
+      |                                                            [01;31m[K^~~~~~~~~~[m[K
+      |                                                            [32m[Krobot_controller::robot_node[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:16:11:[m[K [01;36m[Knote: [m[K‘[01m[Krobot_controller::robot_node[m[K’ declared here
+   16 | WbNodeRef [01;36m[Krobot_node[m[K = wb_supervisor_node_get_from_def("ROBOT_1");
+      |           [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:179:26:[m[K [01;31m[Kerror: [m[K‘[01m[Knode_[m[K’ was not declared in this scope; did you mean ‘[01m[Kmode_t[m[K’?
+  179 |   tf_real.header.stamp = [01;31m[Knode_[m[K->get_clock()->now();
+      |                          [01;31m[K^~~~~[m[K
+      |                          [32m[Kmode_t[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:189:3:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_broadcaster_real[m[K’ was not declared in this scope
+  189 |   [01;31m[Ktf_broadcaster_real[m[K->sendTransform(tf_real);
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:195:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kleft_wheel_position[m[K’ was not declared in this scope
+  195 |   [01;31m[Kleft_wheel_position[m[K = wb_position_sensor_get_value(left_encoder);
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:195:54:[m[K [01;31m[Kerror: [m[K‘[01m[Kleft_encoder[m[K’ was not declared in this scope
+  195 |   left_wheel_position = wb_position_sensor_get_value([01;31m[Kleft_encoder[m[K);
+      |                                                      [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:196:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kright_wheel_position[m[K’ was not declared in this scope
+  196 |   [01;31m[Kright_wheel_position[m[K = wb_position_sensor_get_value(right_encoder);
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:196:55:[m[K [01;31m[Kerror: [m[K‘[01m[Kright_encoder[m[K’ was not declared in this scope
+  196 |   right_wheel_position = wb_position_sensor_get_value([01;31m[Kright_encoder[m[K);
+      |                                                       [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:198:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kfirst_update[m[K’ was not declared in this scope
+  198 |   if([01;31m[Kfirst_update[m[K){
+      |      [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:203:53:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_left_wheel_pos[m[K’ was not declared in this scope
+  203 |     double delta_left_wheel = left_wheel_position - [01;31m[Klast_left_wheel_pos[m[K;
+      |                                                     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:204:55:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_right_wheel_pos[m[K’ was not declared in this scope
+  204 |     double delta_right_wheel = right_wheel_position - [01;31m[Klast_right_wheel_pos[m[K;
+      |                                                       [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:215:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_theta[m[K’ was not declared in this scope; did you mean ‘[01m[Kdelta_theta[m[K’?
+  215 |     double updated_theta = [01;31m[Kest_theta[m[K + delta_theta / 2.0;
+      |                            [01;31m[K^~~~~~~~~[m[K
+      |                            [32m[Kdelta_theta[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:220:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_x[m[K’ was not declared in this scope
+  220 |     [01;31m[Kest_x[m[K += delta_distance * std::cos(updated_theta);
+      |     [01;31m[K^~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:221:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_y[m[K’ was not declared in this scope
+  221 |     [01;31m[Kest_y[m[K += delta_distance * std::sin(updated_theta);
+      |     [01;31m[K^~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:243:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_broadcaster_relative[m[K’ was not declared in this scope
+  243 |     [01;31m[Ktf_broadcaster_relative[m[K->sendTransform(tf_relative);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:258:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_pub_[m[K’ was not declared in this scope
+  258 |     [01;31m[Kodom_pub_[m[K->publish(odom);
+      |     [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:265:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_vel_msg[m[K’ was not declared in this scope
+  265 |   auto forward_speed = [01;31m[Kcmd_vel_msg[m[K.linear.x;
+      |                        [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:275:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kleft_motor[m[K’ was not declared in this scope
+  275 |   wb_motor_set_velocity([01;31m[Kleft_motor[m[K, command_motor_left);
+      |                         [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:276:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kright_motor[m[K’ was not declared in this scope
+  276 |   wb_motor_set_velocity([01;31m[Kright_motor[m[K, command_motor_right);
+      |                         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K At global scope:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:283:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  283 | [01;31m[K}[m[K // namespace robot_controller
+      | [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/robot_worlds.dir/build.make:76: CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_worlds.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

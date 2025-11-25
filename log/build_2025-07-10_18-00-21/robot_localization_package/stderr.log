@@ -1,0 +1,8 @@
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kvoid ParticleFilter::[01;32m[KreplaceWorstParticles_smart[m[K(double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:411:9:[m[K [01;31m[Kerror: [m[K‘[01m[KreplaceWorstParticles_random[m[K’ was not declared in this scope; did you mean ‘[01m[KreplaceWorstParticles_pgm[m[K’?
+  411 |         [01;31m[KreplaceWorstParticles_random[m[K(percentage);
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |         [32m[KreplaceWorstParticles_pgm[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,33 @@
+running develop
+running egg_info
+creating mcl.egg-info
+writing mcl.egg-info/PKG-INFO
+writing dependency_links to mcl.egg-info/dependency_links.txt
+writing entry points to mcl.egg-info/entry_points.txt
+writing requirements to mcl.egg-info/requires.txt
+writing top-level names to mcl.egg-info/top_level.txt
+writing manifest file 'mcl.egg-info/SOURCES.txt'
+reading manifest file 'mcl.egg-info/SOURCES.txt'
+writing manifest file 'mcl.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages/mcl.egg-link (link to .)
+Installing mission_controller script to /home/joao/ros2_ws/install/mcl/lib/mcl
+Installing monte_carlo_localizer script to /home/joao/ros2_ws/install/mcl/lib/mcl
+Installing random_bounce script to /home/joao/ros2_ws/install/mcl/lib/mcl
+
+Installed /home/joao/ros2_ws/build/mcl
+running symlink_data
+creating /home/joao/ros2_ws/install/mcl/share/ament_index
+creating /home/joao/ros2_ws/install/mcl/share/ament_index/resource_index
+creating /home/joao/ros2_ws/install/mcl/share/ament_index/resource_index/packages
+symbolically linking /home/joao/ros2_ws/build/mcl/resource/mcl -> /home/joao/ros2_ws/install/mcl/share/ament_index/resource_index/packages
+symbolically linking /home/joao/ros2_ws/build/mcl/package.xml -> /home/joao/ros2_ws/install/mcl/share/mcl
+symbolically linking /home/joao/ros2_ws/build/mcl/launch/mcl_launch.py -> /home/joao/ros2_ws/install/mcl/share/mcl
+creating /home/joao/ros2_ws/install/mcl/share/mcl/resource
+symbolically linking /home/joao/ros2_ws/build/mcl/resource/random_bounce.yaml -> /home/joao/ros2_ws/install/mcl/share/mcl/resource
+symbolically linking /home/joao/ros2_ws/build/mcl/resource/motion_model.yaml -> /home/joao/ros2_ws/install/mcl/share/mcl/resource
+symbolically linking /home/joao/ros2_ws/build/mcl/resource/epuck_world_map.pgm -> /home/joao/ros2_ws/install/mcl/share/mcl/resource
+symbolically linking /home/joao/ros2_ws/build/mcl/resource/epuck_world_map.yaml -> /home/joao/ros2_ws/install/mcl/share/mcl/resource
+symbolically linking /home/joao/ros2_ws/build/mcl/resource/configs.rviz -> /home/joao/ros2_ws/install/mcl/share/mcl/resource
+symbolically linking /home/joao/ros2_ws/build/mcl/resource/sensor_model.yaml -> /home/joao/ros2_ws/install/mcl/share/mcl/resource
+symbolically linking /home/joao/ros2_ws/build/mcl/resource/mcl.yaml -> /home/joao/ros2_ws/install/mcl/share/mcl/resource

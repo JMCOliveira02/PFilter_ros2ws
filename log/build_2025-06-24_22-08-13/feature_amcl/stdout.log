@@ -1,0 +1,6 @@
+[ 50%] Built target map_lib
+[ 50%] Built target pf_lib
+[ 79%] Built target motions_lib
+[ 83%] Built target sensors_lib
+[ 91%] Built target amcl_core
+[ 95%] [32m[1mLinking CXX executable amcl[0m

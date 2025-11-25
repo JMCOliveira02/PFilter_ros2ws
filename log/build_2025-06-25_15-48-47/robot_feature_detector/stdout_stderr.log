@@ -1,0 +1,43 @@
+running develop
+Removing /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot-feature-detector.egg-link (link to .)
+running egg_info
+writing ../../build/robot_feature_detector/robot_feature_detector.egg-info/PKG-INFO
+writing dependency_links to ../../build/robot_feature_detector/robot_feature_detector.egg-info/dependency_links.txt
+writing entry points to ../../build/robot_feature_detector/robot_feature_detector.egg-info/entry_points.txt
+writing requirements to ../../build/robot_feature_detector/robot_feature_detector.egg-info/requires.txt
+writing top-level names to ../../build/robot_feature_detector/robot_feature_detector.egg-info/top_level.txt
+reading manifest file '../../build/robot_feature_detector/robot_feature_detector.egg-info/SOURCES.txt'
+writing manifest file '../../build/robot_feature_detector/robot_feature_detector.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/joao/ros2_ws/build/robot_feature_detector/build
+creating /home/joao/ros2_ws/build/robot_feature_detector/build/lib
+creating /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector
+copying robot_feature_detector/corners3D_utils.py -> /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector
+copying robot_feature_detector/__init__.py -> /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector
+copying robot_feature_detector/corners.py -> /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector
+copying robot_feature_detector/corners3D.py -> /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector
+running install
+running install_lib
+creating /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector
+copying /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector/corners3D_utils.py -> /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector
+copying /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector/__init__.py -> /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector
+copying /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector/corners.py -> /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector
+copying /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector/corners3D.py -> /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector
+byte-compiling /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector/corners3D_utils.py to corners3D_utils.cpython-312.pyc
+byte-compiling /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector/corners.py to corners.cpython-312.pyc
+byte-compiling /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector/corners3D.py to corners3D.cpython-312.pyc
+running install_data
+copying rviz/corners_lidar.rviz -> /home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/rviz
+copying rviz/controller_lidar.rviz -> /home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/rviz
+copying launch/corner_launch.py -> /home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/launch
+copying launch/corner3D_launch.py -> /home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/launch
+copying resource/robot_feature_detector -> /home/joao/ros2_ws/install/robot_feature_detector/share/ament_index/resource_index/packages
+copying package.xml -> /home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector
+running install_egg_info
+Copying ../../build/robot_feature_detector/robot_feature_detector.egg-info to /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector-0.0.0-py3.12.egg-info
+running install_scripts
+Installing corners script to /home/joao/ros2_ws/install/robot_feature_detector/lib/robot_feature_detector
+Installing corners_3D script to /home/joao/ros2_ws/install/robot_feature_detector/lib/robot_feature_detector
+writing list of installed files to '/home/joao/ros2_ws/build/robot_feature_detector/install.log'

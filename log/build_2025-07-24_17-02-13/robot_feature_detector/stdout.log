@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing robot_feature_detector.egg-info/PKG-INFO
+writing dependency_links to robot_feature_detector.egg-info/dependency_links.txt
+writing entry points to robot_feature_detector.egg-info/entry_points.txt
+writing requirements to robot_feature_detector.egg-info/requires.txt
+writing top-level names to robot_feature_detector.egg-info/top_level.txt
+reading manifest file 'robot_feature_detector.egg-info/SOURCES.txt'
+writing manifest file 'robot_feature_detector.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot-feature-detector.egg-link (link to .)
+Installing corners script to /home/joao/ros2_ws/install/robot_feature_detector/lib/robot_feature_detector
+Installing corners_3D script to /home/joao/ros2_ws/install/robot_feature_detector/lib/robot_feature_detector
+
+Installed /home/joao/ros2_ws/build/robot_feature_detector
+running symlink_data

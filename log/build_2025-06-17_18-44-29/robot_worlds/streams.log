@@ -1,0 +1,32 @@
+[0.012s] Invoking command in '/home/joao/ros2_ws/build/robot_worlds': AMENT_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16
+[0.086s] [ 28%] Built target robot_worlds
+[0.090s] [ 71%] Built target fake_detector
+[0.094s] [ 85%] [32mBuilding CXX object CMakeFiles/path_tracker.dir/src/PathTracker.cpp.o[0m
+[2.907s] In file included from [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:1[m[K:
+[2.907s] [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:51:19:[m[K [01;31m[Kerror: [m[Kfield ‘[01m[Kcsv_file_[m[K’ has incomplete type ‘[01m[Kstd::ofstream[m[K’ {aka ‘[01m[Kstd::basic_ofstream<char>[m[K’}
+[2.907s]    51 |     std::ofstream [01;31m[Kcsv_file_[m[K;
+[2.907s]       |                   [01;31m[K^~~~~~~~~[m[K
+[2.907s] In file included from [01m[K/usr/include/c++/13/bits/shared_ptr.h:52[m[K,
+[2.908s]                  from [01m[K/usr/include/c++/13/memory:80[m[K,
+[2.908s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:169[m[K,
+[2.908s]                  from [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:4[m[K:
+[2.908s] [01m[K/usr/include/c++/13/iosfwd:121:11:[m[K [01;36m[Knote: [m[Kdeclaration of ‘[01m[Kstd::ofstream[m[K’ {aka ‘[01m[Kclass std::basic_ofstream<char>[m[K’}
+[2.908s]   121 |     class [01;36m[Kbasic_ofstream[m[K;
+[2.908s]       |           [01;36m[K^~~~~~~~~~~~~~[m[K
+[2.930s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:[m[K In member function ‘[01m[Kvoid PathTracker::[01;32m[KposeCallback[m[K(geometry_msgs::msg::PoseWithCovarianceStamped_<std::allocator<void> >::SharedPtr)[m[K’:
+[2.930s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:82:30:[m[K [01;31m[Kerror: [m[K‘[01m[KgetYaw[m[K’ is not a member of ‘[01m[Ktf2[m[K’
+[2.930s]    82 |     double real_theta = tf2::[01;31m[KgetYaw[m[K(real_q);
+[2.931s]       |                              [01;31m[K^~~~~~[m[K
+[2.932s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:86:29:[m[K [01;31m[Kerror: [m[K‘[01m[KgetYaw[m[K’ is not a member of ‘[01m[Ktf2[m[K’
+[2.932s]    86 |     double est_theta = tf2::[01;31m[KgetYaw[m[K(est_q);
+[2.932s]       |                             [01;31m[K^~~~~~[m[K
+[2.932s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:89:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std_msgs::msg::Header_<std::allocator<void> >::_stamp_type = struct builtin_interfaces::msg::Time_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct builtin_interfaces::msg::Time_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kseconds[m[K’
+[2.932s]    89 |         csv_file_ << last_pose_.header.stamp.[01;31m[Kseconds[m[K() << "," << est_pose->header.stamp.seconds() << ","
+[2.932s]       |                                              [01;31m[K^~~~~~~[m[K
+[2.933s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:89:89:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std_msgs::msg::Header_<std::allocator<void> >::_stamp_type = struct builtin_interfaces::msg::Time_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct builtin_interfaces::msg::Time_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kseconds[m[K’
+[2.933s]    89 |         csv_file_ << last_pose_.header.stamp.seconds() << "," << est_pose->header.stamp.[01;31m[Kseconds[m[K() << ","
+[2.933s]       |                                                                                         [01;31m[K^~~~~~~[m[K
+[5.429s] gmake[2]: *** [CMakeFiles/path_tracker.dir/build.make:76: CMakeFiles/path_tracker.dir/src/PathTracker.cpp.o] Error 1
+[5.429s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/path_tracker.dir/all] Error 2
+[5.429s] gmake: *** [Makefile:146: all] Error 2
+[5.433s] Invoked command in '/home/joao/ros2_ws/build/robot_worlds' returned '2': AMENT_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16

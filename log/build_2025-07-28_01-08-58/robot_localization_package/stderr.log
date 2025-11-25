@@ -1,0 +1,16 @@
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kvoid ParticleFilter::[01;32m[KmeasurementUpdate[m[K(robot_msgs::msg::FeatureArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1054:75:[m[K [01;31m[Kerror: [m[K‘[01m[Kend[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::end[m[K’?
+ 1054 | ion = std::chrono::duration_cast<std::chrono::microseconds>([01;31m[Kend[m[K - start);
+      |                                                             [01;31m[K^~~[m[K
+      |                                                             [32m[Kstd::end[m[K
+In file included from [01m[K/usr/include/yaml-cpp/node/convert.h:18[m[K,
+                 from [01m[K/usr/include/yaml-cpp/yaml.h:18[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:6[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:18[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1[m[K:
+[01m[K/usr/include/c++/13/valarray:1265:5:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::end[m[K’ declared here
+ 1265 |     [01;36m[Kend[m[K(const valarray<_Tp>& __va) noexcept
+      |     [01;36m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

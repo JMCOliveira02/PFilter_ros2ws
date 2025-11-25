@@ -1,0 +1,14 @@
+In file included from [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:1[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:43:35:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kgeometry_msgs::msg::PoseArray PathTracker::pose_array_sub_[m[K’
+   43 |     geometry_msgs::msg::PoseArray [01;31m[Kpose_array_sub_[m[K;
+      |                                   [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:32:68:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Krclcpp::Subscription<geometry_msgs::msg::PoseArray_<std::allocator<void> > >::SharedPtr PathTracker::pose_array_sub_[m[K’
+   32 |     rclcpp::Subscription<geometry_msgs::msg::PoseArray>::SharedPtr [01;36m[Kpose_array_sub_[m[K;
+      |                                                                    [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:55:78:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   55 |     void poseArrayCallback(const geometry_msgs::msg::PoseArray::SharedPtr msg[01;31m[K)[m[K
+      |                                                                              [01;31m[K^[m[K
+      |                                                                               [32m[K;[m[K
+gmake[2]: *** [CMakeFiles/path_tracker.dir/build.make:76: CMakeFiles/path_tracker.dir/src/PathTracker.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/path_tracker.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

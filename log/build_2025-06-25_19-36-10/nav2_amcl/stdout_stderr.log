@@ -1,0 +1,253 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found nav2_common: 1.3.6 (/opt/ros/jazzy/share/nav2_common/cmake)
+-- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found rclcpp_lifecycle: 28.1.9 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+-- Found rclcpp_components: 28.1.9 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+-- Found message_filters: 4.11.6 (/opt/ros/jazzy/share/message_filters/cmake)
+-- Found tf2_geometry_msgs: 0.36.10 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+-- Found nav2_util: 1.3.6 (/opt/ros/jazzy/share/nav2_util/cmake)
+-- Found pluginlib: 5.4.2 (/opt/ros/jazzy/share/pluginlib/cmake)
+-- Found robot_msgs: 0.0.0 (/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake)
+-- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/joao/ros2_ws/src/nav2_amcl/include;/home/joao/ros2_ws/src/nav2_amcl/src/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (1.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/joao/ros2_ws/build/nav2_amcl
+[ 40%] Built target map_lib
+[ 48%] Built target pf_lib
+[ 60%] Built target motions_lib
+[ 80%] Built target sensors_lib
+[ 84%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:801:6:[m[K [01;31m[Kerror: [m[K‘[01m[KParticleFilter[m[K’ has not been declared
+  801 | void [01;31m[KParticleFilter[m[K::motionUpdate(const nav_msgs::msg::Odometry::SharedPtr msg)
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:[m[K In function ‘[01m[Kvoid nav2_amcl::[01;32m[KmotionUpdate[m[K(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:804:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kparticles_[m[K’ was not declared in this scope
+  804 |     if ([01;31m[Kparticles_[m[K.empty())
+      |         [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/opt/ros/jazzy/include/message_filters/message_filters/subscriber.h:41[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/nav2_amcl/include/nav2_amcl/amcl_node.hpp:32[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:23[m[K:
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:806:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  806 |         RCLCPP_WARN([01;31m[Kthis[m[K->get_logger(), "No particles to update.");
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:806:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:806:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  806 |         [01;31m[KRCLCPP_WARN[m[K(this->get_logger(), "No particles to update.");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:806:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  806 |         [01;31m[KRCLCPP_WARN[m[K(this->get_logger(), "No particles to update.");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:806:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  806 |         [01;31m[KRCLCPP_WARN[m[K(this->get_logger(), "No particles to update.");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K:
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:806:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  806 |         RCLCPP_WARN([01;31m[Kthis[m[K->get_logger(), "No particles to update.");
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:806:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  806 |         RCLCPP_WARN([01;31m[Kthis[m[K->get_logger(), "No particles to update.");
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:811:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsg_odom_base_link_[m[K’ was not declared in this scope
+  811 |     [01;31m[Kmsg_odom_base_link_[m[K = msg;
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:813:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_x[m[K’ was not declared in this scope
+  813 |     [01;31m[Kodom_x[m[K = msg->pose.pose.position.x;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:814:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_y[m[K’ was not declared in this scope
+  814 |     [01;31m[Kodom_y[m[K = msg->pose.pose.position.y;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:823:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_theta[m[K’ was not declared in this scope
+  823 |     tf2::Matrix3x3(odom_q).getRPY(roll, pitch, [01;31m[Kodom_theta[m[K);
+      |                                                [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:825:36:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_odom_x_[m[K’ was not declared in this scope
+  825 |     double delta_x_odom = odom_x - [01;31m[Klast_odom_x_[m[K;
+      |                                    [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:826:36:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_odom_y_[m[K’ was not declared in this scope
+  826 |     double delta_y_odom = odom_y - [01;31m[Klast_odom_y_[m[K;
+      |                                    [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:829:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kuniform_real_distribution[m[K’ is not a member of ‘[01m[Kstd[m[K’; did you mean ‘[01m[Kuniform_int_distribution[m[K’?
+  829 |     std::[01;31m[Kuniform_real_distribution[m[K<double> noise_x(-motion_x_variance_, motion_x_variance_);
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |          [32m[Kuniform_int_distribution[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:829:36:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+  829 |     std::uniform_real_distribution<[01;31m[Kdouble[m[K> noise_x(-motion_x_variance_, motion_x_variance_);
+      |                                    [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:830:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kuniform_real_distribution[m[K’ is not a member of ‘[01m[Kstd[m[K’; did you mean ‘[01m[Kuniform_int_distribution[m[K’?
+  830 |     std::[01;31m[Kuniform_real_distribution[m[K<double> noise_y(-motion_y_variance_, motion_y_variance_);
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |          [32m[Kuniform_int_distribution[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:830:36:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+  830 |     std::uniform_real_distribution<[01;31m[Kdouble[m[K> noise_y(-motion_y_variance_, motion_y_variance_);
+      |                                    [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:831:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kuniform_real_distribution[m[K’ is not a member of ‘[01m[Kstd[m[K’; did you mean ‘[01m[Kuniform_int_distribution[m[K’?
+  831 |     std::[01;31m[Kuniform_real_distribution[m[K<double> noise_theta(-motion_angle_variance_, motion_angle_variance_);
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |          [32m[Kuniform_int_distribution[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:831:36:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+  831 |     std::uniform_real_distribution<[01;31m[Kdouble[m[K> noise_theta(-motion_angle_variance_, motion_angle_variance_);
+      |                                    [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:834:39:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_odom_theta_[m[K’ was not declared in this scope
+  834 |     double alpha_robot = alpha_odom - [01;31m[Klast_odom_theta_[m[K;
+      |                                       [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:841:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kmotion_delta_distance_[m[K’ was not declared in this scope; did you mean ‘[01m[Kdelta_distance[m[K’?
+  841 |     if (delta_distance > [01;31m[Kmotion_delta_distance_[m[K || std::abs(delta_theta_odom) > motion_delta_angle_)
+      |                          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                          [32m[Kdelta_distance[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:841:81:[m[K [01;31m[Kerror: [m[K‘[01m[Kmotion_delta_angle_[m[K’ was not declared in this scope
+  841 |  > motion_delta_distance_ || std::abs(delta_theta_odom) > [01;31m[Kmotion_delta_angle_[m[K)
+      |                                                           [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:844:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kparticles_[m[K’ was not declared in this scope
+  844 |         for (auto &p : [01;31m[Kparticles_[m[K)
+      |                        [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:846:100:[m[K [01;31m[Kerror: [m[K‘[01m[Kgenerator_[m[K’ was not declared in this scope
+  846 | os(p.theta) - delta_y_robot * std::sin(p.theta) + noise_x([01;31m[Kgenerator_[m[K);
+      |                                                           [01;31m[K^~~~~~~~~~[m[K
+
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:846:92:[m[K [01;31m[Kerror: [m[K‘[01m[Knoise_x[m[K’ was not declared in this scope
+  846 | * std::cos(p.theta) - delta_y_robot * std::sin(p.theta) + [01;31m[Knoise_x[m[K(generator_);
+      |                                                           [01;31m[K^~~~~~~[m[K
+
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:847:92:[m[K [01;31m[Kerror: [m[K‘[01m[Knoise_y[m[K’ was not declared in this scope
+  847 | * std::sin(p.theta) + delta_y_robot * std::cos(p.theta) + [01;31m[Knoise_y[m[K(generator_);
+      |                                                           [01;31m[K^~~~~~~[m[K
+
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:848:43:[m[K [01;31m[Kerror: [m[K‘[01m[Knoise_theta[m[K’ was not declared in this scope
+  848 |             p.theta += delta_theta_odom + [01;31m[Knoise_theta[m[K(generator_);
+      |                                           [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:855:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kpgm[m[K’ was not declared in this scope
+  855 |          bool penalize = !isParticleInFreeSpace(p.x, p.y, [01;31m[Kpgm[m[K, resolution, origin);
+      |                                                           [01;31m[K^~~[m[K
+
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:855:67:[m[K [01;31m[Kerror: [m[K‘[01m[Kresolution[m[K’ was not declared in this scope
+  855 |     bool penalize = !isParticleInFreeSpace(p.x, p.y, pgm, [01;31m[Kresolution[m[K, origin);
+      |                                                           [01;31m[K^~~~~~~~~~[m[K
+
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:855:79:[m[K [01;31m[Kerror: [m[K‘[01m[Korigin[m[K’ was not declared in this scope
+  855 | penalize = !isParticleInFreeSpace(p.x, p.y, pgm, resolution, [01;31m[Korigin[m[K);
+      |                                                              [01;31m[K^~~~~~[m[K
+
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:855:30:[m[K [01;31m[Kerror: [m[K‘[01m[KisParticleInFreeSpace[m[K’ was not declared in this scope
+  855 |             bool penalize = ![01;31m[KisParticleInFreeSpace[m[K(p.x, p.y, pgm, resolution, origin);
+      |                              [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:859:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kinit_weight[m[K’ was not declared in this scope
+  859 |                 p.weight = [01;31m[Kinit_weight[m[K;
+      |                            [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:871:8:[m[K [01;31m[Kerror: [m[K‘[01m[Kwith_color_[m[K’ was not declared in this scope
+  871 |     if([01;31m[Kwith_color_[m[K){
+      |        [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:872:9:[m[K [01;31m[Kerror: [m[K‘[01m[KpublishParticles_with_color[m[K’ was not declared in this scope
+  872 |         [01;31m[KpublishParticles_with_color[m[K();
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:875:9:[m[K [01;31m[Kerror: [m[K‘[01m[KpublishParticles_no_color[m[K’ was not declared in this scope
+  875 |         [01;31m[KpublishParticles_no_color[m[K();
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:[m[K At global scope:
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:879:6:[m[K [01;31m[Kerror: [m[K‘[01m[KParticleFilter[m[K’ has not been declared
+  879 | void [01;31m[KParticleFilter[m[K::measurementUpdate(const robot_msgs::msg::FeatureArray::SharedPtr msg)
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:[m[K In function ‘[01m[Kvoid nav2_amcl::[01;32m[KmeasurementUpdate[m[K(robot_msgs::msg::FeatureArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:881:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kparticles_[m[K’ was not declared in this scope
+  881 |     if ([01;31m[Kparticles_[m[K.empty())
+      |         [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:883:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  883 |         RCLCPP_WARN([01;31m[Kthis[m[K->get_logger(), "No particles to update.");
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:883:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:883:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  883 |         [01;31m[KRCLCPP_WARN[m[K(this->get_logger(), "No particles to update.");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:883:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  883 |         [01;31m[KRCLCPP_WARN[m[K(this->get_logger(), "No particles to update.");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:883:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  883 |         [01;31m[KRCLCPP_WARN[m[K(this->get_logger(), "No particles to update.");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:883:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  883 |         RCLCPP_WARN([01;31m[Kthis[m[K->get_logger(), "No particles to update.");
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:883:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  883 |         RCLCPP_WARN([01;31m[Kthis[m[K->get_logger(), "No particles to update.");
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:887:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kparticles_[m[K’ was not declared in this scope
+  887 |     for (auto &p : [01;31m[Kparticles_[m[K)
+      |                    [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:893:13:[m[K [01;31m[Kerror: [m[K‘[01m[KDecodedMsg[m[K’ was not declared in this scope
+  893 |             [01;31m[KDecodedMsg[m[K obs = decodeMsg(obs_msg);
+      |             [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:895:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kobs[m[K’ was not declared in this scope; did you mean ‘[01m[Kabs[m[K’?
+  895 |             double sigma_x = std::sqrt([01;31m[Kobs[m[K.covariance_pos[0][0]);
+      |                                        [01;31m[K^~~[m[K
+      |                                        [32m[Kabs[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:902:27:[m[K [01;31m[Kerror: [m[K‘[01m[KcomputeLikelihoodFeature[m[K’ was not declared in this scope
+  902 |             likelihood += [01;31m[KcomputeLikelihoodFeature[m[K(p, obs.x, obs.y, obs.theta, sigma_pos, sigma_theta, obs.type);
+      |                           [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:891:26:[m[K [01;31m[Kerror: [m[Kunused variable ‘[01m[Kobs_msg[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Werror=unused-variable]8;;[m[K]
+  891 |         for (const auto &[01;31m[Kobs_msg[m[K : msg->features)
+      |                          [01;31m[K^~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:909:17:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  909 |     RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "Measurement before normalize!");
+      |                 [01;31m[K^~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:909:17:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:909:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  909 |     [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "Measurement before normalize!");
+      |     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:909:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  909 |     [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "Measurement before normalize!");
+      |     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:909:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  909 |     [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "Measurement before normalize!");
+      |     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:909:17:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  909 |     RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "Measurement before normalize!");
+      |                 [01;31m[K^~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:909:17:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  909 |     RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "Measurement before normalize!");
+      |                 [01;31m[K^~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:910:5:[m[K [01;31m[Kerror: [m[K‘[01m[KnormalizeWeights[m[K’ was not declared in this scope
+  910 |     [01;31m[KnormalizeWeights[m[K();
+      |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:914:23:[m[K [01;31m[Kerror: [m[K‘[01m[KResamplingAmount[m[K’ has not been declared
+  914 |     resampleParticles([01;31m[KResamplingAmount[m[K::ESS, ResamplingMethod::RESIDUAL);
+      |                       [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:914:46:[m[K [01;31m[Kerror: [m[K‘[01m[KResamplingMethod[m[K’ has not been declared
+  914 |     resampleParticles(ResamplingAmount::ESS, [01;31m[KResamplingMethod[m[K::RESIDUAL);
+      |                                              [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:914:5:[m[K [01;31m[Kerror: [m[K‘[01m[KresampleParticles[m[K’ was not declared in this scope
+  914 |     [01;31m[KresampleParticles[m[K(ResamplingAmount::ESS, ResamplingMethod::RESIDUAL);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:919:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kresample_flag_[m[K’ was not declared in this scope
+  919 |     if (![01;31m[Kresample_flag_[m[K)
+      |          [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:922:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kreplace_worst_percentage_[m[K’ was not declared in this scope
+  922 |         replaceWorstParticles_pgm([01;31m[Kreplace_worst_percentage_[m[K);
+      |                                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:922:9:[m[K [01;31m[Kerror: [m[K‘[01m[KreplaceWorstParticles_pgm[m[K’ was not declared in this scope
+  922 |         [01;31m[KreplaceWorstParticles_pgm[m[K(replace_worst_percentage_);
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+cc1plus: all warnings being treated as errors
+gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

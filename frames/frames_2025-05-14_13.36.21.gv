@@ -1,0 +1,10 @@
+digraph G {
+"map" -> "base_footprint_real"[label=" Broadcaster: default_authority\nAverage rate: 30.999\nBuffer length: 5.032\nMost recent transform: 1747226181.179924\nOldest transform: 1747226176.14752\n"];
+"map" -> "odom"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"odom" -> "base_footprint"[label=" Broadcaster: default_authority\nAverage rate: 30.999\nBuffer length: 5.032\nMost recent transform: 1747226181.180058\nOldest transform: 1747226176.147576\n"];
+"base_footprint_real" -> "lidar2D"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1747226181.189727"[ shape=plaintext ] ;
+}->"map";
+}

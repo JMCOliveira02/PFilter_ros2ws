@@ -1,0 +1,301 @@
+[0.029s] Invoking command in '/home/joao/ros2_ws/build/robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_msgs -- -j16 -l16
+[0.514s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.515s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.515s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.515s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.515s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.515s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.515s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.515s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.515s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.515s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.634s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[0.938s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.062s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.064s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.395s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[1.437s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.451s] -- Configuring done (1.4s)
+[1.512s] -- Generating done (0.0s)
+[1.526s] -- Build files have been written to: /home/joao/ros2_ws/build/robot_msgs
+[1.582s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[1.595s] [  1%] Built target ament_cmake_python_symlink_robot_msgs
+[1.888s] running egg_info
+[1.898s] [  1%] Built target robot_msgs__rosidl_generator_type_description
+[1.914s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.918s] writing robot_msgs.egg-info/PKG-INFO
+[1.918s] writing dependency_links to robot_msgs.egg-info/dependency_links.txt
+[1.918s] writing top-level names to robot_msgs.egg-info/top_level.txt
+[1.930s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.008s] reading manifest file 'robot_msgs.egg-info/SOURCES.txt'
+[2.008s] writing manifest file 'robot_msgs.egg-info/SOURCES.txt'
+[2.060s] [  4%] Built target ament_cmake_python_build_robot_msgs_egg
+[2.430s] [  4%] Built target robot_msgs__cpp
+[2.564s] [  8%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature__functions.c.o[0m
+[2.564s] [  8%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature__description.c.o[0m
+[2.565s] [  8%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature__type_support.c.o[0m
+[2.569s] [  9%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature_array__functions.c.o[0m
+[2.572s] [ 10%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature_polar_array__description.c.o[0m
+[2.572s] [ 13%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature_polar__type_support.c.o[0m
+[2.572s] [ 13%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature_array__type_support.c.o[0m
+[2.572s] [ 14%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature_array__description.c.o[0m
+[2.572s] [ 16%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature_polar__functions.c.o[0m
+[2.573s] [ 17%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature_polar__description.c.o[0m
+[2.573s] [ 18%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature_polar_array__type_support.c.o[0m
+[2.573s] [ 20%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/feature_polar_array__functions.c.o[0m
+[2.573s] [ 21%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/results__description.c.o[0m
+[2.574s] [ 24%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/results__type_support.c.o[0m
+[2.574s] [ 24%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/robot_msgs/msg/detail/results__functions.c.o[0m
+[2.671s] [ 25%] [32m[1mLinking C shared library librobot_msgs__rosidl_generator_c.so[0m
+[2.729s] [ 25%] Built target robot_msgs__rosidl_generator_c
+[2.744s] [ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.744s] [ 29%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.744s] [ 29%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.744s] [ 33%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.745s] [ 33%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.745s] [ 33%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.159s] [ 40%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_msgs/msg/feature_polar__type_support.cpp.o[0m
+[3.159s] [ 40%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_msgs/msg/feature_polar__type_support.cpp.o[0m
+[3.159s] [ 40%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_msgs/msg/feature__type_support.cpp.o[0m
+[3.159s] [ 40%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_msgs/msg/feature_array__type_support.cpp.o[0m
+[3.159s] [ 40%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_msgs/msg/feature_polar_array__type_support.cpp.o[0m
+[3.159s] [ 43%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_msgs/msg/feature__type_support.cpp.o[0m
+[3.159s] [ 43%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_msgs/msg/feature_array__type_support.cpp.o[0m
+[3.160s] [ 47%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_msgs/msg/feature_polar_array__type_support.cpp.o[0m
+[3.160s] [ 47%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_msgs/msg/results__type_support.cpp.o[0m
+[3.160s] [ 47%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_msgs/msg/results__type_support.cpp.o[0m
+[3.292s] [ 50%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_msgs/msg/detail/feature__type_support.c.o[0m
+[3.292s] [ 50%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_msgs/msg/detail/feature_array__type_support.c.o[0m
+[3.292s] [ 51%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_msgs/msg/detail/feature__type_support.cpp.o[0m
+[3.295s] [ 52%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_msgs/msg/detail/feature_polar__type_support.c.o[0m
+[3.297s] [ 59%] [32m[1mLinking CXX shared library librobot_msgs__rosidl_typesupport_c.so[0m
+[3.297s] [ 59%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_msgs/msg/detail/feature_array__type_support.cpp.o[0m
+[3.297s] [ 59%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_msgs/msg/detail/feature_polar_array__type_support.c.o[0m
+[3.297s] [ 59%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_msgs/msg/detail/results__type_support.c.o[0m
+[3.297s] [ 59%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_msgs/msg/detail/feature_polar__type_support.cpp.o[0m
+[3.392s] [ 60%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_msgs/msg/detail/feature_polar_array__type_support.cpp.o[0m
+[3.403s] [ 60%] Built target robot_msgs__rosidl_typesupport_c
+[3.410s] [ 62%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_msgs/msg/detail/results__type_support.cpp.o[0m
+[3.411s] [ 63%] [32m[1mLinking C shared library librobot_msgs__rosidl_typesupport_introspection_c.so[0m
+[3.484s] [ 64%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_msgs/msg/detail/dds_fastrtps/feature_polar__type_support.cpp.o[0m
+[3.484s] [ 67%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_msgs/msg/detail/dds_fastrtps/feature_polar_array__type_support.cpp.o[0m
+[3.484s] [ 67%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_msgs/msg/detail/dds_fastrtps/feature__type_support.cpp.o[0m
+[3.484s] [ 68%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_msgs/msg/detail/dds_fastrtps/feature_array__type_support.cpp.o[0m
+[3.493s] [ 70%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_msgs/msg/detail/feature__type_support_c.cpp.o[0m
+[3.498s] [ 70%] Built target robot_msgs__rosidl_typesupport_introspection_c
+[3.528s] [ 71%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_msgs/msg/detail/feature_array__type_support_c.cpp.o[0m
+[3.782s] [ 72%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_msgs/msg/detail/dds_fastrtps/results__type_support.cpp.o[0m
+[3.789s] [ 74%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_msgs/msg/detail/feature_polar__type_support_c.cpp.o[0m
+[3.811s] [ 75%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_msgs/msg/detail/feature_polar_array__type_support_c.cpp.o[0m
+[3.825s] [ 78%] [32mBuilding CXX object CMakeFiles/robot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_msgs/msg/detail/results__type_support_c.cpp.o[0m
+[3.825s] [ 78%] [32m[1mLinking CXX shared library librobot_msgs__rosidl_typesupport_cpp.so[0m
+[3.991s] [ 78%] Built target robot_msgs__rosidl_typesupport_cpp
+[4.169s] [ 79%] [32m[1mLinking CXX shared library librobot_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[4.401s] [ 79%] Built target robot_msgs__rosidl_typesupport_introspection_cpp
+[4.572s] [ 81%] [32m[1mLinking CXX shared library librobot_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.578s] [ 82%] [32m[1mLinking CXX shared library librobot_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[4.704s] [ 82%] Built target robot_msgs__rosidl_typesupport_fastrtps_c
+[4.714s] [ 82%] Built target robot_msgs__rosidl_typesupport_fastrtps_cpp
+[4.740s] [ 82%] Built target robot_msgs
+[4.767s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.361s] [ 83%] Built target robot_msgs__py
+[5.396s] [ 90%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_py.dir/rosidl_generator_py/robot_msgs/msg/_results_s.c.o[0m
+[5.396s] [ 90%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_py.dir/rosidl_generator_py/robot_msgs/msg/_feature_polar_array_s.c.o[0m
+[5.396s] [ 90%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_py.dir/rosidl_generator_py/robot_msgs/msg/_feature_s.c.o[0m
+[5.396s] [ 90%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_py.dir/rosidl_generator_py/robot_msgs/msg/_feature_array_s.c.o[0m
+[5.397s] [ 90%] [32mBuilding C object CMakeFiles/robot_msgs__rosidl_generator_py.dir/rosidl_generator_py/robot_msgs/msg/_feature_polar_s.c.o[0m
+[5.594s] [ 91%] [32m[1mLinking C shared library librobot_msgs__rosidl_generator_py.so[0m
+[5.653s] [ 91%] Built target robot_msgs__rosidl_generator_py
+[5.684s] [ 94%] [32mBuilding C object CMakeFiles/robot_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[5.684s] [ 94%] [32mBuilding C object CMakeFiles/robot_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.685s] [ 95%] [32mBuilding C object CMakeFiles/robot_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.795s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/robot_msgs/robot_msgs_s__rosidl_typesupport_c.so[0m
+[5.799s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/robot_msgs/robot_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[5.805s] [100%] [32m[1mLinking C shared module rosidl_generator_py/robot_msgs/robot_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[5.837s] [100%] Built target robot_msgs_s__rosidl_typesupport_c
+[5.843s] [100%] Built target robot_msgs_s__rosidl_typesupport_introspection_c
+[5.847s] [100%] Built target robot_msgs_s__rosidl_typesupport_fastrtps_c
+[5.865s] Invoked command in '/home/joao/ros2_ws/build/robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_msgs -- -j16 -l16
+[5.879s] Invoking command in '/home/joao/ros2_ws/build/robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/robot_msgs
+[5.888s] -- Install configuration: ""
+[5.889s] -- Execute custom install script
+[5.889s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/ament_index/resource_index/rosidl_interfaces/robot_msgs
+[5.889s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/Feature.json
+[5.889s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/FeatureArray.json
+[5.889s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/FeaturePolar.json
+[5.902s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/FeaturePolarArray.json
+[5.915s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/Results.json
+[5.915s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature__functions.h
+[5.916s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature__struct.h
+[5.916s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature__type_support.h
+[5.916s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_array__functions.h
+[5.917s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_array__struct.h
+[5.917s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_array__type_support.h
+[5.917s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar__functions.h
+[5.928s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar__struct.h
+[5.940s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar__type_support.h
+[5.952s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar_array__functions.h
+[5.963s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar_array__struct.h
+[5.975s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar_array__type_support.h
+[5.987s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/results__functions.h
+[5.987s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/results__struct.h
+[5.987s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/results__type_support.h
+[5.987s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/feature.h
+[5.987s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/feature_array.h
+[5.988s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/feature_polar.h
+[6.000s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/feature_polar_array.h
+[6.012s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/results.h
+[6.012s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_generator_c__visibility_control.h
+[6.012s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/environment/library_path.sh
+[6.013s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/environment/library_path.dsv
+[6.013s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature__rosidl_typesupport_fastrtps_c.h
+[6.013s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_array__rosidl_typesupport_fastrtps_c.h
+[6.013s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar__rosidl_typesupport_fastrtps_c.h
+[6.025s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar_array__rosidl_typesupport_fastrtps_c.h
+[6.037s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/results__rosidl_typesupport_fastrtps_c.h
+[6.037s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.038s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature__builder.hpp
+[6.038s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature__struct.hpp
+[6.039s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature__traits.hpp
+[6.039s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature__type_support.hpp
+[6.039s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_array__builder.hpp
+[6.039s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_array__struct.hpp
+[6.039s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_array__traits.hpp
+[6.039s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_array__type_support.hpp
+[6.039s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar__builder.hpp
+[6.050s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar__struct.hpp
+[6.062s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar__traits.hpp
+[6.074s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar__type_support.hpp
+[6.085s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar_array__builder.hpp
+[6.096s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar_array__struct.hpp
+[6.109s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar_array__traits.hpp
+[6.120s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar_array__type_support.hpp
+[6.132s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/results__builder.hpp
+[6.132s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/results__struct.hpp
+[6.132s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/results__traits.hpp
+[6.132s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/results__type_support.hpp
+[6.133s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/feature.hpp
+[6.133s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/feature_array.hpp
+[6.133s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/feature_polar.hpp
+[6.145s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/feature_polar_array.hpp
+[6.158s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/results.hpp
+[6.159s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.159s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature__rosidl_typesupport_fastrtps_cpp.hpp
+[6.159s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_array__rosidl_typesupport_fastrtps_cpp.hpp
+[6.159s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar__rosidl_typesupport_fastrtps_cpp.hpp
+[6.172s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar_array__rosidl_typesupport_fastrtps_cpp.hpp
+[6.184s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/results__rosidl_typesupport_fastrtps_cpp.hpp
+[6.185s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.185s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature__rosidl_typesupport_introspection_c.h
+[6.186s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_array__rosidl_typesupport_introspection_c.h
+[6.186s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar__rosidl_typesupport_introspection_c.h
+[6.199s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar_array__rosidl_typesupport_introspection_c.h
+[6.211s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/results__rosidl_typesupport_introspection_c.h
+[6.211s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.212s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature__rosidl_typesupport_introspection_cpp.hpp
+[6.212s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_array__rosidl_typesupport_introspection_cpp.hpp
+[6.212s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar__rosidl_typesupport_introspection_cpp.hpp
+[6.224s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/feature_polar_array__rosidl_typesupport_introspection_cpp.hpp
+[6.244s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/include/robot_msgs/robot_msgs/msg/detail/results__rosidl_typesupport_introspection_cpp.hpp
+[6.245s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/environment/pythonpath.sh
+[6.245s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/environment/pythonpath.dsv
+[6.245s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[6.245s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[6.245s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[6.246s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[6.246s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/__init__.py
+[6.246s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_c.c
+[6.246s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.247s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/_robot_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[6.247s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/__init__.py
+[6.249s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature.py
+[6.250s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature_array.py
+[6.250s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature_array_s.c
+[6.251s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature_polar.py
+[6.270s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature_polar_array.py
+[6.309s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature_polar_array_s.c
+[6.321s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature_polar_s.c
+[6.336s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature_s.c
+[6.337s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_results.py
+[6.337s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_results_s.c
+[6.339s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_c.so
+[6.339s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_fastrtps_c.so
+[6.339s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_introspection_c.so
+[6.339s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_fastrtps_c.so
+[6.340s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_introspection_c.so
+[6.340s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/robot_msgs_s__rosidl_typesupport_c.so
+[6.341s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/Feature.idl
+[6.341s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/FeatureArray.idl
+[6.341s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/FeaturePolar.idl
+[6.378s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/FeaturePolarArray.idl
+[6.405s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/Results.idl
+[6.405s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/Feature.msg
+[6.405s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/FeatureArray.msg
+[6.405s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/FeaturePolar.msg
+[6.418s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/FeaturePolarArray.msg
+[6.436s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/msg/Results.msg
+[6.437s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/ament_index/resource_index/package_run_dependencies/robot_msgs
+[6.437s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/ament_index/resource_index/parent_prefix_path/robot_msgs
+[6.438s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/environment/ament_prefix_path.sh
+[6.438s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/environment/ament_prefix_path.dsv
+[6.438s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/environment/path.sh
+[6.438s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/environment/path.dsv
+[6.438s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/local_setup.bash
+[6.438s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/local_setup.sh
+[6.439s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/local_setup.zsh
+[6.439s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/local_setup.dsv
+[6.439s] -- Symlinking: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.dsv
+[6.452s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/ament_index/resource_index/packages/robot_msgs
+[6.452s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/rosidl_cmake-extras.cmake
+[6.452s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.452s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.452s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[6.452s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[6.452s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.453s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.453s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/robot_msgsConfig.cmake
+[6.453s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/robot_msgsConfig-version.cmake
+[6.453s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.xml
+[6.453s] -- Installing: /home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_generator_c.so
+[6.454s] -- Set non-toolchain portion of runtime path of "/home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_generator_c.so" to ""
+[6.454s] -- Installing: /home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_fastrtps_c.so
+[6.454s] -- Set non-toolchain portion of runtime path of "/home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[6.454s] -- Installing: /home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_fastrtps_cpp.so
+[6.455s] -- Set non-toolchain portion of runtime path of "/home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.455s] -- Installing: /home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_introspection_c.so
+[6.455s] -- Set non-toolchain portion of runtime path of "/home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_introspection_c.so" to ""
+[6.455s] -- Installing: /home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_c.so
+[6.456s] -- Set non-toolchain portion of runtime path of "/home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_c.so" to ""
+[6.456s] -- Installing: /home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_introspection_cpp.so
+[6.456s] -- Set non-toolchain portion of runtime path of "/home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[6.456s] -- Installing: /home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_cpp.so
+[6.457s] -- Set non-toolchain portion of runtime path of "/home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_typesupport_cpp.so" to ""
+[6.501s] Listing '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs'...
+[6.501s] Compiling '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/__init__.py'...
+[6.501s] Listing '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg'...
+[6.501s] Compiling '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/__init__.py'...
+[6.501s] Compiling '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature.py'...
+[6.501s] Compiling '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature_array.py'...
+[6.501s] Compiling '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature_polar.py'...
+[6.501s] Compiling '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_feature_polar_array.py'...
+[6.501s] Compiling '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages/robot_msgs/msg/_results.py'...
+[6.507s] -- Installing: /home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_generator_py.so
+[6.508s] -- Set non-toolchain portion of runtime path of "/home/joao/ros2_ws/install/robot_msgs/lib/librobot_msgs__rosidl_generator_py.so" to ""
+[6.508s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_cExport.cmake
+[6.508s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_cExport-noconfig.cmake
+[6.509s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[6.509s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.509s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_cppExport.cmake
+[6.509s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.509s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.509s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cExport.cmake
+[6.509s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.509s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cExport.cmake
+[6.510s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[6.510s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[6.510s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.510s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cppExport.cmake
+[6.510s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/robot_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[6.510s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_pyExport.cmake
+[6.510s] -- Up-to-date: /home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake/export_robot_msgs__rosidl_generator_pyExport-noconfig.cmake
+[6.512s] Invoked command in '/home/joao/ros2_ws/build/robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/robot_msgs

@@ -1,0 +1,13 @@
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kvoid ParticleFilter::[01;32m[KmeasurementUpdate[m[K(robot_msgs::msg::FeatureArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:918:29:[m[K [01;31m[Kerror: [m[K‘[01m[Knum_poses[m[K’ was not declared in this scope
+  918 |         for (int i = 0; i < [01;31m[Knum_poses[m[K; ++i)
+      |                             [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:921:35:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator[][m[K’ (operand types are ‘[01m[Kconst geometry_msgs::msg::Pose_<std::allocator<void> >[m[K’ and ‘[01m[Kint[m[K’)
+  921 |             double dx = p.x - pose[01;31m[K[[m[K0];
+      |                                   [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:922:35:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator[][m[K’ (operand types are ‘[01m[Kconst geometry_msgs::msg::Pose_<std::allocator<void> >[m[K’ and ‘[01m[Kint[m[K’)
+  922 |             double dy = p.y - pose[01;31m[K[[m[K1];
+      |                                   [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

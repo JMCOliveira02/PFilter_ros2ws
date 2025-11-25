@@ -1,0 +1,25 @@
+/usr/bin/ld: libamcl_core.so: undefined reference to `vtable for YAML::BadConversion'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::detail::node_data::insert_map_pair(YAML::detail::node&, YAML::detail::node&)'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::detail::memory::create_node()'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::detail::node_data::set_null()'
+/usr/bin/ld: libamcl_core.so: undefined reference to `vtable for YAML::InvalidNode'
+/usr/bin/ld: libamcl_core.so: undefined reference to `typeinfo for YAML::InvalidNode'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::detail::node_data::set_scalar(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::detail::node_data::end()'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::detail::memory_holder::merge(YAML::detail::memory_holder&)'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::InvalidNode::~InvalidNode()'
+/usr/bin/ld: libamcl_core.so: undefined reference to `typeinfo for YAML::BadSubscript'
+/usr/bin/ld: libamcl_core.so: undefined reference to `typeinfo for YAML::BadConversion'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::detail::node_data::convert_to_map(std::shared_ptr<YAML::detail::memory_holder> const&)'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::detail::node_data::begin()'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::BadConversion::~BadConversion()'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::LoadFile(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: libamcl_core.so: undefined reference to `vtable for YAML::RepresentationException'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::BadSubscript::~BadSubscript()'
+/usr/bin/ld: libamcl_core.so: undefined reference to `vtable for YAML::Exception'
+/usr/bin/ld: libamcl_core.so: undefined reference to `YAML::detail::node_data::mark_defined()'
+/usr/bin/ld: libamcl_core.so: undefined reference to `vtable for YAML::BadSubscript'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/amcl.dir/build.make:285: amcl] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:213: CMakeFiles/amcl.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

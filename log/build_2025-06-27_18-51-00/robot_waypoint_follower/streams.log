@@ -1,0 +1,17 @@
+[1.722s] Invoking command in '/home/joao/ros2_ws/build/robot_waypoint_follower': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_waypoint_follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_waypoint_follower/build --no-deps symlink_data
+[2.110s] running develop
+[2.386s] running egg_info
+[2.413s] writing robot_waypoint_follower.egg-info/PKG-INFO
+[2.414s] writing dependency_links to robot_waypoint_follower.egg-info/dependency_links.txt
+[2.414s] writing entry points to robot_waypoint_follower.egg-info/entry_points.txt
+[2.414s] writing requirements to robot_waypoint_follower.egg-info/requires.txt
+[2.414s] writing top-level names to robot_waypoint_follower.egg-info/top_level.txt
+[2.468s] reading manifest file 'robot_waypoint_follower.egg-info/SOURCES.txt'
+[2.468s] writing manifest file 'robot_waypoint_follower.egg-info/SOURCES.txt'
+[2.497s] running build_ext
+[2.497s] Creating /home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages/robot-waypoint-follower.egg-link (link to .)
+[2.498s] Installing waypoint_follower script to /home/joao/ros2_ws/install/robot_waypoint_follower/lib/robot_waypoint_follower
+[2.498s] 
+[2.498s] Installed /home/joao/ros2_ws/build/robot_waypoint_follower
+[2.498s] running symlink_data
+[2.558s] Invoked command in '/home/joao/ros2_ws/build/robot_waypoint_follower' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_waypoint_follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_waypoint_follower/build --no-deps symlink_data

@@ -1,0 +1,268 @@
+[0.023s] Invoking command in '/home/joao/ros2_ws/build/robot_worlds': AMENT_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16
+[0.162s] [ 85%] Built target path_tracker
+[0.162s] [ 85%] Built target robot_worlds
+[0.162s] [100%] Built target fake_detector
+[0.189s] Invoked command in '/home/joao/ros2_ws/build/robot_worlds' returned '0': AMENT_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16
+[0.192s] Invoking command in '/home/joao/ros2_ws/build/robot_worlds': AMENT_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/joao/ros2_ws/build/robot_worlds
+[0.207s] -- Install configuration: ""
+[0.208s] -- Execute custom install script
+[0.209s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/include/robot_worlds/FakeDetector.hpp
+[0.210s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/include/robot_worlds/FeatureStruct.hpp
+[0.210s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/include/robot_worlds/MapLoader.hpp
+[0.211s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/include/robot_worlds/PathTracker.hpp
+[0.211s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/include/robot_worlds/RobotController.hpp
+[0.212s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//robot_controller.xml
+[0.212s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/lib/librobot_worlds.so
+[0.213s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/lib/robot_worlds/fake_detector
+[0.213s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/lib/robot_worlds/path_tracker
+[0.214s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//launch/controller_and_map_launch.py
+[0.215s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//launch/controller_launch.py
+[0.215s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//launch/fake_detector_launch.py
+[0.215s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//launch/just_controller.py
+[0.216s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//launch/path_tracker_launch.py
+[0.216s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//urdf/robot.urdf
+[0.218s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/4x4_one_box_1x1/4x4_one_box_1x1.pgm
+[0.219s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/4x4_one_box_1x1/4x4_one_box_1x1.yaml
+[0.219s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/4x4_one_box_1xpt5/4x4_one_box_1xpt5.pgm
+[0.220s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/4x4_one_box_1xpt5/4x4_one_box_1xpt5.yaml
+[0.220s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/4x4_one_cylinder_pt3/4x4_one_cylinder_pt3.pgm
+[0.220s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/4x4_one_cylinder_pt3/4x4_one_cylinder_pt3.yaml
+[0.221s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/4x4_two_cylinders_pt3/4x4_two_cylinders_pt3.pgm
+[0.221s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/4x4_two_cylinders_pt3/4x4_two_cylinders_pt3.yaml
+[0.222s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/iilab/iilab.pgm
+[0.222s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/iilab/iilab.yaml
+[0.222s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/square_five_boxes/square_five_boxes.pgm
+[0.223s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/square_five_boxes/square_five_boxes.yaml
+[0.224s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/square_no_box/square_no_box.pgm
+[0.224s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/square_no_box/square_no_box.yaml
+[0.224s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/square_one_box/square_one_box.pgm
+[0.225s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/square_one_box/square_one_box.yaml
+[0.226s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/square_two_boxes/square_two_boxes.pgm
+[0.226s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//maps/square_two_boxes/square_two_boxes.yaml
+[0.227s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//feature_maps/4x4_one_box_1x1.yaml
+[0.227s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//feature_maps/4x4_one_box_1xpt5.yaml
+[0.228s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//feature_maps/4x4_one_cylinder_pt3.yaml
+[0.228s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//feature_maps/4x4_two_cylinders_pt3.yaml
+[0.228s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//feature_maps/iilab.yaml
+[0.229s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//feature_maps/iilab_detection.yaml
+[0.229s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//feature_maps/plot_keypoints.py
+[0.230s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//feature_maps/square_box_rectangle.yaml
+[0.230s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//feature_maps/square_no_box.yaml
+[0.230s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//feature_maps/square_one_box.yaml
+[0.231s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//feature_maps/square_two_boxes.yaml
+[0.239s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/4x4_one_box_1x1/.4x4_one_box_1x1.jpg
+[0.239s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/4x4_one_box_1x1/.4x4_one_box_1x1.wbproj
+[0.240s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/4x4_one_box_1x1/4x4_one_box_1x1.wbt
+[0.240s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/4x4_one_box_1xpt5/.4x4_one_box_1xpt5.jpg
+[0.240s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/4x4_one_box_1xpt5/.4x4_one_box_1xpt5.wbproj
+[0.240s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/4x4_one_box_1xpt5/4x4_one_box_1xpt5.wbt
+[0.241s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/4x4_one_cylinder_pt3/.4x4_one_cylinder_pt3.wbproj
+[0.241s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/4x4_one_cylinder_pt3/4x4_one_cylinder_pt3.wbt
+[0.241s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/4x4_two_cylinders_pt3/.4x4_two_cylinders_.jpg
+[0.241s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/4x4_two_cylinders_pt3/.4x4_two_cylinders_pt3.wbproj
+[0.241s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/4x4_two_cylinders_pt3/4x4_two_cylinders_pt3.wbt
+[0.242s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/RGBD_test/.RGBD_test.jpg
+[0.242s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/RGBD_test/.RGBD_test.wbproj
+[0.242s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/RGBD_test/RGBD_test.wbt
+[0.243s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/calc.py
+[0.243s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/calc_2.py
+[0.244s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/.iilab.jpg
+[0.244s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/.iilab.wbproj
+[0.244s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/iilab.wbt
+[0.246s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/BeltConveyor.mtl
+[0.246s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/BeltConveyor.obj
+[0.246s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Chair.mtl
+[0.246s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Chair.obj
+[0.247s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/CircularDriveTable.mtl
+[0.247s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/CircularDriveTable.obj
+[0.247s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Monitor.mtl
+[0.247s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Monitor.obj
+[0.247s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/ProjectionTable.mtl
+[0.248s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/ProjectionTable.obj
+[0.248s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/ABB IRB 2600/Blender/ABB_IRB_2600.blend
+[0.249s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/ABB IRB 2600/Blender/ABB_IRB_2600.mtl
+[0.249s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/ABB IRB 2600/Blender/ABB_IRB_2600.obj
+[0.249s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/AGCMoses/Models/Bledner/agv_mosesNamedAndGrouped.blend
+[0.250s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/AGCMoses/Models/Bledner/agv_mosesNamedAndGrouped.mtl
+[0.251s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/AGCMoses/Models/Bledner/agv_mosesNamedAndGrouped.obj
+[0.251s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Jack/Models/Bledner/AssJackNamedAndGrouped.blend
+[0.252s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Jack/Models/Bledner/AssJackNamedAndGrouped.mtl
+[0.252s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Jack/Models/Bledner/AssJackNamedAndGrouped.obj
+[0.254s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Kuka LBR iiwa 14 R820/Model/Blender/Kuka LBR iiwa 14 R820.blend
+[0.254s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Kuka LBR iiwa 14 R820/Model/Blender/Kuka LBR iiwa 14 R820.mtl
+[0.255s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Kuka LBR iiwa 14 R820/Model/Blender/Kuka LBR iiwa 14 R820.obj
+[0.255s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Motoman/Models/Blender/Motoman.blend
+[0.255s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Motoman/Models/Blender/Motoman.mtl
+[0.255s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Motoman/Models/Blender/Motoman.obj
+[0.256s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Motoman/Models/Blender/MotomanYaskawaModified.blend
+[0.256s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Motoman/Models/Blender/MotomanYaskawaModified.mtl
+[0.256s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Motoman/Models/Blender/MotomanYaskawaModified.obj
+[0.257s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/Scuffy/Models/Blender/ScuffyAssNameAndGrouped.blend
+[0.258s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/UR10/Models/Blender/UR10.blend
+[0.259s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/UR5/Blender/UR5.blend
+[0.260s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Robots/URMobileRobot/Models/Blender/UR10BaseMobileRobot.blend
+[0.260s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/TV+Stand.mtl
+[0.261s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/TV+Stand.obj
+[0.261s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Table.mtl
+[0.261s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/Table.obj
+[0.261s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/TreeConveyorSytem.mtl
+[0.262s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/TreeConveyorSytem.obj
+[0.262s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/armazemverticalassNameAndGrouped.mtl
+[0.263s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/armazemverticalassNameAndGrouped.obj
+[0.263s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/asscompletaOriginalNameAndGrouped.blend1.mtl
+[0.263s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/asscompletaOriginalNameAndGrouped.blend1.obj
+[0.264s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/assmcNameAndGrouped.mtl
+[0.264s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/assmcNameAndGrouped.obj
+[0.264s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/bastidorpaleteNameAndGrouped.mtl
+[0.266s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/bastidorpaleteNameAndGrouped.obj
+[0.266s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/desktop_pc.mtl
+[0.266s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/desktop_pc.obj
+[0.267s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/haasMiniMill.mtl
+[0.267s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/haasMiniMill.obj
+[0.267s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/iiIabModified.fbx
+[0.267s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/iilab.mtl
+[0.268s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab copy/objects/iilab.obj
+[0.268s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/.iilab.jpg
+[0.268s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/.iilab.wbproj
+[0.268s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/iilab.wbt
+[0.269s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/BeltConveyor.mtl
+[0.270s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/BeltConveyor.obj
+[0.270s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Chair.mtl
+[0.271s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Chair.obj
+[0.272s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/CircularDriveTable.mtl
+[0.272s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/CircularDriveTable.obj
+[0.272s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Monitor.mtl
+[0.273s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Monitor.obj
+[0.274s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/ProjectionTable.mtl
+[0.274s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/ProjectionTable.obj
+[0.275s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/ABB IRB 2600/Blender/ABB_IRB_2600.blend
+[0.276s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/ABB IRB 2600/Blender/ABB_IRB_2600.mtl
+[0.276s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/ABB IRB 2600/Blender/ABB_IRB_2600.obj
+[0.278s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/AGCMoses/Models/Bledner/agv_mosesNamedAndGrouped.blend
+[0.278s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/AGCMoses/Models/Bledner/agv_mosesNamedAndGrouped.mtl
+[0.279s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/AGCMoses/Models/Bledner/agv_mosesNamedAndGrouped.obj
+[0.280s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Jack/Models/Bledner/AssJackNamedAndGrouped.blend
+[0.280s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Jack/Models/Bledner/AssJackNamedAndGrouped.mtl
+[0.281s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Jack/Models/Bledner/AssJackNamedAndGrouped.obj
+[0.282s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Kuka LBR iiwa 14 R820/Model/Blender/Kuka LBR iiwa 14 R820.blend
+[0.283s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Kuka LBR iiwa 14 R820/Model/Blender/Kuka LBR iiwa 14 R820.mtl
+[0.283s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Kuka LBR iiwa 14 R820/Model/Blender/Kuka LBR iiwa 14 R820.obj
+[0.284s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Motoman/Models/Blender/Motoman.blend
+[0.285s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Motoman/Models/Blender/Motoman.mtl
+[0.286s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Motoman/Models/Blender/Motoman.obj
+[0.286s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Motoman/Models/Blender/MotomanYaskawaModified.blend
+[0.286s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Motoman/Models/Blender/MotomanYaskawaModified.mtl
+[0.287s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Motoman/Models/Blender/MotomanYaskawaModified.obj
+[0.288s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/Scuffy/Models/Blender/ScuffyAssNameAndGrouped.blend
+[0.290s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/UR10/Models/Blender/UR10.blend
+[0.291s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/UR5/Blender/UR5.blend
+[0.292s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Robots/URMobileRobot/Models/Blender/UR10BaseMobileRobot.blend
+[0.293s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/TV+Stand.mtl
+[0.293s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/TV+Stand.obj
+[0.294s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Table.mtl
+[0.294s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/Table.obj
+[0.295s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/TreeConveyorSytem.mtl
+[0.295s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/TreeConveyorSytem.obj
+[0.295s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/armazemverticalassNameAndGrouped.mtl
+[0.296s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/armazemverticalassNameAndGrouped.obj
+[0.296s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/asscompletaOriginalNameAndGrouped.blend1.mtl
+[0.297s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/asscompletaOriginalNameAndGrouped.blend1.obj
+[0.297s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/assmcNameAndGrouped.mtl
+[0.298s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/assmcNameAndGrouped.obj
+[0.298s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/bastidorpaleteNameAndGrouped.mtl
+[0.299s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/bastidorpaleteNameAndGrouped.obj
+[0.299s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/desktop_pc.mtl
+[0.300s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/desktop_pc.obj
+[0.301s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/haasMiniMill.mtl
+[0.301s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/haasMiniMill.obj
+[0.301s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/iiIabModified.fbx
+[0.302s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/iilab.mtl
+[0.302s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab/objects/iilab.obj
+[0.302s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/iilab_with_objects.wbt
+[0.303s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/BeltConveyor.mtl
+[0.303s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/BeltConveyor.obj
+[0.303s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Chair.mtl
+[0.304s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Chair.obj
+[0.304s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/CircularDriveTable.mtl
+[0.305s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/CircularDriveTable.obj
+[0.305s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Monitor.mtl
+[0.305s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Monitor.obj
+[0.305s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/ProjectionTable.mtl
+[0.306s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/ProjectionTable.obj
+[0.308s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/ABB IRB 2600/Blender/ABB_IRB_2600.blend
+[0.309s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/ABB IRB 2600/Blender/ABB_IRB_2600.mtl
+[0.309s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/ABB IRB 2600/Blender/ABB_IRB_2600.obj
+[0.310s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/AGCMoses/Models/Bledner/agv_mosesNamedAndGrouped.blend
+[0.310s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/AGCMoses/Models/Bledner/agv_mosesNamedAndGrouped.mtl
+[0.311s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/AGCMoses/Models/Bledner/agv_mosesNamedAndGrouped.obj
+[0.311s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Jack/Models/Bledner/AssJackNamedAndGrouped.blend
+[0.312s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Jack/Models/Bledner/AssJackNamedAndGrouped.mtl
+[0.312s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Jack/Models/Bledner/AssJackNamedAndGrouped.obj
+[0.315s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Kuka LBR iiwa 14 R820/Model/Blender/Kuka LBR iiwa 14 R820.blend
+[0.315s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Kuka LBR iiwa 14 R820/Model/Blender/Kuka LBR iiwa 14 R820.mtl
+[0.316s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Kuka LBR iiwa 14 R820/Model/Blender/Kuka LBR iiwa 14 R820.obj
+[0.317s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Motoman/Models/Blender/Motoman.blend
+[0.317s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Motoman/Models/Blender/Motoman.mtl
+[0.318s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Motoman/Models/Blender/Motoman.obj
+[0.318s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Motoman/Models/Blender/MotomanYaskawaModified.blend
+[0.318s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Motoman/Models/Blender/MotomanYaskawaModified.mtl
+[0.319s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Motoman/Models/Blender/MotomanYaskawaModified.obj
+[0.320s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/Scuffy/Models/Blender/ScuffyAssNameAndGrouped.blend
+[0.321s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/UR10/Models/Blender/UR10.blend
+[0.321s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/UR5/Blender/UR5.blend
+[0.322s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Robots/URMobileRobot/Models/Blender/UR10BaseMobileRobot.blend
+[0.323s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/TV+Stand.mtl
+[0.323s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/TV+Stand.obj
+[0.323s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Table.mtl
+[0.324s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/Table.obj
+[0.324s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/TreeConveyorSytem.mtl
+[0.325s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/TreeConveyorSytem.obj
+[0.325s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/armazemverticalassNameAndGrouped.mtl
+[0.326s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/armazemverticalassNameAndGrouped.obj
+[0.326s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/asscompletaOriginalNameAndGrouped.blend1.mtl
+[0.326s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/asscompletaOriginalNameAndGrouped.blend1.obj
+[0.327s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/assmcNameAndGrouped.mtl
+[0.327s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/assmcNameAndGrouped.obj
+[0.327s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/bastidorpaleteNameAndGrouped.mtl
+[0.327s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/bastidorpaleteNameAndGrouped.obj
+[0.328s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/desktop_pc.mtl
+[0.328s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/desktop_pc.obj
+[0.328s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/haasMiniMill.mtl
+[0.329s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/haasMiniMill.obj
+[0.329s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/iiIabModified.fbx
+[0.330s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/iilab_with_objects/objects/iilab.obj
+[0.330s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/square_box_rectangle/.square_box_rectangle.jpg
+[0.331s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/square_box_rectangle/.square_box_rectangle.wbproj
+[0.331s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/square_box_rectangle/square_box_rectangle.wbt
+[0.331s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/square_no_box/.square_no_box.jpg
+[0.332s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/square_no_box/.square_no_box.wbproj
+[0.332s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/square_no_box/square_no_box.wbt
+[0.333s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/square_one_box/.square_one_box.wbproj
+[0.334s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/square_one_box/square_one_box.wbt
+[0.334s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/square_two_boxes/.square_two_boxes.jpg
+[0.334s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/square_two_boxes/.square_two_boxes.wbproj
+[0.335s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//worlds/square_two_boxes/square_two_boxes.wbt
+[0.335s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//rviz/Paths.rviz
+[0.336s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//rviz/corners_orientation.rviz
+[0.336s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds//rviz/tf_and_map.rviz
+[0.337s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/environment/library_path.sh
+[0.337s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/environment/library_path.dsv
+[0.338s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/ament_index/resource_index/package_run_dependencies/robot_worlds
+[0.339s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/ament_index/resource_index/parent_prefix_path/robot_worlds
+[0.340s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/environment/ament_prefix_path.sh
+[0.340s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/environment/ament_prefix_path.dsv
+[0.340s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/environment/path.sh
+[0.340s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/environment/path.dsv
+[0.341s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/local_setup.bash
+[0.341s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/local_setup.sh
+[0.342s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/local_setup.zsh
+[0.342s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/local_setup.dsv
+[0.342s] -- Symlinking: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.dsv
+[0.362s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/ament_index/resource_index/packages/robot_worlds
+[0.363s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/ament_index/resource_index/webots_ros2_driver__pluginlib__plugin/robot_worlds
+[0.364s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.364s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/cmake/ament_cmake_export_libraries-extras.cmake
+[0.364s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/cmake/robot_worldsConfig.cmake
+[0.365s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/cmake/robot_worldsConfig-version.cmake
+[0.365s] -- Up-to-date symlink: /home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.xml
+[0.369s] Invoked command in '/home/joao/ros2_ws/build/robot_worlds' returned '0': AMENT_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/joao/ros2_ws/build/robot_worlds

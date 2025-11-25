@@ -1,0 +1,16 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o[0m
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:998:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid ParticleFilter::[01;32m[KupdatePoseWithOdometry[m[K()[m[K’
+  998 | void [01;31m[KParticleFilter[m[K::updatePoseWithOdometry()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:998:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid ParticleFilter::[01;32m[KupdatePoseWithOdometry[m[K()[m[K’
+In file included from [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:86:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass ParticleFilter[m[K’ defined here
+   86 | class [01;36m[KParticleFilter[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kvoid ParticleFilter::[01;32m[KcomputeEstimatedPose[m[K()[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1080:9:[m[K [01;31m[Kerror: [m[K‘[01m[KupdatePoseWithOdometry[m[K’ was not declared in this scope
+ 1080 |         [01;31m[KupdatePoseWithOdometry[m[K();
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

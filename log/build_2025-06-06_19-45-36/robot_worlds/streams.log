@@ -1,0 +1,76 @@
+[0.013s] Invoking command in '/home/joao/ros2_ws/build/robot_worlds': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16
+[0.050s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.303s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.310s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.339s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.348s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.361s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.375s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.445s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.447s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.530s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.601s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.615s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.630s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.656s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.684s] -- Found tf2: 0.36.10 (/opt/ros/jazzy/share/tf2/cmake)
+[0.690s] -- Found tf2_ros: 0.36.10 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[0.806s] -- Found tf2_geometry_msgs: 0.36.10 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[0.810s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[0.811s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.814s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[0.848s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.857s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.859s] -- Found pluginlib: 5.4.2 (/opt/ros/jazzy/share/pluginlib/cmake)
+[0.862s] -- Found webots_ros2_driver: 2025.0.0 (/opt/ros/jazzy/share/webots_ros2_driver/cmake)
+[0.935s] -- Found robot_msgs: 0.0.0 (/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake)
+[1.079s] -- Configuring done (1.0s)
+[1.129s] -- Generating done (0.0s)
+[1.138s] -- Build files have been written to: /home/joao/ros2_ws/build/robot_worlds
+[1.203s] [ 14%] [32mBuilding CXX object CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o[0m
+[1.205s] [ 57%] Built target fake_detector
+[1.206s] [ 85%] Built target path_tracker
+[3.591s] In file included from [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:1[m[K:
+[3.591s] [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/RobotController.hpp:46:44:[m[K [01;31m[Kerror: [m[K‘[01m[KPoseStamped[m[K’ is not a member of ‘[01m[Kgeometry_msgs::msg[m[K’
+[3.591s]    46 |   rclcpp::Subscription<geometry_msgs::msg::[01;31m[KPoseStamped[m[K>::SharedPtr
+[3.591s]       |                                            [01;31m[K^~~~~~~~~~~[m[K
+[3.592s] [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/RobotController.hpp:46:55:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.592s]    46 |   rclcpp::Subscription<geometry_msgs::msg::PoseStamped[01;31m[K>[m[K::SharedPtr
+[3.592s]       |                                                       [01;31m[K^[m[K
+[3.592s] [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/RobotController.hpp:46:55:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[3.592s] [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/RobotController.hpp:46:55:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[3.592s] [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/RobotController.hpp:46:55:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[3.592s] [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/RobotController.hpp:46:58:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[3.592s]    46 |   rclcpp::Subscription<geometry_msgs::msg::PoseStamped>::[01;31m[KSharedPtr[m[K
+[3.592s]       |                                                          [01;31m[K^~~~~~~~~[m[K
+[3.592s]       |                                                                   [32m[K;[m[K
+[3.596s] [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/RobotController.hpp:47:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_position_subscription_[m[K’ does not name a type
+[3.596s]    47 |       [01;31m[Kset_position_subscription_[m[K;
+[3.596s]       |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.614s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K In member function ‘[01m[Kvirtual void robot_controller::RobotController::[01;32m[Kinit[m[K(webots_ros2_driver::WebotsNode*, std::unordered_map<std::__cxx11::basic_string<char>, std::__cxx11::basic_string<char> >&)[m[K’:
+[3.615s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:50:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_position_subscription_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_destroy_subscription[m[K’?
+[3.615s]    50 |   [01;31m[Kset_position_subscription_[m[K = node->create_subscription<geometry_msgs::msg::PoseStamped>(
+[3.615s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.615s]       |   [32m[Krmw_destroy_subscription[m[K
+[3.616s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:50:78:[m[K [01;31m[Kerror: [m[K‘[01m[KPoseStamped[m[K’ is not a member of ‘[01m[Kgeometry_msgs::msg[m[K’
+[3.616s]    50 |   set_position_subscription_ = node->create_subscription<geometry_msgs::msg::[01;31m[KPoseStamped[m[K>(
+[3.616s]       |                                                                              [01;31m[K^~~~~~~~~~~[m[K
+[3.616s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:52:40:[m[K [01;31m[Kerror: [m[K‘[01m[KPoseStamped[m[K’ in namespace ‘[01m[Kgeometry_msgs::msg[m[K’ does not name a type
+[3.616s]    52 |       [this](const geometry_msgs::msg::[01;31m[KPoseStamped[m[K::SharedPtr msg){
+[3.616s]       |                                        [01;31m[K^~~~~~~~~~~[m[K
+[3.616s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K In lambda function:
+[3.616s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:60:4:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+[3.616s]    60 |   )[01;31m[K;[m[K
+[3.616s]       |    [01;31m[K^[m[K
+[3.616s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K In member function ‘[01m[Kvirtual void robot_controller::RobotController::[01;32m[Kinit[m[K(webots_ros2_driver::WebotsNode*, std::unordered_map<std::__cxx11::basic_string<char>, std::__cxx11::basic_string<char> >&)[m[K’:
+[3.617s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:60:4:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[3.617s]    60 |   )[01;31m[K;[m[K
+[3.617s]       |    [01;31m[K^[m[K
+[3.617s]       |    [32m[K)[m[K
+[3.617s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:50:90:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[3.617s]    50 |   set_position_subscription_ = node->create_subscription<geometry_msgs::msg::PoseStamped>[01;36m[K([m[K
+[3.617s]       |                                                                                          [01;36m[K^[m[K
+[6.146s] gmake[2]: *** [CMakeFiles/robot_worlds.dir/build.make:76: CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o] Error 1
+[6.146s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_worlds.dir/all] Error 2
+[6.147s] gmake: *** [Makefile:146: all] Error 2
+[6.151s] Invoked command in '/home/joao/ros2_ws/build/robot_worlds' returned '2': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16

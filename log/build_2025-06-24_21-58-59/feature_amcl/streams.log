@@ -1,0 +1,23 @@
+[0.028s] Invoking command in '/home/joao/ros2_ws/build/feature_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16
+[0.379s] [ 20%] Built target map_lib
+[0.379s] [ 50%] Built target pf_lib
+[0.379s] [ 62%] Built target motions_lib
+[0.379s] [ 83%] Built target sensors_lib
+[0.379s] [ 87%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m
+[3.620s] In file included from [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:23[m[K:
+[3.621s] [01m[K/home/joao/ros2_ws/src/feature_amcl/include/nav2_amcl/amcl_node.hpp:360:22:[m[K [01;31m[Kerror: [m[K‘[01m[KFeaturePtr[m[K’ was not declared in this scope; did you mean ‘[01m[Kmap_features::FeaturePtr[m[K’?
+[3.621s]   360 |   static std::vector<[01;31m[KFeaturePtr[m[K> global_features_;
+[3.621s]       |                      [01;31m[K^~~~~~~~~~[m[K
+[3.621s]       |                      [32m[Kmap_features::FeaturePtr[m[K
+[3.621s] In file included from [01m[K/home/joao/ros2_ws/src/feature_amcl/include/nav2_amcl/amcl_node.hpp:36[m[K:
+[3.621s] [01m[K/home/joao/ros2_ws/src/feature_amcl/include/nav2_amcl/FeatureStruct.hpp:27:11:[m[K [01;36m[Knote: [m[K‘[01m[Kmap_features::FeaturePtr[m[K’ declared here
+[3.621s]    27 |     using [01;36m[KFeaturePtr[m[K = std::shared_ptr<Feature>;
+[3.622s]       |           [01;36m[K^~~~~~~~~~[m[K
+[3.622s] [01m[K/home/joao/ros2_ws/src/feature_amcl/include/nav2_amcl/amcl_node.hpp:360:32:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.622s]   360 |   static std::vector<FeaturePtr[01;31m[K>[m[K global_features_;
+[3.622s]       |                                [01;31m[K^[m[K
+[3.622s] [01m[K/home/joao/ros2_ws/src/feature_amcl/include/nav2_amcl/amcl_node.hpp:360:32:[m[K [01;31m[Kerror: [m[Ktemplate argument 2 is invalid
+[9.198s] gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+[9.199s] gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2
+[9.200s] gmake: *** [Makefile:146: all] Error 2
+[9.203s] Invoked command in '/home/joao/ros2_ws/build/feature_amcl' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16

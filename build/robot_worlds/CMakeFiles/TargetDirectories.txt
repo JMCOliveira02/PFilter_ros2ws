@@ -1,0 +1,12 @@
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/uninstall.dir
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/robot_worlds_uninstall.dir
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/robot_worlds.dir
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/fake_detector.dir
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/path_tracker.dir
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/test.dir
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/edit_cache.dir
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/rebuild_cache.dir
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/list_install_components.dir
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/install.dir
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/install/local.dir
+/home/joao/ros2_ws/build/robot_worlds/CMakeFiles/install/strip.dir

@@ -1,0 +1,54 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o[0m
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In constructor ‘[01m[KParticleFilter::[01;32m[KParticleFilter[m[K()[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:76:36:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KParticleFilter[m[K’ does not have any field named ‘[01m[Klast_x_[m[K’
+   76 |                                    [01;31m[Klast_x_[m[K(0.0), last_y_(0.0), last_theta_(0.0), iterationCounter(0.0),
+      |                                    [01;31m[K^~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:76:50:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KParticleFilter[m[K’ does not have any field named ‘[01m[Klast_y_[m[K’
+   76 |                                    last_x_(0.0), [01;31m[Klast_y_[m[K(0.0), last_theta_(0.0), iterationCounter(0.0),
+      |                                                  [01;31m[K^~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:76:64:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KParticleFilter[m[K’ does not have any field named ‘[01m[Klast_theta_[m[K’
+   76 |                                 last_x_(0.0), last_y_(0.0), [01;31m[Klast_theta_[m[K(0.0), iterationCounter(0.0),
+      |                                                             [01;31m[K^~~~~~~~~~~[m[K
+
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kvoid ParticleFilter::[01;32m[KstoreMapMessage[m[K(robot_msgs::msg::FeatureArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:433:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_x[m[K’ was not declared in this scope
+  433 |     delta_x = abs([01;31m[Kodom_x[m[K - last_update_x);
+      |                   [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:433:28:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_update_x[m[K’ was not declared in this scope; did you mean ‘[01m[Klast_update_x_[m[K’?
+  433 |     delta_x = abs(odom_x - [01;31m[Klast_update_x[m[K);
+      |                            [01;31m[K^~~~~~~~~~~~~[m[K
+      |                            [32m[Klast_update_x_[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:434:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_y[m[K’ was not declared in this scope
+  434 |     delta_y = abs([01;31m[Kodom_y[m[K - last_update_y);
+      |                   [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:434:28:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_update_y[m[K’ was not declared in this scope; did you mean ‘[01m[Klast_update_y_[m[K’?
+  434 |     delta_y = abs(odom_y - [01;31m[Klast_update_y[m[K);
+      |                            [01;31m[K^~~~~~~~~~~~~[m[K
+      |                            [32m[Klast_update_y_[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:435:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_theta[m[K’ was not declared in this scope
+  435 |     delta_theta = abs([01;31m[Kodom_theta[m[K - last_update_theta);
+      |                       [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:435:36:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_update_theta[m[K’ was not declared in this scope; did you mean ‘[01m[Klast_update_theta_[m[K’?
+  435 |     delta_theta = abs(odom_theta - [01;31m[Klast_update_theta[m[K);
+      |                                    [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+      |                                    [32m[Klast_update_theta_[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:437:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdelta_distance[m[K’ was not declared in this scope
+  437 |     if ([01;31m[Kdelta_distance[m[K > motion_delta_distance_ || std::abs(delta_theta_odom) > motion_delta_angle_)
+      |         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:437:61:[m[K [01;31m[Kerror: [m[K‘[01m[Kdelta_theta_odom[m[K’ was not declared in this scope; did you mean ‘[01m[Kdelta_theta[m[K’?
+  437 |     if (delta_distance > motion_delta_distance_ || std::abs([01;31m[Kdelta_theta_odom[m[K) > motion_delta_angle_)
+      |                                                             [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |                                                             [32m[Kdelta_theta[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kvoid ParticleFilter::[01;32m[KmotionUpdate[m[K(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:680:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_x[m[K’ was not declared in this scope
+  680 |     [01;31m[Kodom_x[m[K = msg->pose.pose.position.x;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:681:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_y[m[K’ was not declared in this scope
+  681 |     [01;31m[Kodom_y[m[K = msg->pose.pose.position.y;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:690:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_theta[m[K’ was not declared in this scope
+  690 |     tf2::Matrix3x3(odom_q).getRPY(roll, pitch, [01;31m[Kodom_theta[m[K);
+      |                                                [01;31m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

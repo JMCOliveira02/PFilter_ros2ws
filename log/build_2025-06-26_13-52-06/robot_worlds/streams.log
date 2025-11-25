@@ -1,0 +1,69 @@
+[0.014s] Invoking command in '/home/joao/ros2_ws/build/robot_worlds': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16
+[0.105s] [ 42%] [32mBuilding CXX object CMakeFiles/path_tracker.dir/src/PathTracker.cpp.o[0m
+[0.105s] [ 42%] Built target robot_worlds
+[0.107s] [ 85%] Built target fake_detector
+[0.632s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:30:29:[m[K [01;35m[Kwarning: [m[Kcharacter constant too long for its type
+[0.632s]    30 |     this->declare_parameter([01;35m[K'filename'[m[K, std::string(""));
+[0.632s]       |                             [01;35m[K^~~~~~~~~~[m[K
+[0.632s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:31:25:[m[K [01;35m[Kwarning: [m[Kcharacter constant too long for its type
+[0.632s]    31 |     this->get_parameter([01;35m[K'filename'[m[K, trial_type)
+[0.632s]       |                         [01;35m[K^~~~~~~~~~[m[K
+[3.033s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:[m[K In constructor ‘[01m[KPathTracker::[01;32m[KPathTracker[m[K()[m[K’:
+[3.033s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:30:28:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KPathTracker::declare_parameter(int, std::string)[m[K’
+[3.033s]    30 |     [01;31m[Kthis->declare_parameter('filename', std::string(""))[m[K;
+[3.034s]       |     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.034s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[3.034s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[3.034s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+[3.034s]                  from [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:4[m[K,
+[3.034s]                  from [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:1[m[K:
+[3.034s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:500:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> auto rclcpp::Node::[01;32m[Kdeclare_parameter[m[K(const std::string&, const ParameterT&, const rcl_interfaces::msg::ParameterDescriptor&, bool)[m[K’
+[3.034s]   500 |   [01;36m[Kdeclare_parameter[m[K(
+[3.034s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[3.034s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:500:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.034s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:30:29:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[K1851878757[m[K’ (type ‘[01m[Kint[m[K’) to type ‘[01m[Kconst std::string&[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>&[m[K’}
+[3.035s]    30 |     this->declare_parameter([01;36m[K'filename'[m[K, std::string(""));
+[3.035s]       |                             [01;36m[K^~~~~~~~~~[m[K
+[3.035s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:513:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> auto rclcpp::Node::[01;32m[Kdeclare_parameter[m[K(const std::string&, const rcl_interfaces::msg::ParameterDescriptor&, bool)[m[K’
+[3.035s]   513 |   [01;36m[Kdeclare_parameter[m[K(
+[3.035s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[3.035s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:513:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.035s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:30:28:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[KParameterT[m[K’
+[3.035s]    30 |     [01;36m[Kthis->declare_parameter('filename', std::string(""))[m[K;
+[3.035s]       |     [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.035s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:445:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::[01;32m[Kdeclare_parameter[m[K(const std::string&, const rclcpp::ParameterValue&, const rcl_interfaces::msg::ParameterDescriptor&, bool)[m[K’
+[3.035s]   445 |   [01;36m[Kdeclare_parameter[m[K(
+[3.035s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[3.035s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:446:25:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kint[m[K’ to ‘[01m[Kconst std::string&[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>&[m[K’}
+[3.036s]   446 |     [01;36m[Kconst std::string & name[m[K,
+[3.036s]       |     [01;36m[K~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[3.036s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:470:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::[01;32m[Kdeclare_parameter[m[K(const std::string&, rclcpp::ParameterType, const rcl_interfaces::msg::ParameterDescriptor&, bool)[m[K’
+[3.036s]   470 |   [01;36m[Kdeclare_parameter[m[K(
+[3.036s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[3.036s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:471:25:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kint[m[K’ to ‘[01m[Kconst std::string&[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>&[m[K’}
+[3.036s]   471 |     [01;36m[Kconst std::string & name[m[K,
+[3.036s]       |     [01;36m[K~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[3.036s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:31:24:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KPathTracker::get_parameter(int, std::string&)[m[K’
+[3.036s]    31 |     [01;31m[Kthis->get_parameter('filename', trial_type)[m[K
+[3.036s]       |     [01;31m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.036s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:819:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> bool rclcpp::Node::[01;32m[Kget_parameter[m[K(const std::string&, ParameterT&) const[m[K’
+[3.036s]   819 |   [01;36m[Kget_parameter[m[K(const std::string & name, ParameterT & parameter) const;
+[3.037s]       |   [01;36m[K^~~~~~~~~~~~~[m[K
+[3.037s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:819:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.037s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:31:25:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[K1851878757[m[K’ (type ‘[01m[Kint[m[K’) to type ‘[01m[Kconst std::string&[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>&[m[K’}
+[3.037s]    31 |     this->get_parameter([01;36m[K'filename'[m[K, trial_type)
+[3.037s]       |                         [01;36m[K^~~~~~~~~~[m[K
+[3.037s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:783:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Parameter rclcpp::Node::[01;32m[Kget_parameter[m[K(const std::string&) const[m[K’
+[3.037s]   783 |   [01;36m[Kget_parameter[m[K(const std::string & name) const;
+[3.037s]       |   [01;36m[K^~~~~~~~~~~~~[m[K
+[3.037s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:783:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 2 provided
+[3.037s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:802:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kbool rclcpp::Node::[01;32m[Kget_parameter[m[K(const std::string&, rclcpp::Parameter&) const[m[K’
+[3.037s]   802 |   [01;36m[Kget_parameter[m[K(const std::string & name, rclcpp::Parameter & parameter) const;
+[3.037s]       |   [01;36m[K^~~~~~~~~~~~~[m[K
+[3.038s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:802:37:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kint[m[K’ to ‘[01m[Kconst std::string&[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>&[m[K’}
+[3.038s]   802 |   get_parameter([01;36m[Kconst std::string & name[m[K, rclcpp::Parameter & parameter) const;
+[3.038s]       |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[5.329s] gmake[2]: *** [CMakeFiles/path_tracker.dir/build.make:76: CMakeFiles/path_tracker.dir/src/PathTracker.cpp.o] Error 1
+[5.330s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/path_tracker.dir/all] Error 2
+[5.330s] gmake: *** [Makefile:146: all] Error 2
+[5.333s] Invoked command in '/home/joao/ros2_ws/build/robot_worlds' returned '2': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16

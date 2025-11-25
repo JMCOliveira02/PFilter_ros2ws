@@ -1,0 +1,5 @@
+/home/joao/ros2_ws/build/robot_msgs/rosidl_adapter/robot_msgs:msg/Feature.idl
+/home/joao/ros2_ws/build/robot_msgs/rosidl_adapter/robot_msgs:msg/FeatureArray.idl
+/home/joao/ros2_ws/build/robot_msgs/rosidl_adapter/robot_msgs:msg/FeaturePolar.idl
+/home/joao/ros2_ws/build/robot_msgs/rosidl_adapter/robot_msgs:msg/FeaturePolarArray.idl
+/home/joao/ros2_ws/build/robot_msgs/rosidl_adapter/robot_msgs:msg/Results.idl

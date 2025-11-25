@@ -1,0 +1,12 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o[0m
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kdouble ParticleFilter::[01;32m[KcomputeLikelihoodFeatureKDtree[m[K(const Particle&, double, double, double, double, double, double, double, double, const std::string&, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:742:40:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kif[m[K’
+  742 |     min_angle = min_angle * M_PI/ 180.0
+      |                                        [01;31m[K^[m[K
+      |                                        [32m[K;[m[K
+......
+  747 |     [32m[Kif[m[K(min_dist == -1 || min_angle == 222)
+      |     [32m[K~~[m[K                                  
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

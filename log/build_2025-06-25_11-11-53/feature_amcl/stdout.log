@@ -1,0 +1,5 @@
+[ 40%] Built target map_lib
+[ 48%] Built target pf_lib
+[ 60%] Built target motions_lib
+[ 80%] Built target sensors_lib
+[ 84%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m

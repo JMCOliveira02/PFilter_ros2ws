@@ -1,0 +1,24 @@
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/opt/ros/jazzy/include/message_filters/message_filters/subscriber.h:41[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/nav2_amcl/include/nav2_amcl/amcl_node.hpp:32[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:23[m[K:
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:[m[K In member function ‘[01m[Kbool nav2_amcl::AmclNode::[01;32m[KupdateFilter[m[K(const int&, const sensor_msgs::msg::LaserScan_<std::allocator<void> >::ConstSharedPtr&, const pf_vector_t&)[m[K’:
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:1029:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kduration[m[K’ was not declared in this scope
+ 1029 |                 [01;31m[Kduration[m[K.count(), duration_ms.count());
+      |                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:1029:17:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+In file included from [01m[K/usr/include/c++/13/chrono:41[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/utilities.hpp:18[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:25[m[K:
+[01m[K/usr/include/c++/13/bits/chrono.h:62:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::chrono::duration[m[K’
+   62 |       class [01;36m[Kduration[m[K;
+      |             [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/chrono.h:62:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::chrono::duration[m[K’
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:1029:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kduration_ms[m[K’ was not declared in this scope; did you mean ‘[01m[Krcl_duration_s[m[K’?
+ 1029 |                 duration.count(), [01;31m[Kduration_ms[m[K.count());
+      |                                   [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

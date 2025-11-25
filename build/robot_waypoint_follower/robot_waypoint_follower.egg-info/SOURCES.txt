@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+resource/robot_waypoint_follower
+robot_waypoint_follower/__init__.py
+robot_waypoint_follower/waypoint_follower.py
+robot_waypoint_follower.egg-info/PKG-INFO
+robot_waypoint_follower.egg-info/SOURCES.txt
+robot_waypoint_follower.egg-info/dependency_links.txt
+robot_waypoint_follower.egg-info/entry_points.txt
+robot_waypoint_follower.egg-info/requires.txt
+robot_waypoint_follower.egg-info/top_level.txt
+robot_waypoint_follower.egg-info/zip-safe

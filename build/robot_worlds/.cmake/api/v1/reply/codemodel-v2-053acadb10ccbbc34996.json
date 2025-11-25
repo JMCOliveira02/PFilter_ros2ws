@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-48698afd781aff6e098a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "robot_worlds",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "fake_detector::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fake_detector-05ae33c02a9cd933398c.json",
+					"name" : "fake_detector",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "path_tracker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-path_tracker-3ca8e33c80181c0f8e5c.json",
+					"name" : "path_tracker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_worlds::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_worlds-d858f1e8e56906c7d78e.json",
+					"name" : "robot_worlds",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_worlds_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_worlds_uninstall-7a2ff1085888e2cd77ca.json",
+					"name" : "robot_worlds_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-de95a359d114addce106.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/joao/ros2_ws/build/robot_worlds",
+		"source" : "/home/joao/ros2_ws/src/robot_worlds"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

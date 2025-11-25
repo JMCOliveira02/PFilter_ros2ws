@@ -1,0 +1,78 @@
+[0.030s] Invoking command in '/home/joao/ros2_ws/build/feature_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16
+[0.335s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.337s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.342s] -- Found nav2_common: 1.3.6 (/opt/ros/jazzy/share/nav2_common/cmake)
+[0.342s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.371s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.380s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.392s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.407s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.488s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.489s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.568s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.644s] -- Found rclcpp_lifecycle: 28.1.9 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[0.676s] -- Found rclcpp_components: 28.1.9 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[0.707s] -- Found message_filters: 4.11.6 (/opt/ros/jazzy/share/message_filters/cmake)
+[0.724s] -- Found tf2_geometry_msgs: 0.36.10 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[0.742s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[0.743s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.840s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.870s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.897s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[0.915s] -- Found nav2_util: 1.3.6 (/opt/ros/jazzy/share/nav2_util/cmake)
+[1.078s] -- Found pluginlib: 5.4.2 (/opt/ros/jazzy/share/pluginlib/cmake)
+[1.081s] -- Found robot_msgs: 0.0.0 (/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/cmake)
+[1.123s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.245s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.245s] -- Configured cppcheck include dirs: /home/joao/ros2_ws/src/feature_amcl/include;/home/joao/ros2_ws/src/feature_amcl/src/include
+[1.245s] -- Configured cppcheck exclude dirs and/or files: 
+[1.247s] -- Added test 'lint_cmake' to check CMake code style
+[1.250s] -- Added test 'uncrustify' to check C / C++ code style
+[1.251s] -- Configured uncrustify additional arguments: 
+[1.251s] -- Added test 'xmllint' to check XML markup files
+[1.255s] -- Configuring done (1.2s)
+[1.314s] -- Generating done (0.0s)
+[1.328s] -- Build files have been written to: /home/joao/ros2_ws/build/feature_amcl
+[1.395s] [ 20%] Built target map_lib
+[1.396s] [ 48%] Built target pf_lib
+[1.433s] [ 72%] Built target motions_lib
+[1.433s] [ 80%] Built target sensors_lib
+[1.481s] [ 84%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m
+[1.482s] [ 88%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/MapLoader.cpp.o[0m
+[5.044s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[5.044s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[5.045s]                  from [01m[K/opt/ros/jazzy/include/message_filters/message_filters/subscriber.h:41[m[K,
+[5.045s]                  from [01m[K/home/joao/ros2_ws/src/feature_amcl/include/nav2_amcl/amcl_node.hpp:32[m[K,
+[5.045s]                  from [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:23[m[K:
+[5.045s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:[m[K In function ‘[01m[Kvoid nav2_amcl::[01;32m[KfeatureReceived[m[K(robot_msgs::msg::FeatureArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[5.045s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_logger[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::get_logger[m[K’?
+[5.045s]   791 |   RCLCPP_INFO([01;31m[Kget_logger[m[K(), "Feature received!");
+[5.045s]       |               [01;31m[K^~~~~~~~~~[m[K
+[5.045s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:26[m[K:
+[5.046s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logger.hpp:107:17:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::get_logger[m[K’ declared here
+[5.046s]   107 |   friend Logger [01;36m[Krclcpp[m[K::get_logger(const std::string & name);
+[5.046s]       |                 [01;36m[K^~~~~~[m[K
+[5.046s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.046s]   791 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Feature received!");
+[5.046s]       |   [01;31m[K^~~~~~~~~~~[m[K
+[5.046s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.046s]   791 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Feature received!");
+[5.046s]       |   [01;31m[K^~~~~~~~~~~[m[K
+[5.046s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.046s]   791 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Feature received!");
+[5.046s]       |   [01;31m[K^~~~~~~~~~~[m[K
+[5.049s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:792:8:[m[K [01;31m[Kerror: [m[K‘[01m[Kactive_[m[K’ was not declared in this scope
+[5.049s]   792 |   if (![01;31m[Kactive_[m[K) {return;}
+[5.049s]       |        [01;31m[K^~~~~~~[m[K
+[5.049s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:788:50:[m[K [01;31m[Kerror: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Werror=unused-parameter]8;;[m[K]
+[5.049s]   788 |   [01;31m[Kconst robot_msgs::msg::FeatureArray::SharedPtr msg[m[K
+[5.049s]       |   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[5.121s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:[m[K In member function ‘[01m[Kvoid nav2_amcl::AmclNode::[01;32m[KinitPubSub[m[K()[m[K’:
+[5.122s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:1586:20:[m[K [01;31m[Kerror: [m[K‘[01m[KParticleFilter[m[K’ has not been declared
+[5.122s]  1586 |         std::bind(&[01;31m[KParticleFilter[m[K::featureReceived, this, std::placeholders::_1));
+[5.122s]       |                    [01;31m[K^~~~~~~~~~~~~~[m[K
+[10.204s] cc1plus: all warnings being treated as errors
+[10.289s] gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+[10.289s] gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2
+[10.289s] gmake: *** [Makefile:146: all] Error 2
+[10.292s] Invoked command in '/home/joao/ros2_ws/build/feature_amcl' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16

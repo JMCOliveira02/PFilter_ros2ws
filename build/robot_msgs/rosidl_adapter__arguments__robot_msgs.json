@@ -1,0 +1,10 @@
+{
+  "package_name": "robot_msgs",
+  "non_idl_tuples": [
+    "/home/joao/ros2_ws/src/robot_msgs:msg/Feature.msg",
+    "/home/joao/ros2_ws/src/robot_msgs:msg/FeatureArray.msg",
+    "/home/joao/ros2_ws/src/robot_msgs:msg/FeaturePolar.msg",
+    "/home/joao/ros2_ws/src/robot_msgs:msg/FeaturePolarArray.msg",
+    "/home/joao/ros2_ws/src/robot_msgs:msg/Results.msg"
+  ]
+}

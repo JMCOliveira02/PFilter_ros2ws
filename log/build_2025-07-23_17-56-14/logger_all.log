@@ -1,0 +1,944 @@
+[0.251s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.251s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7efaed0b3da0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7efaed0b3920>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7efaed0b3920>>, mixin_verb=('build',))
+[0.322s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.322s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.322s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.322s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.322s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.322s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.322s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/joao/ros2_ws'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extensions ['ignore', 'ignore_ament_install']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extension 'ignore'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extension 'ignore_ament_install'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extensions ['colcon_pkg']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extension 'colcon_pkg'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extensions ['colcon_meta']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extension 'colcon_meta'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extensions ['ros']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extension 'ros'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extensions ['cmake', 'python']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extension 'cmake'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extension 'python'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extensions ['python_setup_py']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(Backup) by extension 'python_setup_py'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extensions ['ignore', 'ignore_ament_install']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extension 'ignore'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extension 'ignore_ament_install'
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extensions ['colcon_pkg']
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extension 'colcon_pkg'
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extensions ['colcon_meta']
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extension 'colcon_meta'
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extensions ['ros']
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extension 'ros'
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extensions ['cmake', 'python']
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extension 'cmake'
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extension 'python'
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extensions ['python_setup_py']
+[0.377s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/FeatureMaps) by extension 'python_setup_py'
+[0.378s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extensions ['ignore', 'ignore_ament_install']
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extension 'ignore'
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extension 'ignore_ament_install'
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extensions ['colcon_pkg']
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extension 'colcon_pkg'
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extensions ['colcon_meta']
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extension 'colcon_meta'
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extensions ['ros']
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extension 'ros'
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extensions ['cmake', 'python']
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extension 'cmake'
+[0.379s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extension 'python'
+[0.380s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extensions ['python_setup_py']
+[0.380s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps) by extension 'python_setup_py'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extensions ['ignore', 'ignore_ament_install']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extension 'ignore'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extension 'ignore_ament_install'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extensions ['colcon_pkg']
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extension 'colcon_pkg'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extensions ['colcon_meta']
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extension 'colcon_meta'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extensions ['ros']
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extension 'ros'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extensions ['cmake', 'python']
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extension 'cmake'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extension 'python'
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extensions ['python_setup_py']
+[0.383s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1x1) by extension 'python_setup_py'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extensions ['ignore', 'ignore_ament_install']
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extension 'ignore'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extension 'ignore_ament_install'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extensions ['colcon_pkg']
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extension 'colcon_pkg'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extensions ['colcon_meta']
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extension 'colcon_meta'
+[0.384s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extensions ['ros']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extension 'ros'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extensions ['cmake', 'python']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extension 'cmake'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extension 'python'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extensions ['python_setup_py']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_box_1xpt5) by extension 'python_setup_py'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extensions ['ignore', 'ignore_ament_install']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extension 'ignore'
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extension 'ignore_ament_install'
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extensions ['colcon_pkg']
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extension 'colcon_pkg'
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extensions ['colcon_meta']
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extension 'colcon_meta'
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extensions ['ros']
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extension 'ros'
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extensions ['cmake', 'python']
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extension 'cmake'
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extension 'python'
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extensions ['python_setup_py']
+[0.386s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_one_cylinder_pt3) by extension 'python_setup_py'
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extensions ['ignore', 'ignore_ament_install']
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extension 'ignore'
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extension 'ignore_ament_install'
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extensions ['colcon_pkg']
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extension 'colcon_pkg'
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extensions ['colcon_meta']
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extension 'colcon_meta'
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extensions ['ros']
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extension 'ros'
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extensions ['cmake', 'python']
+[0.387s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extension 'cmake'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extension 'python'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extensions ['python_setup_py']
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/4x4_two_cylinders_pt3) by extension 'python_setup_py'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extensions ['ignore', 'ignore_ament_install']
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extension 'ignore'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extension 'ignore_ament_install'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extensions ['colcon_pkg']
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extension 'colcon_pkg'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extensions ['colcon_meta']
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extension 'colcon_meta'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extensions ['ros']
+[0.389s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extension 'ros'
+[0.389s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extensions ['cmake', 'python']
+[0.389s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extension 'cmake'
+[0.389s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extension 'python'
+[0.389s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extensions ['python_setup_py']
+[0.389s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_five_boxes) by extension 'python_setup_py'
+[0.389s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extensions ['ignore', 'ignore_ament_install']
+[0.389s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extension 'ignore'
+[0.389s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extension 'ignore_ament_install'
+[0.389s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extensions ['colcon_pkg']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extension 'colcon_pkg'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extensions ['colcon_meta']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extension 'colcon_meta'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extensions ['ros']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extension 'ros'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extensions ['cmake', 'python']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extension 'cmake'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extension 'python'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extensions ['python_setup_py']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_no_box) by extension 'python_setup_py'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extensions ['ignore', 'ignore_ament_install']
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extension 'ignore'
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extension 'ignore_ament_install'
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extensions ['colcon_pkg']
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extension 'colcon_pkg'
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extensions ['colcon_meta']
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extension 'colcon_meta'
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extensions ['ros']
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extension 'ros'
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extensions ['cmake', 'python']
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extension 'cmake'
+[0.391s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extension 'python'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extensions ['python_setup_py']
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_one_box) by extension 'python_setup_py'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extensions ['ignore', 'ignore_ament_install']
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extension 'ignore'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extension 'ignore_ament_install'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extensions ['colcon_pkg']
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extension 'colcon_pkg'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extensions ['colcon_meta']
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extension 'colcon_meta'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extensions ['ros']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extension 'ros'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extensions ['cmake', 'python']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extension 'cmake'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extension 'python'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extensions ['python_setup_py']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Maps/square_two_boxes) by extension 'python_setup_py'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extensions ['ignore', 'ignore_ament_install']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extension 'ignore'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extension 'ignore_ament_install'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extensions ['colcon_pkg']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extension 'colcon_pkg'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extensions ['colcon_meta']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extension 'colcon_meta'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extensions ['ros']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extension 'ros'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extensions ['cmake', 'python']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extension 'cmake'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extension 'python'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extensions ['python_setup_py']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds) by extension 'python_setup_py'
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extensions ['ignore', 'ignore_ament_install']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extension 'ignore'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extension 'ignore_ament_install'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extensions ['colcon_pkg']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extension 'colcon_pkg'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extensions ['colcon_meta']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extension 'colcon_meta'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extensions ['ros']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extension 'ros'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extensions ['cmake', 'python']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extension 'cmake'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extension 'python'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extensions ['python_setup_py']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1x1) by extension 'python_setup_py'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extensions ['ignore', 'ignore_ament_install']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extension 'ignore'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extension 'ignore_ament_install'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extensions ['colcon_pkg']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extension 'colcon_pkg'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extensions ['colcon_meta']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extension 'colcon_meta'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extensions ['ros']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extension 'ros'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extensions ['cmake', 'python']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extension 'cmake'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extension 'python'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extensions ['python_setup_py']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_box_1xpt5) by extension 'python_setup_py'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extensions ['ignore', 'ignore_ament_install']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extension 'ignore'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extension 'ignore_ament_install'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extensions ['colcon_pkg']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extension 'colcon_pkg'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extensions ['colcon_meta']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extension 'colcon_meta'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extensions ['ros']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extension 'ros'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extensions ['cmake', 'python']
+[0.400s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extension 'cmake'
+[0.400s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extension 'python'
+[0.400s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extensions ['python_setup_py']
+[0.400s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_one_cylinder_pt3) by extension 'python_setup_py'
+[0.400s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extensions ['ignore', 'ignore_ament_install']
+[0.400s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extension 'ignore'
+[0.400s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extension 'ignore_ament_install'
+[0.400s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extensions ['colcon_pkg']
+[0.400s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extension 'colcon_pkg'
+[0.400s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extensions ['colcon_meta']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extension 'colcon_meta'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extensions ['ros']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extension 'ros'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extensions ['cmake', 'python']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extension 'cmake'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extension 'python'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extensions ['python_setup_py']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/4x4_two_cylinders_pt3) by extension 'python_setup_py'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extensions ['ignore', 'ignore_ament_install']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extension 'ignore'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extension 'ignore_ament_install'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extensions ['colcon_pkg']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extension 'colcon_pkg'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extensions ['colcon_meta']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extension 'colcon_meta'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extensions ['ros']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extension 'ros'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extensions ['cmake', 'python']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extension 'cmake'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extension 'python'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extensions ['python_setup_py']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_box_rectangle) by extension 'python_setup_py'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extensions ['ignore', 'ignore_ament_install']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extension 'ignore'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extension 'ignore_ament_install'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extensions ['colcon_pkg']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extension 'colcon_pkg'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extensions ['colcon_meta']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extension 'colcon_meta'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extensions ['ros']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extension 'ros'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extensions ['cmake', 'python']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extension 'cmake'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extension 'python'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extensions ['python_setup_py']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_no_box) by extension 'python_setup_py'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extensions ['ignore', 'ignore_ament_install']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extension 'ignore'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extension 'ignore_ament_install'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extensions ['colcon_pkg']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extension 'colcon_pkg'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extensions ['colcon_meta']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extension 'colcon_meta'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extensions ['ros']
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extension 'ros'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extensions ['cmake', 'python']
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extension 'cmake'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extension 'python'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extensions ['python_setup_py']
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_one_box) by extension 'python_setup_py'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extensions ['ignore', 'ignore_ament_install']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extension 'ignore'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extension 'ignore_ament_install'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extensions ['colcon_pkg']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extension 'colcon_pkg'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extensions ['colcon_meta']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extension 'colcon_meta'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extensions ['ros']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extension 'ros'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extensions ['cmake', 'python']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extension 'cmake'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extension 'python'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extensions ['python_setup_py']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(Backup/Worlds/square_two_boxes) by extension 'python_setup_py'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extensions ['ignore', 'ignore_ament_install']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extension 'ignore'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extension 'ignore_ament_install'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extensions ['colcon_pkg']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extension 'colcon_pkg'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extensions ['colcon_meta']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extension 'colcon_meta'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extensions ['ros']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extension 'ros'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extensions ['cmake', 'python']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extension 'cmake'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extension 'python'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extensions ['python_setup_py']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(frames) by extension 'python_setup_py'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extensions ['ignore', 'ignore_ament_install']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extension 'ignore'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extension 'ignore_ament_install'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extensions ['colcon_pkg']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extension 'colcon_pkg'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extensions ['colcon_meta']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extension 'colcon_meta'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extensions ['ros']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extension 'ros'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extensions ['cmake', 'python']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extension 'cmake'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extension 'python'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extensions ['python_setup_py']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(recordings) by extension 'python_setup_py'
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extensions ['ignore', 'ignore_ament_install']
+[0.416s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extension 'ignore'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extension 'ignore_ament_install'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extensions ['colcon_pkg']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extension 'colcon_pkg'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extensions ['colcon_meta']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extension 'colcon_meta'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extensions ['ros']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extension 'ros'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extensions ['cmake', 'python']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extension 'cmake'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extension 'python'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extensions ['python_setup_py']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A) by extension 'python_setup_py'
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extensions ['ignore', 'ignore_ament_install']
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extension 'ignore'
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extension 'ignore_ament_install'
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extensions ['colcon_pkg']
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extension 'colcon_pkg'
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extensions ['colcon_meta']
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extension 'colcon_meta'
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extensions ['ros']
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extension 'ros'
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extensions ['cmake', 'python']
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extension 'cmake'
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extension 'python'
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extensions ['python_setup_py']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(recordings/Nave_A_2) by extension 'python_setup_py'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/feature_amcl) by extensions ['ignore', 'ignore_ament_install']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/feature_amcl) by extension 'ignore'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/feature_amcl) by extension 'ignore_ament_install'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/feature_amcl) by extensions ['colcon_pkg']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/feature_amcl) by extension 'colcon_pkg'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/feature_amcl) by extensions ['colcon_meta']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/feature_amcl) by extension 'colcon_meta'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/feature_amcl) by extensions ['ros']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/feature_amcl) by extension 'ros'
+[0.428s] DEBUG:colcon.colcon_core.package_identification:Package 'src/feature_amcl' with type 'ros.ament_cmake' and name 'feature_amcl'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_amcl) by extensions ['ignore', 'ignore_ament_install']
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_amcl) by extension 'ignore'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_amcl) by extension 'ignore_ament_install'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_amcl) by extensions ['colcon_pkg']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_amcl) by extension 'colcon_pkg'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_amcl) by extensions ['colcon_meta']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_amcl) by extension 'colcon_meta'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_amcl) by extensions ['ros']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_amcl) by extension 'ros'
+[0.431s] DEBUG:colcon.colcon_core.package_identification:Package 'src/nav2_amcl' with type 'ros.ament_cmake' and name 'nav2_amcl'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_feature_detector) by extensions ['ignore', 'ignore_ament_install']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_feature_detector) by extension 'ignore'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_feature_detector) by extension 'ignore_ament_install'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_feature_detector) by extensions ['colcon_pkg']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_feature_detector) by extension 'colcon_pkg'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_feature_detector) by extensions ['colcon_meta']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_feature_detector) by extension 'colcon_meta'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_feature_detector) by extensions ['ros']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_feature_detector) by extension 'ros'
+[0.433s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_feature_detector' with type 'ros.ament_python' and name 'robot_feature_detector'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization_package) by extensions ['ignore', 'ignore_ament_install']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization_package) by extension 'ignore'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization_package) by extension 'ignore_ament_install'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization_package) by extensions ['colcon_pkg']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization_package) by extension 'colcon_pkg'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization_package) by extensions ['colcon_meta']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization_package) by extension 'colcon_meta'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization_package) by extensions ['ros']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization_package) by extension 'ros'
+[0.435s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_localization_package' with type 'ros.ament_cmake' and name 'robot_localization_package'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_msgs) by extension 'ignore'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_msgs) by extension 'ignore_ament_install'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_msgs) by extensions ['colcon_pkg']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_msgs) by extension 'colcon_pkg'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_msgs) by extensions ['colcon_meta']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_msgs) by extension 'colcon_meta'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_msgs) by extensions ['ros']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_msgs) by extension 'ros'
+[0.438s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_msgs' with type 'ros.ament_cmake' and name 'robot_msgs'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_pointnet) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_pointnet) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_pointnet) by extension 'ignore_ament_install'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_pointnet) by extensions ['colcon_pkg']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_pointnet) by extension 'colcon_pkg'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_pointnet) by extensions ['colcon_meta']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_pointnet) by extension 'colcon_meta'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_pointnet) by extensions ['ros']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_pointnet) by extension 'ros'
+[0.440s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_pointnet' with type 'ros.ament_python' and name 'robot_pointnet'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_waypoint_follower) by extensions ['ignore', 'ignore_ament_install']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_waypoint_follower) by extension 'ignore'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_waypoint_follower) by extension 'ignore_ament_install'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_waypoint_follower) by extensions ['colcon_pkg']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_waypoint_follower) by extension 'colcon_pkg'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_waypoint_follower) by extensions ['colcon_meta']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_waypoint_follower) by extension 'colcon_meta'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_waypoint_follower) by extensions ['ros']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_waypoint_follower) by extension 'ros'
+[0.442s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_waypoint_follower' with type 'ros.ament_python' and name 'robot_waypoint_follower'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_worlds) by extensions ['ignore', 'ignore_ament_install']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_worlds) by extension 'ignore'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_worlds) by extension 'ignore_ament_install'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_worlds) by extensions ['colcon_pkg']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_worlds) by extension 'colcon_pkg'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_worlds) by extensions ['colcon_meta']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_worlds) by extension 'colcon_meta'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_worlds) by extensions ['ros']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_worlds) by extension 'ros'
+[0.446s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_worlds' with type 'ros.ament_cmake' and name 'robot_worlds'
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.482s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.482s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.490s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 9 installed packages in /home/joao/ros2_ws/install
+[0.495s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 425 installed packages in /opt/ros/jazzy
+[0.496s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.612s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'nav2_amcl' is in: /home/joao/ros2_ws/install/nav2_amcl, /opt/ros/jazzy
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding nav2_amcl
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.615s] Level 5:colcon.colcon_core.verb:set package 'feature_amcl' build argument 'cmake_args' from command line to 'None'
+[0.615s] Level 5:colcon.colcon_core.verb:set package 'feature_amcl' build argument 'cmake_target' from command line to 'None'
+[0.615s] Level 5:colcon.colcon_core.verb:set package 'feature_amcl' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.615s] Level 5:colcon.colcon_core.verb:set package 'feature_amcl' build argument 'cmake_clean_cache' from command line to 'False'
+[0.615s] Level 5:colcon.colcon_core.verb:set package 'feature_amcl' build argument 'cmake_clean_first' from command line to 'False'
+[0.615s] Level 5:colcon.colcon_core.verb:set package 'feature_amcl' build argument 'cmake_force_configure' from command line to 'False'
+[0.615s] Level 5:colcon.colcon_core.verb:set package 'feature_amcl' build argument 'ament_cmake_args' from command line to 'None'
+[0.615s] Level 5:colcon.colcon_core.verb:set package 'feature_amcl' build argument 'catkin_cmake_args' from command line to 'None'
+[0.615s] Level 5:colcon.colcon_core.verb:set package 'feature_amcl' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.616s] DEBUG:colcon.colcon_core.verb:Building package 'feature_amcl' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/joao/ros2_ws/build/feature_amcl', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/joao/ros2_ws/install/feature_amcl', 'merge_install': False, 'path': '/home/joao/ros2_ws/src/feature_amcl', 'symlink_install': True, 'test_result_base': None}
+[0.616s] Level 5:colcon.colcon_core.verb:set package 'nav2_amcl' build argument 'cmake_args' from command line to 'None'
+[0.616s] Level 5:colcon.colcon_core.verb:set package 'nav2_amcl' build argument 'cmake_target' from command line to 'None'
+[0.616s] Level 5:colcon.colcon_core.verb:set package 'nav2_amcl' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.616s] Level 5:colcon.colcon_core.verb:set package 'nav2_amcl' build argument 'cmake_clean_cache' from command line to 'False'
+[0.616s] Level 5:colcon.colcon_core.verb:set package 'nav2_amcl' build argument 'cmake_clean_first' from command line to 'False'
+[0.616s] Level 5:colcon.colcon_core.verb:set package 'nav2_amcl' build argument 'cmake_force_configure' from command line to 'False'
+[0.616s] Level 5:colcon.colcon_core.verb:set package 'nav2_amcl' build argument 'ament_cmake_args' from command line to 'None'
+[0.617s] Level 5:colcon.colcon_core.verb:set package 'nav2_amcl' build argument 'catkin_cmake_args' from command line to 'None'
+[0.617s] Level 5:colcon.colcon_core.verb:set package 'nav2_amcl' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.617s] DEBUG:colcon.colcon_core.verb:Building package 'nav2_amcl' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/joao/ros2_ws/build/nav2_amcl', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/joao/ros2_ws/install/nav2_amcl', 'merge_install': False, 'path': '/home/joao/ros2_ws/src/nav2_amcl', 'symlink_install': True, 'test_result_base': None}
+[0.617s] Level 5:colcon.colcon_core.verb:set package 'robot_feature_detector' build argument 'cmake_args' from command line to 'None'
+[0.617s] Level 5:colcon.colcon_core.verb:set package 'robot_feature_detector' build argument 'cmake_target' from command line to 'None'
+[0.617s] Level 5:colcon.colcon_core.verb:set package 'robot_feature_detector' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.617s] Level 5:colcon.colcon_core.verb:set package 'robot_feature_detector' build argument 'cmake_clean_cache' from command line to 'False'
+[0.617s] Level 5:colcon.colcon_core.verb:set package 'robot_feature_detector' build argument 'cmake_clean_first' from command line to 'False'
+[0.617s] Level 5:colcon.colcon_core.verb:set package 'robot_feature_detector' build argument 'cmake_force_configure' from command line to 'False'
+[0.617s] Level 5:colcon.colcon_core.verb:set package 'robot_feature_detector' build argument 'ament_cmake_args' from command line to 'None'
+[0.618s] Level 5:colcon.colcon_core.verb:set package 'robot_feature_detector' build argument 'catkin_cmake_args' from command line to 'None'
+[0.618s] Level 5:colcon.colcon_core.verb:set package 'robot_feature_detector' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.618s] DEBUG:colcon.colcon_core.verb:Building package 'robot_feature_detector' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/joao/ros2_ws/build/robot_feature_detector', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/joao/ros2_ws/install/robot_feature_detector', 'merge_install': False, 'path': '/home/joao/ros2_ws/src/robot_feature_detector', 'symlink_install': True, 'test_result_base': None}
+[0.618s] Level 5:colcon.colcon_core.verb:set package 'robot_msgs' build argument 'cmake_args' from command line to 'None'
+[0.618s] Level 5:colcon.colcon_core.verb:set package 'robot_msgs' build argument 'cmake_target' from command line to 'None'
+[0.618s] Level 5:colcon.colcon_core.verb:set package 'robot_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.618s] Level 5:colcon.colcon_core.verb:set package 'robot_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.618s] Level 5:colcon.colcon_core.verb:set package 'robot_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.618s] Level 5:colcon.colcon_core.verb:set package 'robot_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.618s] Level 5:colcon.colcon_core.verb:set package 'robot_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.618s] Level 5:colcon.colcon_core.verb:set package 'robot_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'robot_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.619s] DEBUG:colcon.colcon_core.verb:Building package 'robot_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/joao/ros2_ws/build/robot_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/joao/ros2_ws/install/robot_msgs', 'merge_install': False, 'path': '/home/joao/ros2_ws/src/robot_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'robot_pointnet' build argument 'cmake_args' from command line to 'None'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'robot_pointnet' build argument 'cmake_target' from command line to 'None'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'robot_pointnet' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'robot_pointnet' build argument 'cmake_clean_cache' from command line to 'False'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'robot_pointnet' build argument 'cmake_clean_first' from command line to 'False'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'robot_pointnet' build argument 'cmake_force_configure' from command line to 'False'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'robot_pointnet' build argument 'ament_cmake_args' from command line to 'None'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'robot_pointnet' build argument 'catkin_cmake_args' from command line to 'None'
+[0.619s] Level 5:colcon.colcon_core.verb:set package 'robot_pointnet' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.619s] DEBUG:colcon.colcon_core.verb:Building package 'robot_pointnet' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/joao/ros2_ws/build/robot_pointnet', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/joao/ros2_ws/install/robot_pointnet', 'merge_install': False, 'path': '/home/joao/ros2_ws/src/robot_pointnet', 'symlink_install': True, 'test_result_base': None}
+[0.620s] Level 5:colcon.colcon_core.verb:set package 'robot_waypoint_follower' build argument 'cmake_args' from command line to 'None'
+[0.620s] Level 5:colcon.colcon_core.verb:set package 'robot_waypoint_follower' build argument 'cmake_target' from command line to 'None'
+[0.620s] Level 5:colcon.colcon_core.verb:set package 'robot_waypoint_follower' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.620s] Level 5:colcon.colcon_core.verb:set package 'robot_waypoint_follower' build argument 'cmake_clean_cache' from command line to 'False'
+[0.620s] Level 5:colcon.colcon_core.verb:set package 'robot_waypoint_follower' build argument 'cmake_clean_first' from command line to 'False'
+[0.620s] Level 5:colcon.colcon_core.verb:set package 'robot_waypoint_follower' build argument 'cmake_force_configure' from command line to 'False'
+[0.620s] Level 5:colcon.colcon_core.verb:set package 'robot_waypoint_follower' build argument 'ament_cmake_args' from command line to 'None'
+[0.620s] Level 5:colcon.colcon_core.verb:set package 'robot_waypoint_follower' build argument 'catkin_cmake_args' from command line to 'None'
+[0.620s] Level 5:colcon.colcon_core.verb:set package 'robot_waypoint_follower' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.620s] DEBUG:colcon.colcon_core.verb:Building package 'robot_waypoint_follower' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/joao/ros2_ws/build/robot_waypoint_follower', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/joao/ros2_ws/install/robot_waypoint_follower', 'merge_install': False, 'path': '/home/joao/ros2_ws/src/robot_waypoint_follower', 'symlink_install': True, 'test_result_base': None}
+[0.620s] Level 5:colcon.colcon_core.verb:set package 'robot_localization_package' build argument 'cmake_args' from command line to 'None'
+[0.620s] Level 5:colcon.colcon_core.verb:set package 'robot_localization_package' build argument 'cmake_target' from command line to 'None'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_localization_package' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_localization_package' build argument 'cmake_clean_cache' from command line to 'False'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_localization_package' build argument 'cmake_clean_first' from command line to 'False'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_localization_package' build argument 'cmake_force_configure' from command line to 'False'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_localization_package' build argument 'ament_cmake_args' from command line to 'None'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_localization_package' build argument 'catkin_cmake_args' from command line to 'None'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_localization_package' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.621s] DEBUG:colcon.colcon_core.verb:Building package 'robot_localization_package' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/joao/ros2_ws/build/robot_localization_package', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/joao/ros2_ws/install/robot_localization_package', 'merge_install': False, 'path': '/home/joao/ros2_ws/src/robot_localization_package', 'symlink_install': True, 'test_result_base': None}
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_worlds' build argument 'cmake_args' from command line to 'None'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_worlds' build argument 'cmake_target' from command line to 'None'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_worlds' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_worlds' build argument 'cmake_clean_cache' from command line to 'False'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_worlds' build argument 'cmake_clean_first' from command line to 'False'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_worlds' build argument 'cmake_force_configure' from command line to 'False'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_worlds' build argument 'ament_cmake_args' from command line to 'None'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_worlds' build argument 'catkin_cmake_args' from command line to 'None'
+[0.621s] Level 5:colcon.colcon_core.verb:set package 'robot_worlds' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.622s] DEBUG:colcon.colcon_core.verb:Building package 'robot_worlds' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/joao/ros2_ws/build/robot_worlds', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/joao/ros2_ws/install/robot_worlds', 'merge_install': False, 'path': '/home/joao/ros2_ws/src/robot_worlds', 'symlink_install': True, 'test_result_base': None}
+[0.622s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.623s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.624s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/joao/ros2_ws/src/robot_msgs' with build type 'ament_cmake'
+[0.624s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/joao/ros2_ws/src/robot_msgs'
+[0.631s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.632s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.632s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.641s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/joao/ros2_ws/src/feature_amcl' with build type 'ament_cmake'
+[0.641s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/joao/ros2_ws/src/feature_amcl'
+[0.641s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.642s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.650s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/joao/ros2_ws/src/nav2_amcl' with build type 'ament_cmake'
+[0.651s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/joao/ros2_ws/src/nav2_amcl'
+[0.651s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.651s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.659s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/joao/ros2_ws/src/robot_feature_detector' with build type 'ament_python'
+[0.659s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_feature_detector', 'ament_prefix_path')
+[0.660s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/hook/ament_prefix_path.ps1'
+[0.662s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/hook/ament_prefix_path.dsv'
+[0.663s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/hook/ament_prefix_path.sh'
+[0.665s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.665s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.674s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/joao/ros2_ws/src/robot_pointnet' with build type 'ament_python'
+[0.674s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_pointnet', 'ament_prefix_path')
+[0.675s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/hook/ament_prefix_path.ps1'
+[0.676s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/hook/ament_prefix_path.dsv'
+[0.677s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/hook/ament_prefix_path.sh'
+[0.679s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.679s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.687s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/joao/ros2_ws/src/robot_waypoint_follower' with build type 'ament_python'
+[0.687s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_waypoint_follower', 'ament_prefix_path')
+[0.687s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_waypoint_follower/share/robot_waypoint_follower/hook/ament_prefix_path.ps1'
+[0.689s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_waypoint_follower/share/robot_waypoint_follower/hook/ament_prefix_path.dsv'
+[0.689s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_waypoint_follower/share/robot_waypoint_follower/hook/ament_prefix_path.sh'
+[0.690s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.691s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.712s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_msgs -- -j16 -l16
+[0.721s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/feature_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16
+[0.726s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/nav2_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16
+[1.248s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/joao/ros2_ws/src/robot_feature_detector'
+[1.249s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.249s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.703s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/joao/ros2_ws/src/robot_pointnet'
+[1.703s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.703s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.724s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/feature_amcl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16
+[1.746s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/feature_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/feature_amcl
+[1.747s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/nav2_amcl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16
+[1.750s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/nav2_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/nav2_amcl
+[2.215s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/joao/ros2_ws/src/robot_waypoint_follower'
+[2.216s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.216s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.249s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_msgs -- -j16 -l16
+[2.252s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/robot_msgs
+[2.253s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav2_amcl)
+[2.253s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/nav2_amcl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/nav2_amcl
+[2.259s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl' for CMake module files
+[2.261s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl' for CMake config files
+[2.267s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_amcl', 'cmake_prefix_path')
+[2.268s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/cmake_prefix_path.ps1'
+[2.269s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/cmake_prefix_path.dsv'
+[2.269s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/cmake_prefix_path.sh'
+[2.270s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl/lib'
+[2.271s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_amcl', 'ld_library_path_lib')
+[2.271s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/ld_library_path_lib.ps1'
+[2.272s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/ld_library_path_lib.dsv'
+[2.272s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/ld_library_path_lib.sh'
+[2.273s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl/bin'
+[2.273s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl/lib/pkgconfig/nav2_amcl.pc'
+[2.273s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl/lib/python3.12/site-packages'
+[2.273s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl/bin'
+[2.274s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.ps1'
+[2.275s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.dsv'
+[2.276s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.sh'
+[2.278s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.bash'
+[2.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.zsh'
+[2.280s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/nav2_amcl/share/colcon-core/packages/nav2_amcl)
+[2.281s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav2_amcl)
+[2.281s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl' for CMake module files
+[2.282s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl' for CMake config files
+[2.283s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_amcl', 'cmake_prefix_path')
+[2.283s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/cmake_prefix_path.ps1'
+[2.284s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/cmake_prefix_path.dsv'
+[2.284s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/cmake_prefix_path.sh'
+[2.286s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl/lib'
+[2.286s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_amcl', 'ld_library_path_lib')
+[2.286s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/ld_library_path_lib.ps1'
+[2.287s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/ld_library_path_lib.dsv'
+[2.287s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/hook/ld_library_path_lib.sh'
+[2.288s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl/bin'
+[2.288s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl/lib/pkgconfig/nav2_amcl.pc'
+[2.288s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl/lib/python3.12/site-packages'
+[2.288s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/nav2_amcl/bin'
+[2.289s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.ps1'
+[2.290s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.dsv'
+[2.290s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.sh'
+[2.291s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.bash'
+[2.292s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.zsh'
+[2.293s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/nav2_amcl/share/colcon-core/packages/nav2_amcl)
+[2.293s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(feature_amcl)
+[2.293s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl' for CMake module files
+[2.296s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/feature_amcl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/feature_amcl
+[2.296s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl' for CMake config files
+[2.301s] Level 1:colcon.colcon_core.shell:create_environment_hook('feature_amcl', 'cmake_prefix_path')
+[2.302s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/cmake_prefix_path.ps1'
+[2.303s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/cmake_prefix_path.dsv'
+[2.303s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/cmake_prefix_path.sh'
+[2.304s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl/lib'
+[2.304s] Level 1:colcon.colcon_core.shell:create_environment_hook('feature_amcl', 'ld_library_path_lib')
+[2.304s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/ld_library_path_lib.ps1'
+[2.305s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/ld_library_path_lib.dsv'
+[2.306s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/ld_library_path_lib.sh'
+[2.306s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl/bin'
+[2.306s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl/lib/pkgconfig/feature_amcl.pc'
+[2.307s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl/lib/python3.12/site-packages'
+[2.307s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl/bin'
+[2.307s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.ps1'
+[2.308s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.dsv'
+[2.309s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.sh'
+[2.309s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.bash'
+[2.310s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.zsh'
+[2.311s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/feature_amcl/share/colcon-core/packages/feature_amcl)
+[2.311s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(feature_amcl)
+[2.312s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl' for CMake module files
+[2.312s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl' for CMake config files
+[2.313s] Level 1:colcon.colcon_core.shell:create_environment_hook('feature_amcl', 'cmake_prefix_path')
+[2.314s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/cmake_prefix_path.ps1'
+[2.314s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/cmake_prefix_path.dsv'
+[2.315s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/cmake_prefix_path.sh'
+[2.316s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl/lib'
+[2.316s] Level 1:colcon.colcon_core.shell:create_environment_hook('feature_amcl', 'ld_library_path_lib')
+[2.316s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/ld_library_path_lib.ps1'
+[2.317s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/ld_library_path_lib.dsv'
+[2.317s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/hook/ld_library_path_lib.sh'
+[2.318s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl/bin'
+[2.318s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl/lib/pkgconfig/feature_amcl.pc'
+[2.318s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl/lib/python3.12/site-packages'
+[2.319s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/feature_amcl/bin'
+[2.319s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.ps1'
+[2.320s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.dsv'
+[2.320s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.sh'
+[2.321s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.bash'
+[2.322s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.zsh'
+[2.322s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/feature_amcl/share/colcon-core/packages/feature_amcl)
+[2.453s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_msgs)
+[2.454s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/robot_msgs
+[2.454s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs' for CMake module files
+[2.456s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs' for CMake config files
+[2.458s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_msgs', 'cmake_prefix_path')
+[2.458s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/cmake_prefix_path.ps1'
+[2.459s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/cmake_prefix_path.dsv'
+[2.460s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/cmake_prefix_path.sh'
+[2.461s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs/lib'
+[2.461s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_msgs', 'ld_library_path_lib')
+[2.461s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/ld_library_path_lib.ps1'
+[2.462s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/ld_library_path_lib.dsv'
+[2.463s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/ld_library_path_lib.sh'
+[2.463s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs/bin'
+[2.463s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs/lib/pkgconfig/robot_msgs.pc'
+[2.464s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages'
+[2.464s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_msgs', 'pythonpath')
+[2.464s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/pythonpath.ps1'
+[2.465s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/pythonpath.dsv'
+[2.465s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/pythonpath.sh'
+[2.466s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs/bin'
+[2.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.ps1'
+[2.468s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.dsv'
+[2.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.sh'
+[2.469s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.bash'
+[2.470s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.zsh'
+[2.470s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/robot_msgs/share/colcon-core/packages/robot_msgs)
+[2.471s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_msgs)
+[2.471s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs' for CMake module files
+[2.473s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs' for CMake config files
+[2.474s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_msgs', 'cmake_prefix_path')
+[2.474s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/cmake_prefix_path.ps1'
+[2.475s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/cmake_prefix_path.dsv'
+[2.476s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/cmake_prefix_path.sh'
+[2.476s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs/lib'
+[2.477s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_msgs', 'ld_library_path_lib')
+[2.477s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/ld_library_path_lib.ps1'
+[2.478s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/ld_library_path_lib.dsv'
+[2.478s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/ld_library_path_lib.sh'
+[2.479s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs/bin'
+[2.479s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs/lib/pkgconfig/robot_msgs.pc'
+[2.479s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages'
+[2.479s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_msgs', 'pythonpath')
+[2.480s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/pythonpath.ps1'
+[2.480s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/pythonpath.dsv'
+[2.481s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/hook/pythonpath.sh'
+[2.482s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_msgs/bin'
+[2.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.ps1'
+[2.483s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.dsv'
+[2.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.sh'
+[2.485s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.bash'
+[2.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_msgs/share/robot_msgs/package.zsh'
+[2.486s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/robot_msgs/share/colcon-core/packages/robot_msgs)
+[2.487s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/joao/ros2_ws/src/robot_localization_package' with build type 'ament_cmake'
+[2.487s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/joao/ros2_ws/src/robot_localization_package'
+[2.487s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.487s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.497s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/joao/ros2_ws/src/robot_worlds' with build type 'ament_cmake'
+[2.497s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/joao/ros2_ws/src/robot_worlds'
+[2.497s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.497s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.517s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/robot_localization_package': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_localization_package -- -j16 -l16
+[2.524s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/robot_worlds': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16
+[2.701s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/robot_localization_package' returned '0': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_localization_package -- -j16 -l16
+[2.704s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/robot_localization_package': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/joao/ros2_ws/build/robot_localization_package
+[2.758s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_localization_package)
+[2.758s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package' for CMake module files
+[2.759s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/robot_localization_package' returned '0': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/joao/ros2_ws/build/robot_localization_package
+[2.761s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package' for CMake config files
+[2.761s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_localization_package', 'cmake_prefix_path')
+[2.762s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/hook/cmake_prefix_path.ps1'
+[2.762s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/hook/cmake_prefix_path.dsv'
+[2.763s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/hook/cmake_prefix_path.sh'
+[2.764s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package/lib'
+[2.764s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package/bin'
+[2.764s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package/lib/pkgconfig/robot_localization_package.pc'
+[2.764s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package/lib/python3.12/site-packages'
+[2.765s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package/bin'
+[2.765s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.ps1'
+[2.766s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.dsv'
+[2.766s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.sh'
+[2.767s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.bash'
+[2.767s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.zsh'
+[2.768s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/robot_localization_package/share/colcon-core/packages/robot_localization_package)
+[2.769s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_localization_package)
+[2.769s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package' for CMake module files
+[2.770s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package' for CMake config files
+[2.770s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_localization_package', 'cmake_prefix_path')
+[2.770s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/hook/cmake_prefix_path.ps1'
+[2.771s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/hook/cmake_prefix_path.dsv'
+[2.772s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/hook/cmake_prefix_path.sh'
+[2.773s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package/lib'
+[2.773s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package/bin'
+[2.773s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package/lib/pkgconfig/robot_localization_package.pc'
+[2.773s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package/lib/python3.12/site-packages'
+[2.773s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_localization_package/bin'
+[2.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.ps1'
+[2.774s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.dsv'
+[2.775s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.sh'
+[2.776s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.bash'
+[2.777s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_localization_package/share/robot_localization_package/package.zsh'
+[2.777s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/robot_localization_package/share/colcon-core/packages/robot_localization_package)
+[3.729s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/robot_pointnet': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_pointnet/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_pointnet/build --no-deps symlink_data
+[3.732s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/robot_feature_detector': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_feature_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_feature_detector/build --no-deps symlink_data
+[3.736s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/robot_waypoint_follower': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_waypoint_follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_waypoint_follower/build --no-deps symlink_data
+[5.278s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_pointnet', 'pythonpath_develop')
+[5.279s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/robot_pointnet' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_pointnet/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_pointnet/build --no-deps symlink_data
+[5.280s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/build/robot_pointnet/share/robot_pointnet/hook/pythonpath_develop.ps1'
+[5.281s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/build/robot_pointnet/share/robot_pointnet/hook/pythonpath_develop.dsv'
+[5.282s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/build/robot_pointnet/share/robot_pointnet/hook/pythonpath_develop.sh'
+[5.283s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_pointnet' for CMake module files
+[5.284s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_pointnet' for CMake config files
+[5.286s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_pointnet/lib'
+[5.287s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_pointnet/bin'
+[5.287s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_pointnet/lib/pkgconfig/robot_pointnet.pc'
+[5.287s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages'
+[5.287s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_pointnet', 'pythonpath')
+[5.287s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/hook/pythonpath.ps1'
+[5.288s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/hook/pythonpath.dsv'
+[5.289s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/hook/pythonpath.sh'
+[5.290s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_pointnet/bin'
+[5.290s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_pointnet)
+[5.290s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/package.ps1'
+[5.291s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/package.dsv'
+[5.292s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/package.sh'
+[5.293s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/package.bash'
+[5.294s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/package.zsh'
+[5.294s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/robot_pointnet/share/colcon-core/packages/robot_pointnet)
+[5.297s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_waypoint_follower', 'pythonpath_develop')
+[5.298s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/robot_waypoint_follower' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_waypoint_follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_waypoint_follower/build --no-deps symlink_data
+[5.298s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/build/robot_waypoint_follower/share/robot_waypoint_follower/hook/pythonpath_develop.ps1'
+[5.300s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/build/robot_waypoint_follower/share/robot_waypoint_follower/hook/pythonpath_develop.dsv'
+[5.300s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/build/robot_waypoint_follower/share/robot_waypoint_follower/hook/pythonpath_develop.sh'
+[5.302s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_waypoint_follower' for CMake module files
+[5.303s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_waypoint_follower' for CMake config files
+[5.304s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_waypoint_follower/lib'
+[5.304s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_waypoint_follower/bin'
+[5.305s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_waypoint_follower/lib/pkgconfig/robot_waypoint_follower.pc'
+[5.305s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages'
+[5.305s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_waypoint_follower', 'pythonpath')
+[5.305s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_waypoint_follower/share/robot_waypoint_follower/hook/pythonpath.ps1'
+[5.306s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_waypoint_follower/share/robot_waypoint_follower/hook/pythonpath.dsv'
+[5.307s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_waypoint_follower/share/robot_waypoint_follower/hook/pythonpath.sh'
+[5.308s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_waypoint_follower/bin'
+[5.308s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_waypoint_follower)
+[5.309s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_waypoint_follower/share/robot_waypoint_follower/package.ps1'
+[5.309s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/robot_waypoint_follower/share/robot_waypoint_follower/package.dsv'
+[5.310s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_waypoint_follower/share/robot_waypoint_follower/package.sh'
+[5.311s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_waypoint_follower/share/robot_waypoint_follower/package.bash'
+[5.312s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_waypoint_follower/share/robot_waypoint_follower/package.zsh'
+[5.313s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/robot_waypoint_follower/share/colcon-core/packages/robot_waypoint_follower)
+[5.338s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_feature_detector', 'pythonpath_develop')
+[5.338s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/robot_feature_detector' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_feature_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_feature_detector/build --no-deps symlink_data
+[5.339s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/build/robot_feature_detector/share/robot_feature_detector/hook/pythonpath_develop.ps1'
+[5.340s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/build/robot_feature_detector/share/robot_feature_detector/hook/pythonpath_develop.dsv'
+[5.340s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/build/robot_feature_detector/share/robot_feature_detector/hook/pythonpath_develop.sh'
+[5.341s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_feature_detector' for CMake module files
+[5.342s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_feature_detector' for CMake config files
+[5.344s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_feature_detector/lib'
+[5.344s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_feature_detector/bin'
+[5.345s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_feature_detector/lib/pkgconfig/robot_feature_detector.pc'
+[5.345s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages'
+[5.345s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_feature_detector', 'pythonpath')
+[5.345s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/hook/pythonpath.ps1'
+[5.346s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/hook/pythonpath.dsv'
+[5.347s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/hook/pythonpath.sh'
+[5.348s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_feature_detector/bin'
+[5.348s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_feature_detector)
+[5.349s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/package.ps1'
+[5.350s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/package.dsv'
+[5.351s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/package.sh'
+[5.351s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/package.bash'
+[5.352s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/package.zsh'
+[5.353s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/robot_feature_detector/share/colcon-core/packages/robot_feature_detector)
+[17.861s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/robot_worlds' returned '0': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16
+[17.863s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joao/ros2_ws/build/robot_worlds': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/joao/ros2_ws/build/robot_worlds
+[17.936s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_worlds)
+[17.937s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds' for CMake module files
+[17.938s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joao/ros2_ws/build/robot_worlds' returned '0': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/joao/ros2_ws/build/robot_worlds
+[17.938s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds' for CMake config files
+[17.939s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_worlds', 'cmake_prefix_path')
+[17.939s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/cmake_prefix_path.ps1'
+[17.939s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/cmake_prefix_path.dsv'
+[17.940s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/cmake_prefix_path.sh'
+[17.940s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds/lib'
+[17.940s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_worlds', 'ld_library_path_lib')
+[17.940s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/ld_library_path_lib.ps1'
+[17.941s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/ld_library_path_lib.dsv'
+[17.941s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/ld_library_path_lib.sh'
+[17.941s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds/bin'
+[17.941s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds/lib/pkgconfig/robot_worlds.pc'
+[17.941s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds/lib/python3.12/site-packages'
+[17.942s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds/bin'
+[17.942s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.ps1'
+[17.942s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.dsv'
+[17.943s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.sh'
+[17.943s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.bash'
+[17.943s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.zsh'
+[17.943s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/robot_worlds/share/colcon-core/packages/robot_worlds)
+[17.944s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_worlds)
+[17.944s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds' for CMake module files
+[17.944s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds' for CMake config files
+[17.945s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_worlds', 'cmake_prefix_path')
+[17.945s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/cmake_prefix_path.ps1'
+[17.945s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/cmake_prefix_path.dsv'
+[17.945s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/cmake_prefix_path.sh'
+[17.946s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds/lib'
+[17.946s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_worlds', 'ld_library_path_lib')
+[17.946s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/ld_library_path_lib.ps1'
+[17.946s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/ld_library_path_lib.dsv'
+[17.947s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/hook/ld_library_path_lib.sh'
+[17.947s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds/bin'
+[17.947s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds/lib/pkgconfig/robot_worlds.pc'
+[17.947s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds/lib/python3.12/site-packages'
+[17.947s] Level 1:colcon.colcon_core.environment:checking '/home/joao/ros2_ws/install/robot_worlds/bin'
+[17.947s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.ps1'
+[17.948s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.dsv'
+[17.948s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.sh'
+[17.949s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.bash'
+[17.949s] INFO:colcon.colcon_core.shell:Creating package script '/home/joao/ros2_ws/install/robot_worlds/share/robot_worlds/package.zsh'
+[17.949s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joao/ros2_ws/install/robot_worlds/share/colcon-core/packages/robot_worlds)
+[17.949s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[17.950s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[17.950s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[17.950s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[17.959s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[17.959s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[17.959s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[17.978s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[17.978s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/joao/ros2_ws/install/local_setup.ps1'
+[17.979s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/joao/ros2_ws/install/_local_setup_util_ps1.py'
+[17.980s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/joao/ros2_ws/install/setup.ps1'
+[17.982s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/joao/ros2_ws/install/local_setup.sh'
+[17.982s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/joao/ros2_ws/install/_local_setup_util_sh.py'
+[17.983s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/joao/ros2_ws/install/setup.sh'
+[17.984s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/joao/ros2_ws/install/local_setup.bash'
+[17.984s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/joao/ros2_ws/install/setup.bash'
+[17.985s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/joao/ros2_ws/install/local_setup.zsh'
+[17.986s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/joao/ros2_ws/install/setup.zsh'

@@ -1,0 +1,8 @@
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:[m[K In member function ‘[01m[Kbool nav2_amcl::AmclNode::[01;32m[KupdateFilter[m[K(const int&, const sensor_msgs::msg::LaserScan_<std::allocator<void> >::ConstSharedPtr&, const pf_vector_t&)[m[K’:
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:953:8:[m[K [01;31m[Kerror: [m[Kvariable ‘[01m[Kstart[m[K’ set but not used [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Werror=unused-but-set-variable]8;;[m[K]
+  953 |   auto [01;31m[Kstart[m[K = std::chrono::high_resolution_clock::now();
+      |        [01;31m[K^~~~~[m[K
+cc1plus: all warnings being treated as errors
+gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

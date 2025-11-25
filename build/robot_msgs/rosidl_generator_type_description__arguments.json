@@ -1,0 +1,15 @@
+{
+  "package_name": "robot_msgs",
+  "output_dir": "/home/joao/ros2_ws/build/robot_msgs/rosidl_generator_type_description/robot_msgs",
+  "idl_tuples": [
+    "/home/joao/ros2_ws/build/robot_msgs/rosidl_adapter/robot_msgs:msg/Feature.idl",
+    "/home/joao/ros2_ws/build/robot_msgs/rosidl_adapter/robot_msgs:msg/FeatureArray.idl",
+    "/home/joao/ros2_ws/build/robot_msgs/rosidl_adapter/robot_msgs:msg/FeaturePolar.idl",
+    "/home/joao/ros2_ws/build/robot_msgs/rosidl_adapter/robot_msgs:msg/FeaturePolarArray.idl",
+    "/home/joao/ros2_ws/build/robot_msgs/rosidl_adapter/robot_msgs:msg/Results.idl"
+  ],
+  "include_paths": [
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs"
+  ]
+}

@@ -1,0 +1,52 @@
+[ 48%] Built target map_lib
+[ 48%] Built target pf_lib
+[ 72%] Built target motions_lib
+[ 80%] Built target sensors_lib
+[ 92%] Built target amcl_core
+[100%] Built target amcl
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/libpf_lib.so
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/libmap_lib.so
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/libmotions_lib.so
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/libsensors_lib.so
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/libamcl_core.so
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/feature_amcl/amcl
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/FeatureStruct.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/MapLoader.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/amcl_node.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/angleutils.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/map/map.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/motion_model/differential_motion_model.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/motion_model/motion_model.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/motion_model/omni_motion_model.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/pf/eig3.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/pf/pf.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/pf/pf_kdtree.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/pf/pf_pdf.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/pf/pf_vector.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/portable_utils.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/sensors/laser/laser.hpp
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/library_path.sh
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/library_path.dsv
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl//plugins.xml
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/ament_index/resource_index/package_run_dependencies/feature_amcl
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/ament_index/resource_index/parent_prefix_path/feature_amcl
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/path.sh
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/path.dsv
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/local_setup.bash
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/local_setup.sh
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/local_setup.zsh
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/local_setup.dsv
+-- Symlinking: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.dsv
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/ament_index/resource_index/packages/feature_amcl
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/ament_index/resource_index/feature_amcl__pluginlib__plugin/feature_amcl
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/ament_index/resource_index/rclcpp_components/feature_amcl
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/cmake/feature_amclConfig.cmake
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/cmake/feature_amclConfig-version.cmake
+-- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.xml

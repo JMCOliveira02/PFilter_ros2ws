@@ -1,0 +1,17 @@
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kdouble ParticleFilter::[01;32m[KcomputeLikelihoodFeatureKDtree[m[K(const Particle&, double, double, double, double, double, double, double, double, const std::string&, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:704:5:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+  704 |     [01;31m[Kdouble[m[K angle_likelihood = 1.0;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:721:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kangle_likelihood[m[K’ was not declared in this scope; did you mean ‘[01m[Klikelihood[m[K’?
+  721 |         likelihood = [01;31m[Kangle_likelihood[m[K * distance_likelihood;
+      |                      [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |                      [32m[Klikelihood[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:721:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kdistance_likelihood[m[K’ was not declared in this scope
+  721 |         likelihood = angle_likelihood * [01;31m[Kdistance_likelihood[m[K;
+      |                                         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:723:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kdistance_likelihood[m[K’ was not declared in this scope
+  723 |         likelihood = [01;31m[Kdistance_likelihood[m[K;
+      |                      [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,3 @@
+[console_scripts]
+corners = robot_feature_detector.corners:main
+corners_3D = robot_feature_detector.corners3D:main

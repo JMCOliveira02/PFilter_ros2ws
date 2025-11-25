@@ -1,0 +1,10 @@
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kdouble ParticleFilter::[01;32m[KcomputeAngleLikelihood[m[K(double, double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:694:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmeasured_angle[m[K’ was not declared in this scope
+  694 |     if ([01;31m[Kmeasured_angle[m[K > M_PI)
+      |         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:696:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmeasured_angle[m[K’ was not declared in this scope
+  696 |     if ([01;31m[Kmeasured_angle[m[K < -M_PI)
+      |         [01;31m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

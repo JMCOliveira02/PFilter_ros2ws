@@ -1,0 +1,28 @@
+[ 28%] Built target path_tracker
+[ 71%] Built target fake_detector
+[ 85%] [32mBuilding CXX object CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o[0m
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K In lambda function:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:53:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<geometry_msgs::msg::PoseStamped_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kposition[m[K’
+   53 |         double position[3] = {msg->[01;31m[Kposition[m[K.x, msg->position.y, msg->position.z};
+      |                                    [01;31m[K^~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:53:53:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<geometry_msgs::msg::PoseStamped_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kposition[m[K’
+   53 |         double position[3] = {msg->position.x, msg->[01;31m[Kposition[m[K.y, msg->position.z};
+      |                                                     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:53:70:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<geometry_msgs::msg::PoseStamped_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kposition[m[K’
+   53 |         double position[3] = {msg->position.x, msg->position.y, msg->[01;31m[Kposition[m[K.z};
+      |                                                                      [01;31m[K^~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:54:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<geometry_msgs::msg::PoseStamped_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’} has no member named ‘[01m[Korientation[m[K’
+   54 |         double orientation[4] = {msg->[01;31m[Korientation[m[K.x, msg->orientation.y, msg->orientation.z, msg->orientation.w};
+      |                                       [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:54:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<geometry_msgs::msg::PoseStamped_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’} has no member named ‘[01m[Korientation[m[K’
+   54 |         double orientation[4] = {msg->orientation.x, msg->[01;31m[Korientation[m[K.y, msg->orientation.z, msg->orientation.w};
+      |                                                           [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:54:79:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<geometry_msgs::msg::PoseStamped_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’} has no member named ‘[01m[Korientation[m[K’
+   54 |         double orientation[4] = {msg->orientation.x, msg->orientation.y, msg->[01;31m[Korientation[m[K.z, msg->orientation.w};
+      |                                                                               [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:54:99:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<geometry_msgs::msg::PoseStamped_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’} has no member named ‘[01m[Korientation[m[K’
+   54 |         double orientation[4] = {msg->orientation.x, msg->orientation.y, msg->orientation.z, msg->[01;31m[Korientation[m[K.w};
+      |                                                                                                   [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_worlds.dir/build.make:76: CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_worlds.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

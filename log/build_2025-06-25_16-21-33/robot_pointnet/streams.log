@@ -1,0 +1,46 @@
+[1.429s] Invoking command in '/home/joao/ros2_ws/build/robot_pointnet': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_pointnet/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/joao/ros2_ws/build/robot_pointnet/build
+[1.932s] running develop
+[2.375s] Invoked command in '/home/joao/ros2_ws/build/robot_pointnet' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_pointnet/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/joao/ros2_ws/build/robot_pointnet/build
+[2.377s] Invoking command in '/home/joao/ros2_ws/src/robot_pointnet': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_pointnet/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_pointnet build --build-base /home/joao/ros2_ws/build/robot_pointnet/build install --record /home/joao/ros2_ws/build/robot_pointnet/install.log --single-version-externally-managed install_data --force
+[2.810s] running egg_info
+[2.843s] writing ../../build/robot_pointnet/robot_pointnet.egg-info/PKG-INFO
+[2.843s] writing dependency_links to ../../build/robot_pointnet/robot_pointnet.egg-info/dependency_links.txt
+[2.843s] writing entry points to ../../build/robot_pointnet/robot_pointnet.egg-info/entry_points.txt
+[2.843s] writing requirements to ../../build/robot_pointnet/robot_pointnet.egg-info/requires.txt
+[2.843s] writing top-level names to ../../build/robot_pointnet/robot_pointnet.egg-info/top_level.txt
+[2.908s] reading manifest file '../../build/robot_pointnet/robot_pointnet.egg-info/SOURCES.txt'
+[2.909s] writing manifest file '../../build/robot_pointnet/robot_pointnet.egg-info/SOURCES.txt'
+[2.909s] running build
+[2.909s] running build_py
+[2.910s] running install
+[2.918s] running install_lib
+[2.949s] creating /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet
+[2.949s] copying /home/joao/ros2_ws/build/robot_pointnet/build/lib/robot_pointnet/dataset_maker.py -> /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet
+[2.949s] copying /home/joao/ros2_ws/build/robot_pointnet/build/lib/robot_pointnet/pointnet_segmentator.py -> /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet
+[2.949s] copying /home/joao/ros2_ws/build/robot_pointnet/build/lib/robot_pointnet/__init__.py -> /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet
+[2.949s] copying /home/joao/ros2_ws/build/robot_pointnet/build/lib/robot_pointnet/pointnet.py -> /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet
+[2.949s] copying /home/joao/ros2_ws/build/robot_pointnet/build/lib/robot_pointnet/KDTree.py -> /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet
+[2.949s] copying /home/joao/ros2_ws/build/robot_pointnet/build/lib/robot_pointnet/fake_segmentator.py -> /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet
+[2.950s] copying /home/joao/ros2_ws/build/robot_pointnet/build/lib/robot_pointnet/utils.py -> /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet
+[2.950s] byte-compiling /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet/dataset_maker.py to dataset_maker.cpython-312.pyc
+[2.953s] byte-compiling /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet/pointnet_segmentator.py to pointnet_segmentator.cpython-312.pyc
+[2.955s] byte-compiling /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet/__init__.py to __init__.cpython-312.pyc
+[2.955s] byte-compiling /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet/pointnet.py to pointnet.cpython-312.pyc
+[2.958s] byte-compiling /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet/KDTree.py to KDTree.cpython-312.pyc
+[2.958s] byte-compiling /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet/fake_segmentator.py to fake_segmentator.cpython-312.pyc
+[2.959s] byte-compiling /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet/utils.py to utils.cpython-312.pyc
+[2.961s] running install_data
+[2.962s] copying rviz/fake_segmentator.rviz -> /home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/rviz
+[2.962s] copying rviz/segmentator.rviz -> /home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/rviz
+[2.962s] copying resource/robot_pointnet -> /home/joao/ros2_ws/install/robot_pointnet/share/ament_index/resource_index/packages
+[2.963s] copying launch/Segmentator.py -> /home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/launch
+[2.963s] copying launch/FakeSegmentator.py -> /home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet/launch
+[2.963s] copying package.xml -> /home/joao/ros2_ws/install/robot_pointnet/share/robot_pointnet
+[2.963s] running install_egg_info
+[2.996s] Copying ../../build/robot_pointnet/robot_pointnet.egg-info to /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot_pointnet-0.0.0-py3.12.egg-info
+[2.997s] running install_scripts
+[3.196s] Installing dataset_maker script to /home/joao/ros2_ws/install/robot_pointnet/lib/robot_pointnet
+[3.196s] Installing fake_segmentator script to /home/joao/ros2_ws/install/robot_pointnet/lib/robot_pointnet
+[3.196s] Installing pointnet_segmentator script to /home/joao/ros2_ws/install/robot_pointnet/lib/robot_pointnet
+[3.197s] writing list of installed files to '/home/joao/ros2_ws/build/robot_pointnet/install.log'
+[3.264s] Invoked command in '/home/joao/ros2_ws/src/robot_pointnet' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_pointnet/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_pointnet build --build-base /home/joao/ros2_ws/build/robot_pointnet/build install --record /home/joao/ros2_ws/build/robot_pointnet/install.log --single-version-externally-managed install_data --force

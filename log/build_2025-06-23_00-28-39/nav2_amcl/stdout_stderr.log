@@ -1,0 +1,13 @@
+[ 29%] Built target pf_lib
+[ 50%] Built target map_lib
+[ 79%] Built target motions_lib
+[ 83%] Built target sensors_lib
+[ 87%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m
+In file included from [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:23[m[K:
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/include/nav2_amcl/amcl_node.hpp:45:10:[m[K [01;31m[Kfatal error: [m[Knav2_util/service_server.hpp: No such file or directory
+   45 | #include [01;31m[K"nav2_util/service_server.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:254: CMakeFiles/amcl_core.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,159 @@
+[0.016s] Invoking command in '/home/joao/ros2_ws/build/robot_worlds': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16
+[0.103s] [ 42%] [32mBuilding CXX object CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o[0m
+[0.103s] [ 42%] Built target path_tracker
+[0.105s] [ 85%] Built target fake_detector
+[2.785s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:59:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kright_motor[m[K’ does not name a type
+[2.786s]    59 |   [01;31m[Kright_motor[m[K = wb_robot_get_device("right wheel motor");
+[2.786s]       |   [01;31m[K^~~~~~~~~~~[m[K
+[2.786s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:60:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kleft_motor[m[K’ does not name a type
+[2.787s]    60 |   [01;31m[Kleft_motor[m[K = wb_robot_get_device("left wheel motor");
+[2.787s]       |   [01;31m[K^~~~~~~~~~[m[K
+[2.789s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:62:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kright_encoder[m[K’ does not name a type
+[2.789s]    62 |   [01;31m[Kright_encoder[m[K = wb_robot_get_device("right wheel encoder");
+[2.789s]       |   [01;31m[K^~~~~~~~~~~~~[m[K
+[2.791s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:63:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kleft_encoder[m[K’ does not name a type
+[2.791s]    63 |   [01;31m[Kleft_encoder[m[K = wb_robot_get_device("left wheel encoder");
+[2.791s]       |   [01;31m[K^~~~~~~~~~~~[m[K
+[2.791s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:69:28:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+[2.791s]    69 |   wb_position_sensor_enable[01;31m[K([m[Kright_encoder, TIME_STEP);
+[2.791s]       |                            [01;31m[K^[m[K
+[2.791s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:70:28:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+[2.791s]    70 |   wb_position_sensor_enable[01;31m[K([m[Kleft_encoder, TIME_STEP);
+[2.791s]       |                            [01;31m[K^[m[K
+[2.791s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:73:24:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+[2.791s]    73 |   wb_motor_set_position[01;31m[K([m[Kleft_motor, INFINITY);
+[2.791s]       |                        [01;31m[K^[m[K
+[2.792s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:74:24:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+[2.792s]    74 |   wb_motor_set_velocity[01;31m[K([m[Kleft_motor, 0.0);
+[2.792s]       |                        [01;31m[K^[m[K
+[2.792s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:76:24:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+[2.792s]    76 |   wb_motor_set_position[01;31m[K([m[Kright_motor, INFINITY);
+[2.792s]       |                        [01;31m[K^[m[K
+[2.793s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:77:24:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+[2.793s]    77 |   wb_motor_set_velocity[01;31m[K([m[Kright_motor, 0.0);
+[2.793s]       |                        [01;31m[K^[m[K
+[2.793s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:80:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_vel_subscription_[m[K’ does not name a type; did you mean ‘[01m[Krmw_subscription_t[m[K’?
+[2.793s]    80 |   [01;31m[Kcmd_vel_subscription_[m[K = node->create_subscription<geometry_msgs::msg::Twist>(
+[2.793s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[2.793s]       |   [32m[Krmw_subscription_t[m[K
+[2.793s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:88:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K)[m[K’ token
+[2.794s]    88 |   [01;31m[K)[m[K;
+[2.794s]       |   [01;31m[K^[m[K
+[2.795s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:90:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_pub_[m[K’ does not name a type
+[2.795s]    90 |   [01;31m[Kodom_pub_[m[K = node->create_publisher<nav_msgs::msg::Odometry>("/odom", rclcpp::QoS(10));
+[2.795s]       |   [01;31m[K^~~~~~~~~[m[K
+[2.796s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:92:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_x[m[K’ does not name a type
+[2.796s]    92 |   [01;31m[Kest_x[m[K = 0.0;
+[2.796s]       |   [01;31m[K^~~~~[m[K
+[2.797s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:93:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_y[m[K’ does not name a type
+[2.797s]    93 |   [01;31m[Kest_y[m[K = 0.0;
+[2.797s]       |   [01;31m[K^~~~~[m[K
+[2.799s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:94:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_theta[m[K’ does not name a type
+[2.799s]    94 |   [01;31m[Kest_theta[m[K = 0.0;
+[2.799s]       |   [01;31m[K^~~~~~~~~[m[K
+[2.802s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:95:3:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_left_wheel_pos[m[K’ does not name a type
+[2.803s]    95 |   [01;31m[Klast_left_wheel_pos[m[K = 0.0;
+[2.803s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[2.805s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:96:3:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_right_wheel_pos[m[K’ does not name a type
+[2.805s]    96 |   [01;31m[Klast_right_wheel_pos[m[K = 0.0;
+[2.805s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[2.809s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:97:3:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_broadcaster_relative[m[K’ does not name a type
+[2.809s]    97 |   [01;31m[Ktf_broadcaster_relative[m[K = std::make_shared<tf2_ros::TransformBroadcaster>(node);
+[2.809s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.813s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:100:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_position_confirmation_[m[K’ does not name a type
+[2.814s]   100 |   [01;31m[Kset_position_confirmation_[m[K = node->create_publisher<std_msgs::msg::Int64>(
+[2.814s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.817s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:103:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_position_subscription_[m[K’ does not name a type
+[2.818s]   103 |   [01;31m[Kset_position_subscription_[m[K = node->create_subscription<geometry_msgs::msg::PoseStamped>(
+[2.818s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.818s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:118:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K)[m[K’ token
+[2.818s]   118 |   [01;31m[K)[m[K;
+[2.818s]       |   [01;31m[K^[m[K
+[2.820s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:120:3:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_broadcaster_real[m[K’ does not name a type
+[2.820s]   120 |   [01;31m[Ktf_broadcaster_real[m[K = std::make_shared<tf2_ros::TransformBroadcaster>(node);
+[2.820s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[2.820s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:121:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kthis[m[K’
+[2.820s]   121 |   [01;31m[Kthis[m[K->node_ = node;
+[2.820s]       |   [01;31m[K^~~~[m[K
+[2.820s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:127:6:[m[K [01;31m[Kerror: [m[K‘[01m[KRobotController[m[K’ has not been declared
+[2.820s]   127 | void [01;31m[KRobotController[m[K::step() {
+[2.821s]       |      [01;31m[K^~~~~~~~~~~~~~~[m[K
+[2.825s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K step[m[K()[m[K’:
+[2.826s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:150:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kspawn_pose_[m[K’ was not declared in this scope
+[2.826s]   150 |     std::cout << "Initializing position: x " <<  [01;31m[Kspawn_pose_[m[K[0] <<" y: " << spawn_pose_[1]<< std::endl;
+[2.826s]       |                                                  [01;31m[K^~~~~~~~~~~[m[K
+[2.826s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:154:65:[m[K [01;31m[Kerror: [m[K‘[01m[Krobot_node[m[K’ was not declared in this scope; did you mean ‘[01m[Krobot_controller::robot_node[m[K’?
+[2.827s]   154 |     WbFieldRef translation_field = wb_supervisor_node_get_field([01;31m[Krobot_node[m[K, "translation");
+[2.827s]       |                                                                 [01;31m[K^~~~~~~~~~[m[K
+[2.827s]       |                                                                 [32m[Krobot_controller::robot_node[m[K
+[2.827s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:16:11:[m[K [01;36m[Knote: [m[K‘[01m[Krobot_controller::robot_node[m[K’ declared here
+[2.827s]    16 | WbNodeRef [01;36m[Krobot_node[m[K = wb_supervisor_node_get_from_def("ROBOT_1");
+[2.827s]       |           [01;36m[K^~~~~~~~~~[m[K
+[2.827s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:166:60:[m[K [01;31m[Kerror: [m[K‘[01m[Krobot_node[m[K’ was not declared in this scope; did you mean ‘[01m[Krobot_controller::robot_node[m[K’?
+[2.827s]   166 |   const double *position = wb_supervisor_node_get_position([01;31m[Krobot_node[m[K);
+[2.827s]       |                                                            [01;31m[K^~~~~~~~~~[m[K
+[2.827s]       |                                                            [32m[Krobot_controller::robot_node[m[K
+[2.828s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:16:11:[m[K [01;36m[Knote: [m[K‘[01m[Krobot_controller::robot_node[m[K’ declared here
+[2.828s]    16 | WbNodeRef [01;36m[Krobot_node[m[K = wb_supervisor_node_get_from_def("ROBOT_1");
+[2.828s]       |           [01;36m[K^~~~~~~~~~[m[K
+[2.831s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:179:26:[m[K [01;31m[Kerror: [m[K‘[01m[Knode_[m[K’ was not declared in this scope; did you mean ‘[01m[Kmode_t[m[K’?
+[2.831s]   179 |   tf_real.header.stamp = [01;31m[Knode_[m[K->get_clock()->now();
+[2.831s]       |                          [01;31m[K^~~~~[m[K
+[2.831s]       |                          [32m[Kmode_t[m[K
+[2.838s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:189:3:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_broadcaster_real[m[K’ was not declared in this scope
+[2.838s]   189 |   [01;31m[Ktf_broadcaster_real[m[K->sendTransform(tf_real);
+[2.839s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[2.845s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:195:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kleft_wheel_position[m[K’ was not declared in this scope
+[2.845s]   195 |   [01;31m[Kleft_wheel_position[m[K = wb_position_sensor_get_value(left_encoder);
+[2.845s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[2.849s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:195:54:[m[K [01;31m[Kerror: [m[K‘[01m[Kleft_encoder[m[K’ was not declared in this scope
+[2.850s]   195 |   left_wheel_position = wb_position_sensor_get_value([01;31m[Kleft_encoder[m[K);
+[2.850s]       |                                                      [01;31m[K^~~~~~~~~~~~[m[K
+[2.857s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:196:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kright_wheel_position[m[K’ was not declared in this scope
+[2.857s]   196 |   [01;31m[Kright_wheel_position[m[K = wb_position_sensor_get_value(right_encoder);
+[2.857s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[2.862s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:196:55:[m[K [01;31m[Kerror: [m[K‘[01m[Kright_encoder[m[K’ was not declared in this scope
+[2.863s]   196 |   right_wheel_position = wb_position_sensor_get_value([01;31m[Kright_encoder[m[K);
+[2.863s]       |                                                       [01;31m[K^~~~~~~~~~~~~[m[K
+[2.867s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:198:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kfirst_update[m[K’ was not declared in this scope
+[2.867s]   198 |   if([01;31m[Kfirst_update[m[K){
+[2.867s]       |      [01;31m[K^~~~~~~~~~~~[m[K
+[2.873s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:203:53:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_left_wheel_pos[m[K’ was not declared in this scope
+[2.874s]   203 |     double delta_left_wheel = left_wheel_position - [01;31m[Klast_left_wheel_pos[m[K;
+[2.874s]       |                                                     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[2.880s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:204:55:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_right_wheel_pos[m[K’ was not declared in this scope
+[2.880s]   204 |     double delta_right_wheel = right_wheel_position - [01;31m[Klast_right_wheel_pos[m[K;
+[2.881s]       |                                                       [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[2.884s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:215:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_theta[m[K’ was not declared in this scope; did you mean ‘[01m[Kdelta_theta[m[K’?
+[2.885s]   215 |     double updated_theta = [01;31m[Kest_theta[m[K + delta_theta / 2.0;
+[2.885s]       |                            [01;31m[K^~~~~~~~~[m[K
+[2.885s]       |                            [32m[Kdelta_theta[m[K
+[2.889s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:220:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_x[m[K’ was not declared in this scope
+[2.889s]   220 |     [01;31m[Kest_x[m[K += delta_distance * std::cos(updated_theta);
+[2.889s]       |     [01;31m[K^~~~~[m[K
+[2.893s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:221:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kest_y[m[K’ was not declared in this scope
+[2.893s]   221 |     [01;31m[Kest_y[m[K += delta_distance * std::sin(updated_theta);
+[2.893s]       |     [01;31m[K^~~~~[m[K
+[2.901s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:243:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_broadcaster_relative[m[K’ was not declared in this scope
+[2.901s]   243 |     [01;31m[Ktf_broadcaster_relative[m[K->sendTransform(tf_relative);
+[2.902s]       |     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.906s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:258:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_pub_[m[K’ was not declared in this scope
+[2.906s]   258 |     [01;31m[Kodom_pub_[m[K->publish(odom);
+[2.906s]       |     [01;31m[K^~~~~~~~~[m[K
+[2.911s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:265:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_vel_msg[m[K’ was not declared in this scope
+[2.911s]   265 |   auto forward_speed = [01;31m[Kcmd_vel_msg[m[K.linear.x;
+[2.912s]       |                        [01;31m[K^~~~~~~~~~~[m[K
+[2.916s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:275:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kleft_motor[m[K’ was not declared in this scope
+[2.917s]   275 |   wb_motor_set_velocity([01;31m[Kleft_motor[m[K, command_motor_left);
+[2.917s]       |                         [01;31m[K^~~~~~~~~~[m[K
+[2.921s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:276:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kright_motor[m[K’ was not declared in this scope
+[2.921s]   276 |   wb_motor_set_velocity([01;31m[Kright_motor[m[K, command_motor_right);
+[2.922s]       |                         [01;31m[K^~~~~~~~~~~[m[K
+[2.922s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K At global scope:
+[2.922s] [01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:283:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+[2.922s]   283 | [01;31m[K}[m[K // namespace robot_controller
+[2.922s]       | [01;31m[K^[m[K
+[3.846s] gmake[2]: *** [CMakeFiles/robot_worlds.dir/build.make:76: CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o] Error 1
+[3.847s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_worlds.dir/all] Error 2
+[3.847s] gmake: *** [Makefile:146: all] Error 2
+[3.850s] Invoked command in '/home/joao/ros2_ws/build/robot_worlds' returned '2': CMAKE_PREFIX_PATH=/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_waypoint_follower/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/joao/ros2_ws/build/robot_worlds -- -j16 -l16

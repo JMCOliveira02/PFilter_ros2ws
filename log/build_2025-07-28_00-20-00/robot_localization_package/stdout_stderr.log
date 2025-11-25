@@ -1,0 +1,74 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o[0m
+In file included from [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:247:15:[m[K [01;31m[Kerror: [m[K‘[01m[KFeaturePtr[m[K’ was not declared in this scope; did you mean ‘[01m[Kmap_features::FeaturePtr[m[K’?
+  247 |     std::pair<[01;31m[KFeaturePtr[m[K, double> findMatchingFeatureWithDistance(double particle_x, double particle_y, double feature_theta,
+      |               [01;31m[K^~~~~~~~~~[m[K
+      |               [32m[Kmap_features::FeaturePtr[m[K
+In file included from [01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:17[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/FeatureStruct.hpp:27:11:[m[K [01;36m[Knote: [m[K‘[01m[Kmap_features::FeaturePtr[m[K’ declared here
+   27 |     using [01;36m[KFeaturePtr[m[K = std::shared_ptr<Feature>;
+      |           [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:247:33:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  247 |     std::pair<FeaturePtr, double[01;31m[K>[m[K findMatchingFeatureWithDistance(double particle_x, double particle_y, double feature_theta,
+      |                                 [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:253:106:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+  253 |                          double delta_scan_x, double delta_scan_y, double delta_scan_theta[01;31m[K)[m[K
+      |                                                                                           [01;31m[K^[m[K
+      |                                                                                            [32m[K;[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:564:23:[m[K [01;31m[Kerror: [m[K‘[01m[KParticleFitler[m[K’ has not been declared
+  564 | map_features::Feature [01;31m[KParticleFitler[m[K::transformToGlobal(double particle_x, double particle_y, double feature_theta,
+      |                       [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:565:72:[m[K [01;31m[Kerror: [m[K‘[01m[KParticle[m[K’ does not name a type
+  565 |                                         const std::string& type, const [01;31m[KParticle[m[K& p,
+      |                                                                        [01;31m[K^~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In function ‘[01m[Kmap_features::Feature[01;32m[K transformToGlobal[m[K(double, double, double, const std::string&, const int&, double, double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:568:25:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kx[m[K’ in ‘[01m[Kp[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+  568 |     double scan_p_x = p.[01;31m[Kx[m[K - delta_scan_x;
+      |                         [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:569:25:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[Kp[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+  569 |     double scan_p_y = p.[01;31m[Ky[m[K - delta_scan_y;
+      |                         [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:570:29:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ktheta[m[K’ in ‘[01m[Kp[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+  570 |     double scan_p_theta = p.[01;31m[Ktheta[m[K - delta_scan_theta;
+      |                             [01;31m[K^~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K At global scope:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:588:11:[m[K [01;31m[Kerror: [m[K‘[01m[KFeaturePtr[m[K’ was not declared in this scope; did you mean ‘[01m[Kmap_features::FeaturePtr[m[K’?
+  588 | std::pair<[01;31m[KFeaturePtr[m[K, double> ParticleFilter::findMatchingFeatureWithDistance(double particle_x, double particle_y, double feature_theta,
+      |           [01;31m[K^~~~~~~~~~[m[K
+      |           [32m[Kmap_features::FeaturePtr[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/FeatureStruct.hpp:27:11:[m[K [01;36m[Knote: [m[K‘[01m[Kmap_features::FeaturePtr[m[K’ declared here
+   27 |     using [01;36m[KFeaturePtr[m[K = std::shared_ptr<Feature>;
+      |           [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:588:29:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  588 | std::pair<FeaturePtr, double[01;31m[K>[m[K ParticleFilter::findMatchingFeatureWithDistance(double particle_x, double particle_y, double feature_theta,
+      |                             [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kint ParticleFilter::[01;32m[KfindMatchingFeatureWithDistance[m[K(double, double, double, const std::string&, const Particle&, double, double, double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:597:28:[m[K [01;31m[Kerror: [m[K‘[01m[KMapLoader[m[K’ has not been declared
+  597 |     auto nearby_features = [01;31m[KMapLoader[m[K::findNeighborsInRadius(global_feature.x, global_feature.y, search_radius);
+      |                            [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:600:5:[m[K [01;31m[Kerror: [m[K‘[01m[KFeaturePtr[m[K’ was not declared in this scope; did you mean ‘[01m[Kmap_features::FeaturePtr[m[K’?
+  600 |     [01;31m[KFeaturePtr[m[K best_match = nullptr;
+      |     [01;31m[K^~~~~~~~~~[m[K
+      |     [32m[Kmap_features::FeaturePtr[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/FeatureStruct.hpp:27:11:[m[K [01;36m[Knote: [m[K‘[01m[Kmap_features::FeaturePtr[m[K’ declared here
+   27 |     using [01;36m[KFeaturePtr[m[K = std::shared_ptr<Feature>;
+      |           [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:611:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kbest_match[m[K’ was not declared in this scope
+  611 |                 [01;31m[Kbest_match[m[K = candidate;
+      |                 [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:617:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kbest_match[m[K’ was not declared in this scope
+  617 |     if ([01;31m[Kbest_match[m[K) {
+      |         [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:618:41:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kint[m[K’ in return
+  618 |         return {best_match, min_distance[01;31m[K}[m[K;
+      |                                         [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:620:60:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kint[m[K’ in return
+  620 |         return {nullptr, std::numeric_limits<double>::max()[01;31m[K}[m[K;
+      |                                                            [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K At global scope:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:675:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kan_x[m[K’ does not name a type
+  675 | [01;31m[Kan_x[m[K, double delta_scan_y, double delta_scan_theta, double noisy_x, double noisy_y, double measured_theta, double sigma_pos, double sigma_theta, const std::string &type)// compute the likelihood of a corner feature based on distance and angle
+      | [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

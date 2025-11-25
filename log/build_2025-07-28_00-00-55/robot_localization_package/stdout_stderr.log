@@ -1,0 +1,18 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/MapLoader.cpp.o[0m
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:[m[K In static member function ‘[01m[Kstatic std::vector<std::shared_ptr<map_features::Feature> > map_features::MapLoader::[01;32m[KfindNeighborsInRadius[m[K(double, double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:115:76:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kstd::vector<nanoflann::ResultItem<long unsigned int, double> >[m[K’ to ‘[01m[Kstd::vector<nanoflann::ResultItem<unsigned int, double>, std::allocator<nanoflann::ResultItem<unsigned int, double> > >&[m[K’
+  115 |     size_t nMatches = kdtree_->radiusSearch(&query_pt[0], radius * radius, [01;31m[Kret_matches[m[K, params);
+      |                                                                            [01;31m[K^~~~~~~~~~~[m[K
+      |                                                                            [01;31m[K|[m[K
+      |                                                                            [01;31m[Kstd::vector<nanoflann::ResultItem<long unsigned int, double> >[m[K
+In file included from [01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:11[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:1[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/nanoflann.hpp:1780:59:[m[K [01;36m[Knote: [m[K  initializing argument 3 of ‘[01m[Knanoflann::KDTreeSingleIndexAdaptor<Distance, DatasetAdaptor, DIM, index_t>::Size nanoflann::KDTreeSingleIndexAdaptor<Distance, DatasetAdaptor, DIM, index_t>::[01;32m[KradiusSearch[m[K(const ElementType*, const DistanceType&, std::vector<nanoflann::ResultItem<typename nanoflann::KDTreeBaseClass<nanoflann::KDTreeSingleIndexAdaptor<Distance, DatasetAdaptor, DIM, index_t>, Distance, DatasetAdaptor, DIM, index_t>::IndexType, typename nanoflann::KDTreeBaseClass<nanoflann::KDTreeSingleIndexAdaptor<Distance, DatasetAdaptor, DIM, index_t>, Distance, DatasetAdaptor, DIM, index_t>::DistanceType> >&, const nanoflann::SearchParameters&) const [35m[K[with Distance = nanoflann::L2_Simple_Adaptor<double, map_features::FeaturePointCloud>; DatasetAdaptor = map_features::FeaturePointCloud; int DIM = 2; index_t = unsigned int; Size = long unsigned int; ElementType = double; DistanceType = double; typename nanoflann::KDTreeBaseClass<nanoflann::KDTreeSingleIndexAdaptor<Distance, DatasetAdaptor, DIM, index_t>, Distance, DatasetAdaptor, DIM, index_t>::IndexType = unsigned int; typename nanoflann::KDTreeBaseClass<nanoflann::KDTreeSingleIndexAdaptor<Distance, DatasetAdaptor, DIM, index_t>, Distance, DatasetAdaptor, DIM, index_t>::DistanceType = double][m[K[m[K’
+ 1780 |         [01;36m[Kstd::vector<ResultItem<IndexType, DistanceType>>& IndicesDists[m[K,
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:121:49:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst struct nanoflann::ResultItem<long unsigned int, double>[m[K’ has no member named ‘[01m[Kindex[m[K’
+  121 |         result.push_back(global_features_[match.[01;31m[Kindex[m[K]);
+      |                                                 [01;31m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:90: CMakeFiles/particle_filter.dir/src/MapLoader.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

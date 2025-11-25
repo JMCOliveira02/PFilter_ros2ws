@@ -1,0 +1,19 @@
+[2.971s] Invoking command in '/home/joao/ros2_ws/build/robot_pointnet': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_pointnet/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_pointnet/build --no-deps symlink_data
+[3.707s] running develop
+[4.240s] running egg_info
+[4.289s] writing robot_pointnet.egg-info/PKG-INFO
+[4.289s] writing dependency_links to robot_pointnet.egg-info/dependency_links.txt
+[4.289s] writing entry points to robot_pointnet.egg-info/entry_points.txt
+[4.290s] writing requirements to robot_pointnet.egg-info/requires.txt
+[4.290s] writing top-level names to robot_pointnet.egg-info/top_level.txt
+[4.389s] reading manifest file 'robot_pointnet.egg-info/SOURCES.txt'
+[4.390s] writing manifest file 'robot_pointnet.egg-info/SOURCES.txt'
+[4.444s] running build_ext
+[4.444s] Creating /home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages/robot-pointnet.egg-link (link to .)
+[4.445s] Installing dataset_maker script to /home/joao/ros2_ws/install/robot_pointnet/lib/robot_pointnet
+[4.445s] Installing fake_segmentator script to /home/joao/ros2_ws/install/robot_pointnet/lib/robot_pointnet
+[4.445s] Installing pointnet_segmentator script to /home/joao/ros2_ws/install/robot_pointnet/lib/robot_pointnet
+[4.446s] 
+[4.446s] Installed /home/joao/ros2_ws/build/robot_pointnet
+[4.446s] running symlink_data
+[4.534s] Invoked command in '/home/joao/ros2_ws/build/robot_pointnet' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_pointnet/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_pointnet/build --no-deps symlink_data

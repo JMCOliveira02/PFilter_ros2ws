@@ -1,0 +1,15 @@
+[0.024s] Invoking command in '/home/joao/ros2_ws/build/nav2_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16
+[0.340s] [ 29%] Built target pf_lib
+[0.340s] [ 50%] Built target map_lib
+[0.340s] [ 70%] Built target sensors_lib
+[0.340s] [ 83%] Built target motions_lib
+[0.340s] [ 87%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m
+[0.669s] In file included from [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:23[m[K:
+[0.669s] [01m[K/home/joao/ros2_ws/src/nav2_amcl/include/nav2_amcl/amcl_node.hpp:45:10:[m[K [01;31m[Kfatal error: [m[Knav2_util/service_server.hpp: No such file or directory
+[0.669s]    45 | #include [01;31m[K"nav2_util/service_server.hpp"[m[K
+[0.669s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.669s] compilation terminated.
+[0.675s] gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+[0.676s] gmake[1]: *** [CMakeFiles/Makefile2:254: CMakeFiles/amcl_core.dir/all] Error 2
+[0.676s] gmake: *** [Makefile:146: all] Error 2
+[0.680s] Invoked command in '/home/joao/ros2_ws/build/nav2_amcl' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16

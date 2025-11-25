@@ -1,0 +1,18 @@
+[1.522s] Invoking command in '/home/joao/ros2_ws/build/robot_feature_detector': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_feature_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_feature_detector/build --no-deps symlink_data
+[1.930s] running develop
+[2.206s] running egg_info
+[2.232s] writing robot_feature_detector.egg-info/PKG-INFO
+[2.233s] writing dependency_links to robot_feature_detector.egg-info/dependency_links.txt
+[2.233s] writing entry points to robot_feature_detector.egg-info/entry_points.txt
+[2.233s] writing requirements to robot_feature_detector.egg-info/requires.txt
+[2.233s] writing top-level names to robot_feature_detector.egg-info/top_level.txt
+[2.289s] reading manifest file 'robot_feature_detector.egg-info/SOURCES.txt'
+[2.289s] writing manifest file 'robot_feature_detector.egg-info/SOURCES.txt'
+[2.320s] running build_ext
+[2.320s] Creating /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot-feature-detector.egg-link (link to .)
+[2.320s] Installing corners script to /home/joao/ros2_ws/install/robot_feature_detector/lib/robot_feature_detector
+[2.321s] Installing corners_3D script to /home/joao/ros2_ws/install/robot_feature_detector/lib/robot_feature_detector
+[2.321s] 
+[2.321s] Installed /home/joao/ros2_ws/build/robot_feature_detector
+[2.321s] running symlink_data
+[2.409s] Invoked command in '/home/joao/ros2_ws/build/robot_feature_detector' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_feature_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_feature_detector/build --no-deps symlink_data

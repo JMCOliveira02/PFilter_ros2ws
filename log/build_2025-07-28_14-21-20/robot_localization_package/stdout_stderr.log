@@ -1,0 +1,18 @@
+[ 66%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/MapLoader.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o[0m
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:247:53:[m[K [01;31m[Kerror: [m[Kstatic member function ‘[01m[Kstatic double map_features::MapLoader::[01;32m[KgetLikelihood[m[K(double, double)[m[K’ declared with type qualifiers
+  247 | double MapLoader::getLikelihood(double x, double y) [01;31m[Kconst[m[K {
+      |                                                     [01;31m[K^~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:265:65:[m[K [01;31m[Kerror: [m[Kstatic member function ‘[01m[Kstatic double map_features::MapLoader::[01;32m[KgetLikelihoodInterpolated[m[K(double, double)[m[K’ declared with type qualifiers
+  265 | double MapLoader::getLikelihoodInterpolated(double x, double y) [01;31m[Kconst[m[K {
+      |                                                                 [01;31m[K^~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:302:66:[m[K [01;31m[Kerror: [m[Kstatic member function ‘[01m[Kstatic void map_features::MapLoader::[01;32m[KsaveLikelihoodField[m[K(const std::string&)[m[K’ declared with type qualifiers
+  302 | void MapLoader::saveLikelihoodField(const std::string& filename) [01;31m[Kconst[m[K {
+      |                                                                  [01;31m[K^~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:332:57:[m[K [01;31m[Kerror: [m[Kstatic member function ‘[01m[Kstatic map_features::LikelihoodFieldInfo map_features::MapLoader::[01;32m[KgetLikelihoodFieldInfo[m[K()[m[K’ declared with type qualifiers
+  332 | LikelihoodFieldInfo MapLoader::getLikelihoodFieldInfo() [01;31m[Kconst[m[K {
+      |                                                         [01;31m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:90: CMakeFiles/particle_filter.dir/src/MapLoader.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

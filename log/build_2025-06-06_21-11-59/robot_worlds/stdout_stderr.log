@@ -1,0 +1,6 @@
+[ 28%] Built target path_tracker
+[ 71%] Built target fake_detector
+[ 85%] [32mBuilding CXX object CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o[0m
+gmake[2]: *** [CMakeFiles/robot_worlds.dir/build.make:76: CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_worlds.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

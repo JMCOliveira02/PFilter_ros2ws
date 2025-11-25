@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from robot_msgs/msg/Feature.msg
+// generated code does not contain a copyright notice
+
+
+module robot_msgs {
+  module msg {
+    typedef double double__4[4];
+    @verbatim (language="comment", text=
+      "Feature.msg")
+    struct Feature {
+      string type;
+
+      double confidence;
+
+      double x;
+
+      double y;
+
+      double theta;
+
+      double__4 position_covariance;
+
+      double orientation_variance;
+    };
+  };
+};

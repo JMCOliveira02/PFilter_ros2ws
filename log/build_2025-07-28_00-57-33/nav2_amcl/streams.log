@@ -1,0 +1,19 @@
+[0.035s] Invoking command in '/home/joao/ros2_ws/build/nav2_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16
+[0.611s] [ 40%] Built target pf_lib
+[0.611s] [ 48%] Built target map_lib
+[0.611s] [ 76%] Built target motions_lib
+[0.611s] [ 80%] Built target sensors_lib
+[0.611s] [ 84%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m
+[4.047s] [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:[m[K In member function ‘[01m[Kbool nav2_amcl::AmclNode::[01;32m[KupdateFilter[m[K(const int&, const sensor_msgs::msg::LaserScan_<std::allocator<void> >::ConstSharedPtr&, const pf_vector_t&)[m[K’:
+[4.047s] [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:1028:73:[m[K [01;31m[Kerror: [m[K‘[01m[Kend_time[m[K’ was not declared in this scope
+[4.047s]  1028 | ion = std::chrono::duration_cast<std::chrono::microseconds>([01;31m[Kend_time[m[K - start_time);
+[4.047s]       |                                                             [01;31m[K^~~~~~~~[m[K
+[4.047s] 
+[4.054s] [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:1028:84:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart_time[m[K’ was not declared in this scope; did you mean ‘[01m[Kstrptime[m[K’?
+[4.054s]  1028 | chrono::duration_cast<std::chrono::microseconds>(end_time - [01;31m[Kstart_time[m[K);
+[4.054s]       |                                                             [01;31m[K^~~~~~~~~~[m[K
+[4.054s]       |                                                             [32m[Kstrptime[m[K
+[9.829s] gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+[9.829s] gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2
+[9.830s] gmake: *** [Makefile:146: all] Error 2
+[9.833s] Invoked command in '/home/joao/ros2_ws/build/nav2_amcl' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16

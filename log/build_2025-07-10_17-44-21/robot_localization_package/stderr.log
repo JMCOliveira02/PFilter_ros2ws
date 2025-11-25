@@ -1,0 +1,8 @@
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In constructor ‘[01m[KParticleFilter::[01;32m[KParticleFilter[m[K()[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:125:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kprior_map_pose_sub[m[K’ was not declared in this scope; did you mean ‘[01m[Kprior_map_poses_sub_[m[K’?
+  125 |     [01;31m[Kprior_map_pose_sub[m[K = this->create_subscription<geometry_msgs::msg::PoseArray>(
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+      |     [32m[Kprior_map_poses_sub_[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

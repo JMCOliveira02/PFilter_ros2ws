@@ -1,0 +1,17 @@
+[0.029s] Invoking command in '/home/joao/ros2_ws/build/nav2_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16
+[0.361s] [ 44%] Built target map_lib
+[0.361s] [ 48%] Built target pf_lib
+[0.361s] [ 68%] Built target sensors_lib
+[0.362s] [ 80%] Built target motions_lib
+[0.362s] [ 84%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m
+[4.539s] [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:[m[K In member function ‘[01m[Kvoid nav2_amcl::AmclNode::[01;32m[KfeatureReceived[m[K(robot_msgs::msg::FeatureArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[4.539s] [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:791:15:[m[K [01;31m[Kerror: [m[K‘[01m[Krobot_msgs::FeatureArray[m[K’ has not been declared
+[4.539s]   791 |   robot_msgs::[01;31m[KFeatureArray[m[K::SharedPtr x;
+[4.539s]       |               [01;31m[K^~~~~~~~~~~~[m[K
+[4.551s] [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:792:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kx[m[K’ was not declared in this scope
+[4.551s]   792 |   [01;31m[Kx[m[K = msg;
+[4.552s]       |   [01;31m[K^[m[K
+[10.406s] gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+[10.407s] gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2
+[10.407s] gmake: *** [Makefile:146: all] Error 2
+[10.410s] Invoked command in '/home/joao/ros2_ws/build/nav2_amcl' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16

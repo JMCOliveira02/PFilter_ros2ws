@@ -1,0 +1,37 @@
+[ 40%] Built target map_lib
+[ 48%] Built target pf_lib
+[ 60%] Built target motions_lib
+[ 80%] Built target sensors_lib
+[ 84%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/opt/ros/jazzy/include/message_filters/message_filters/subscriber.h:41[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/feature_amcl/include/nav2_amcl/amcl_node.hpp:32[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:23[m[K:
+[01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:[m[K In function ‘[01m[Kvoid nav2_amcl::[01;32m[KfeatureReceived[m[K(robot_msgs::msg::FeatureArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_logger[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::get_logger[m[K’?
+  791 |   RCLCPP_INFO([01;31m[Kget_logger[m[K(), "Feature received!");
+      |               [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:26[m[K:
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logger.hpp:107:17:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::get_logger[m[K’ declared here
+  107 |   friend Logger [01;36m[Krclcpp[m[K::get_logger(const std::string & name);
+      |                 [01;36m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  791 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Feature received!");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  791 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Feature received!");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  791 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Feature received!");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:792:8:[m[K [01;31m[Kerror: [m[K‘[01m[Kactive_[m[K’ was not declared in this scope
+  792 |   if (![01;31m[Kactive_[m[K) {return;}
+      |        [01;31m[K^~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:788:50:[m[K [01;31m[Kerror: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Werror=unused-parameter]8;;[m[K]
+  788 |   [01;31m[Kconst robot_msgs::msg::FeatureArray::SharedPtr msg[m[K
+      |   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+cc1plus: all warnings being treated as errors
+gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

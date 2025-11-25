@@ -1,0 +1,11 @@
+/usr/bin/ld: CMakeFiles/particle_filter.dir/src/MapLoader.cpp.o: warning: relocation against `_ZN12map_features9MapLoader15distance_field_E' in read-only section `.text'
+/usr/bin/ld: CMakeFiles/particle_filter.dir/src/MapLoader.cpp.o: in function `map_features::MapLoader::buildLikelihoodField(double, double, double, double, double, double, double)':
+MapLoader.cpp:(.text+0x1392): undefined reference to `map_features::MapLoader::angle_field_'
+/usr/bin/ld: MapLoader.cpp:(.text+0x1402): undefined reference to `map_features::MapLoader::distance_field_'
+/usr/bin/ld: MapLoader.cpp:(.text+0x16ec): undefined reference to `map_features::MapLoader::distance_field_'
+/usr/bin/ld: MapLoader.cpp:(.text+0x1756): undefined reference to `map_features::MapLoader::angle_field_'
+/usr/bin/ld: warning: creating DT_TEXTREL in a PIE
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:256: particle_filter] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

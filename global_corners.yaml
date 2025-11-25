@@ -1,0 +1,567 @@
+- orientation:
+    theta: -52.0
+  position:
+    x: -30.5
+    y: 18.2
+    z: 0.2
+  type: corner
+- orientation:
+    theta: -51.4
+  position:
+    x: -32.9
+    y: 18.7
+    z: 0.1
+  type: corner
+- orientation:
+    theta: 45.1
+  position:
+    x: -30.5
+    y: 13.0
+    z: 0.1
+  type: corner
+- orientation:
+    theta: -45.3
+  position:
+    x: -30.5
+    y: 21.5
+    z: 0.2
+  type: corner
+- orientation:
+    theta: 136.1
+  position:
+    x: -30.5
+    y: 12.3
+    z: 0.1
+  type: corner
+- orientation:
+    theta: 134.9
+  position:
+    x: -22.6
+    y: 12.9
+    z: 0.5
+  type: corner
+- orientation:
+    theta: 45.8
+  position:
+    x: -32.9
+    y: 13.0
+    z: 0.1
+  type: corner
+- orientation:
+    theta: 45.6
+  position:
+    x: -32.9
+    y: 12.3
+    z: 0.1
+  type: corner
+- orientation:
+    theta: 134.9
+  position:
+    x: -22.6
+    y: 12.3
+    z: 0.4
+  type: corner
+- orientation:
+    theta: 110.6
+  position:
+    x: -22.5
+    y: 16.6
+    z: 0.4
+  type: corner
+- orientation:
+    theta: 123.6
+  position:
+    x: -22.6
+    y: 15.9
+    z: 0.4
+  type: corner
+- orientation:
+    theta: -132.0
+  position:
+    x: -22.5
+    y: 18.6
+    z: 0.8
+  type: corner
+- orientation:
+    theta: -43.2
+  position:
+    x: -32.9
+    y: 17.9
+    z: 0.1
+  type: corner
+- orientation:
+    theta: -45.9
+  position:
+    x: -28.4
+    y: 21.4
+    z: 0.3
+  type: corner
+- orientation:
+    theta: 127.5
+  position:
+    x: -28.6
+    y: 17.9
+    z: 0.2
+  type: corner
+- orientation:
+    theta: 42.1
+  position:
+    x: -28.9
+    y: 13.0
+    z: 0.2
+  type: corner
+- orientation:
+    theta: 132.7
+  position:
+    x: -29.0
+    y: 12.3
+    z: 0.2
+  type: corner
+- orientation:
+    theta: 40.2
+  position:
+    x: -29.8
+    y: 13.0
+    z: 0.1
+  type: corner
+- orientation:
+    theta: 41.2
+  position:
+    x: -29.9
+    y: 12.4
+    z: 0.1
+  type: corner
+- orientation:
+    theta: 28.4
+  position:
+    x: -33.6
+    y: 13.0
+    z: 0.0
+  type: corner
+- orientation:
+    theta: 30.5
+  position:
+    x: -34.3
+    y: 12.1
+    z: -0.0
+  type: corner
+- orientation:
+    theta: -34.5
+  position:
+    x: -29.2
+    y: 21.2
+    z: 0.3
+  type: corner
+- orientation:
+    theta: 142.3
+  position:
+    x: -22.0
+    y: 13.6
+    z: 0.3
+  type: corner
+- orientation:
+    theta: 54.7
+  position:
+    x: -27.5
+    y: 12.8
+    z: 0.1
+  type: corner
+- orientation:
+    theta: 53.2
+  position:
+    x: -32.3
+    y: 12.2
+    z: -0.1
+  type: corner
+- orientation:
+    theta: 144.9
+  position:
+    x: -27.4
+    y: 12.3
+    z: 0.1
+  type: corner
+- orientation:
+    theta: 55.0
+  position:
+    x: -32.2
+    y: 11.4
+    z: -0.1
+  type: corner
+- orientation:
+    theta: 49.1
+  position:
+    x: -28.5
+    y: 12.4
+    z: 0.0
+  type: corner
+- orientation:
+    theta: 134.2
+  position:
+    x: -22.6
+    y: 13.0
+    z: 0.0
+  type: corner
+- orientation:
+    theta: 135.5
+  position:
+    x: -22.5
+    y: 12.4
+    z: -0.1
+  type: corner
+- orientation:
+    theta: -137.5
+  position:
+    x: -22.4
+    y: 21.3
+    z: 0.4
+  type: corner
+- orientation:
+    theta: -50.7
+  position:
+    x: -27.9
+    y: 21.4
+    z: 0.1
+  type: corner
+- orientation:
+    theta: 134.4
+  position:
+    x: -17.1
+    y: 12.7
+    z: 0.4
+  type: corner
+- orientation:
+    theta: 46.5
+  position:
+    x: -28.3
+    y: 12.9
+    z: 0.4
+  type: corner
+- orientation:
+    theta: 51.3
+  position:
+    x: -26.9
+    y: 12.9
+    z: 0.4
+  type: corner
+- orientation:
+    theta: -137.9
+  position:
+    x: -22.0
+    y: 21.4
+    z: -0.0
+  type: corner
+- orientation:
+    theta: -49.6
+  position:
+    x: -22.1
+    y: 18.8
+    z: 0.1
+  type: corner
+- orientation:
+    theta: -135.4
+  position:
+    x: -17.1
+    y: 18.7
+    z: 0.0
+  type: corner
+- orientation:
+    theta: -44.4
+  position:
+    x: -28.6
+    y: 18.9
+    z: 0.2
+  type: corner
+- orientation:
+    theta: -45.2
+  position:
+    x: -22.6
+    y: 18.8
+    z: 0.1
+  type: corner
+- orientation:
+    theta: -132.4
+  position:
+    x: -17.1
+    y: 19.2
+    z: 0.4
+  type: corner
+- orientation:
+    theta: -136.2
+  position:
+    x: -17.1
+    y: 18.7
+    z: 0.5
+  type: corner
+- orientation:
+    theta: -45.6
+  position:
+    x: -24.6
+    y: 12.9
+    z: 0.2
+  type: corner
+- orientation:
+    theta: -42.5
+  position:
+    x: -26.9
+    y: 18.1
+    z: 0.0
+  type: corner
+- orientation:
+    theta: -128.7
+  position:
+    x: -18.3
+    y: 18.9
+    z: 0.3
+  type: corner
+- orientation:
+    theta: 137.3
+  position:
+    x: -17.1
+    y: 13.2
+    z: 0.1
+  type: corner
+- orientation:
+    theta: -135.4
+  position:
+    x: -24.6
+    y: 21.4
+    z: 0.2
+  type: corner
+- orientation:
+    theta: 44.0
+  position:
+    x: -24.6
+    y: 9.7
+    z: 0.3
+  type: corner
+- orientation:
+    theta: -45.3
+  position:
+    x: -24.6
+    y: 18.9
+    z: 0.2
+  type: corner
+- orientation:
+    theta: 45.3
+  position:
+    x: -24.6
+    y: 8.8
+    z: 0.3
+  type: corner
+- orientation:
+    theta: 53.2
+  position:
+    x: -26.2
+    y: 9.6
+    z: 0.3
+  type: corner
+- orientation:
+    theta: -43.7
+  position:
+    x: -27.3
+    y: 18.8
+    z: 0.3
+  type: corner
+- orientation:
+    theta: -148.4
+  position:
+    x: -25.9
+    y: 21.4
+    z: 0.3
+  type: corner
+- orientation:
+    theta: -47.2
+  position:
+    x: -26.4
+    y: 18.3
+    z: 0.3
+  type: corner
+- orientation:
+    theta: -45.1
+  position:
+    x: -27.0
+    y: 21.4
+    z: 0.3
+  type: corner
+- orientation:
+    theta: -26.2
+  position:
+    x: -30.5
+    y: 17.4
+    z: 0.2
+  type: corner
+- orientation:
+    theta: -29.2
+  position:
+    x: -32.9
+    y: 15.8
+    z: 0.1
+  type: corner
+- orientation:
+    theta: 39.2
+  position:
+    x: -31.4
+    y: 13.0
+    z: 0.2
+  type: corner
+- orientation:
+    theta: -49.8
+  position:
+    x: -29.8
+    y: 21.5
+    z: 0.2
+  type: corner
+- orientation:
+    theta: 38.8
+  position:
+    x: -31.5
+    y: 12.3
+    z: 0.1
+  type: corner
+- orientation:
+    theta: -31.5
+  position:
+    x: -32.9
+    y: 16.3
+    z: 0.1
+  type: corner
+- orientation:
+    theta: -55.0
+  position:
+    x: -28.3
+    y: 22.3
+    z: 0.3
+  type: corner
+- orientation:
+    theta: 41.5
+  position:
+    x: -29.2
+    y: 12.7
+    z: -0.1
+  type: corner
+- orientation:
+    theta: 129.9
+  position:
+    x: -23.1
+    y: 12.6
+    z: 0.1
+  type: corner
+- orientation:
+    theta: -146.8
+  position:
+    x: -22.3
+    y: 20.5
+    z: 0.4
+  type: corner
+- orientation:
+    theta: 37.5
+  position:
+    x: -29.4
+    y: 13.4
+    z: 0.1
+  type: corner
+- orientation:
+    theta: -42.0
+  position:
+    x: -28.8
+    y: 21.3
+    z: 0.0
+  type: corner
+- orientation:
+    theta: -124.3
+  position:
+    x: -18.8
+    y: 18.9
+    z: 0.3
+  type: corner
+- orientation:
+    theta: 147.3
+  position:
+    x: -16.5
+    y: 13.0
+    z: 0.3
+  type: corner
+- orientation:
+    theta: -155.6
+  position:
+    x: -17.1
+    y: 15.2
+    z: 0.2
+  type: corner
+- orientation:
+    theta: -49.2
+  position:
+    x: -26.3
+    y: 18.8
+    z: 0.3
+  type: corner
+- orientation:
+    theta: -133.3
+  position:
+    x: -22.5
+    y: 18.1
+    z: 0.5
+  type: corner
+- orientation:
+    theta: -133.0
+  position:
+    x: -22.6
+    y: 17.5
+    z: 0.4
+  type: corner
+- orientation:
+    theta: -135.2
+  position:
+    x: -22.8
+    y: 21.4
+    z: 0.8
+  type: corner
+- orientation:
+    theta: 46.4
+  position:
+    x: -28.0
+    y: 13.0
+    z: 0.0
+  type: corner
+- orientation:
+    theta: 49.9
+  position:
+    x: -28.5
+    y: 17.4
+    z: 0.1
+  type: corner
+- orientation:
+    theta: 128.6
+  position:
+    x: -17.1
+    y: 12.0
+    z: 0.4
+  type: corner
+- orientation:
+    theta: 130.5
+  position:
+    x: -25.1
+    y: 9.6
+    z: 0.3
+  type: corner
+- orientation:
+    theta: -139.5
+  position:
+    x: -23.2
+    y: 21.4
+    z: 0.2
+  type: corner
+- orientation:
+    theta: -40.5
+  position:
+    x: -28.0
+    y: 18.9
+    z: 0.4
+  type: corner
+- orientation:
+    theta: 45.0
+  position:
+    x: -22.8
+    y: 8.8
+    z: 0.2
+  type: corner

@@ -1,0 +1,18 @@
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K In member function ‘[01m[Kvirtual void robot_controller::RobotController::[01;32m[Kinit[m[K(webots_ros2_driver::WebotsNode*, std::unordered_map<std::__cxx11::basic_string<char>, std::__cxx11::basic_string<char> >&)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:50:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_position_confirmation_[m[K’ was not declared in this scope; did you mean ‘[01m[Kset_position_subscription_[m[K’?
+   50 |   [01;31m[Kset_position_confirmation_[m[K = node->create_publisher<std_msgs::msg::String>(
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |   [32m[Kset_position_subscription_[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K In lambda function:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:64:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_position_confirmation_[m[K’ is not captured
+   64 |         [01;31m[Kset_position_confirmation_[m[K->publish(confirmation_msg);
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:55:12:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+   55 |       [this[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg){
+      |            [01;36m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:50:3:[m[K [01;36m[Knote: [m[K‘[01m[K<typeprefixerror>set_position_confirmation_[m[K’ declared here
+   50 |   [01;36m[Kset_position_confirmation_[m[K = node->create_publisher<std_msgs::msg::String>(
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_worlds.dir/build.make:76: CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_worlds.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

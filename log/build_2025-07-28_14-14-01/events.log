@@ -1,0 +1,174 @@
+[0.000000] (-) TimerEvent: {}
+[0.000142] (-) JobUnselected: {'identifier': 'feature_amcl'}
+[0.000176] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.000200] (-) JobUnselected: {'identifier': 'robot_feature_detector'}
+[0.000220] (-) JobUnselected: {'identifier': 'robot_msgs'}
+[0.000240] (-) JobUnselected: {'identifier': 'robot_pointnet'}
+[0.000262] (-) JobUnselected: {'identifier': 'robot_waypoint_follower'}
+[0.000283] (-) JobUnselected: {'identifier': 'robot_worlds'}
+[0.000308] (robot_localization_package) JobQueued: {'identifier': 'robot_localization_package', 'dependencies': OrderedDict({'robot_msgs': '/home/joao/ros2_ws/install/robot_msgs'})}
+[0.000337] (robot_localization_package) JobStarted: {'identifier': 'robot_localization_package'}
+[0.012640] (robot_localization_package) JobProgress: {'identifier': 'robot_localization_package', 'progress': 'cmake'}
+[0.013734] (robot_localization_package) JobProgress: {'identifier': 'robot_localization_package', 'progress': 'build'}
+[0.013781] (robot_localization_package) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/joao/ros2_ws/build/robot_localization_package', '--', '-j16', '-l16'], 'cwd': '/home/joao/ros2_ws/build/robot_localization_package', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/5061-2-joao-IdeaPad-3-15ALC6_TIME3751527', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'joao', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/joao/ros2_ws/install/robot_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/joao', 'OLDPWD': '/home/joao', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '4729', 'SYSTEMD_EXEC_PID': '5061', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '263658', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'joao', 'JOURNAL_STREAM': '9:41078', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'joao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/joao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/joao/dev/android-studio-2025.1.1.13-linux/android-studio/bin', 'SESSION_MANAGER': 'local/joao-IdeaPad-3-15ALC6:@/tmp/.ICE-unix/5011,unix/joao-IdeaPad-3-15ALC6:/tmp/.ICE-unix/5011', 'INVOCATION_ID': '0e6a051f26ca493480cabfb8297dc7b1', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.EMV392', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/joao/ros2_ws/install/robot_msgs:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:2824cb64-2fc5-46ff-b1d5-207f1388e86f', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'WEBOTS_HOME': '/usr/local/webots', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/joao/ros2_ws/build/robot_localization_package', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/joao/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/joao/ros2_ws/install/robot_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.090169] (robot_localization_package) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o\x1b[0m\n'}
+[0.090511] (robot_localization_package) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/particle_filter.dir/src/MapLoader.cpp.o\x1b[0m\n'}
+[0.099356] (-) TimerEvent: {}
+[0.200111] (-) TimerEvent: {}
+[0.300466] (-) TimerEvent: {}
+[0.400955] (-) TimerEvent: {}
+[0.501315] (-) TimerEvent: {}
+[0.602072] (-) TimerEvent: {}
+[0.702465] (-) TimerEvent: {}
+[0.802836] (-) TimerEvent: {}
+[0.871742] (robot_localization_package) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:1\x1b[m\x1b[K:\n'}
+[0.872253] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kdouble map_features::FeaturePointCloud::\x1b[01;32m\x1b[Kkdtree_get_pt\x1b[m\x1b[K(size_t, size_t) const\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[0.872341] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:40:43:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.872418] (robot_localization_package) StderrLine: {'line': b'   40 |         if (dim == 0) return features[idx]\x1b[01;31m\x1b[K->\x1b[m\x1b[KgetX();\n'}
+[0.872510] (robot_localization_package) StderrLine: {'line': b'      |                                           \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.872586] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:14:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.872659] (robot_localization_package) StderrLine: {'line': b'   14 | class \x1b[01;36m\x1b[KFeature\x1b[m\x1b[K;\n'}
+[0.872729] (robot_localization_package) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[0.872799] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:41:34:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.872870] (robot_localization_package) StderrLine: {'line': b'   41 |         else return features[idx]\x1b[01;31m\x1b[K->\x1b[m\x1b[KgetY();\n'}
+[0.872941] (robot_localization_package) StderrLine: {'line': b'      |                                  \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.873011] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:14:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.873082] (robot_localization_package) StderrLine: {'line': b'   14 | class \x1b[01;36m\x1b[KFeature\x1b[m\x1b[K;\n'}
+[0.873152] (robot_localization_package) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[0.896252] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:\x1b[m\x1b[K In static member function \xe2\x80\x98\x1b[01m\x1b[Kstatic void map_features::MapLoader::\x1b[01;32m\x1b[KbuildLikelihoodFieldAdaptive\x1b[m\x1b[K(double, double, double)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[0.896555] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:231:40:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.896801] (robot_localization_package) StderrLine: {'line': b'  231 |         min_x = std::min(min_x, feature\x1b[01;31m\x1b[K->\x1b[m\x1b[KgetX());\n'}
+[0.896949] (robot_localization_package) StderrLine: {'line': b'      |                                        \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.897084] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:14:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.897224] (robot_localization_package) StderrLine: {'line': b'   14 | class \x1b[01;36m\x1b[KFeature\x1b[m\x1b[K;\n'}
+[0.897358] (robot_localization_package) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[0.897512] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:232:40:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.897677] (robot_localization_package) StderrLine: {'line': b'  232 |         max_x = std::max(max_x, feature\x1b[01;31m\x1b[K->\x1b[m\x1b[KgetX());\n'}
+[0.897814] (robot_localization_package) StderrLine: {'line': b'      |                                        \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.897946] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:14:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.898098] (robot_localization_package) StderrLine: {'line': b'   14 | class \x1b[01;36m\x1b[KFeature\x1b[m\x1b[K;\n'}
+[0.898241] (robot_localization_package) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[0.898361] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:233:40:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.898441] (robot_localization_package) StderrLine: {'line': b'  233 |         min_y = std::min(min_y, feature\x1b[01;31m\x1b[K->\x1b[m\x1b[KgetY());\n'}
+[0.898529] (robot_localization_package) StderrLine: {'line': b'      |                                        \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.898607] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:14:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.898683] (robot_localization_package) StderrLine: {'line': b'   14 | class \x1b[01;36m\x1b[KFeature\x1b[m\x1b[K;\n'}
+[0.898752] (robot_localization_package) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[0.898823] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:234:40:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.898895] (robot_localization_package) StderrLine: {'line': b'  234 |         max_y = std::max(max_y, feature\x1b[01;31m\x1b[K->\x1b[m\x1b[KgetY());\n'}
+[0.898967] (robot_localization_package) StderrLine: {'line': b'      |                                        \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.899036] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:14:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<Feature, __gnu_cxx::_S_atomic, false, false>::element_type = class Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass Feature\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[0.899105] (robot_localization_package) StderrLine: {'line': b'   14 | class \x1b[01;36m\x1b[KFeature\x1b[m\x1b[K;\n'}
+[0.899174] (robot_localization_package) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[0.899246] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:\x1b[m\x1b[K At global scope:\n'}
+[0.899317] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:247:53:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kstatic member function \xe2\x80\x98\x1b[01m\x1b[Kstatic double map_features::MapLoader::\x1b[01;32m\x1b[KgetLikelihood\x1b[m\x1b[K(double, double)\x1b[m\x1b[K\xe2\x80\x99 declared with type qualifiers\n'}
+[0.899392] (robot_localization_package) StderrLine: {'line': b'  247 | double MapLoader::getLikelihood(double x, double y) \x1b[01;31m\x1b[Kconst\x1b[m\x1b[K {\n'}
+[0.899464] (robot_localization_package) StderrLine: {'line': b'      |                                                     \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[0.899667] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:265:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kstatic member function \xe2\x80\x98\x1b[01m\x1b[Kstatic double map_features::MapLoader::\x1b[01;32m\x1b[KgetLikelihoodInterpolated\x1b[m\x1b[K(double, double)\x1b[m\x1b[K\xe2\x80\x99 declared with type qualifiers\n'}
+[0.899768] (robot_localization_package) StderrLine: {'line': b'  265 | double MapLoader::getLikelihoodInterpolated(double x, double y) \x1b[01;31m\x1b[Kconst\x1b[m\x1b[K {\n'}
+[0.899842] (robot_localization_package) StderrLine: {'line': b'      |                                                                 \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[0.899911] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:302:66:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kstatic member function \xe2\x80\x98\x1b[01m\x1b[Kstatic void map_features::MapLoader::\x1b[01;32m\x1b[KsaveLikelihoodField\x1b[m\x1b[K(const std::string&)\x1b[m\x1b[K\xe2\x80\x99 declared with type qualifiers\n'}
+[0.899995] (robot_localization_package) StderrLine: {'line': b'  302 | void MapLoader::saveLikelihoodField(const std::string& filename) \x1b[01;31m\x1b[Kconst\x1b[m\x1b[K {\n'}
+[0.900064] (robot_localization_package) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[0.900133] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:332:57:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kstatic member function \xe2\x80\x98\x1b[01m\x1b[Kstatic map_features::LikelihoodFieldInfo map_features::MapLoader::\x1b[01;32m\x1b[KgetLikelihoodFieldInfo\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 declared with type qualifiers\n'}
+[0.900209] (robot_localization_package) StderrLine: {'line': b'  332 | LikelihoodFieldInfo MapLoader::getLikelihoodFieldInfo() \x1b[01;31m\x1b[Kconst\x1b[m\x1b[K {\n'}
+[0.900279] (robot_localization_package) StderrLine: {'line': b'      |                                                         \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[0.902965] (-) TimerEvent: {}
+[1.003674] (-) TimerEvent: {}
+[1.047176] (robot_localization_package) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr_base.h:60\x1b[m\x1b[K,\n'}
+[1.047454] (robot_localization_package) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr.h:53\x1b[m\x1b[K,\n'}
+[1.047641] (robot_localization_package) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/13/memory:80\x1b[m\x1b[K,\n'}
+[1.047803] (robot_localization_package) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:5\x1b[m\x1b[K:\n'}
+[1.047940] (robot_localization_package) StderrLine: {'line': b'/usr/include/c++/13/ext/aligned_buffer.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kstruct __gnu_cxx::__aligned_buffer<Feature>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.048083] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr_base.h:591:35:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kclass std::_Sp_counted_ptr_inplace<Feature, std::allocator<void>, __gnu_cxx::_S_atomic>::_Impl\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.048219] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr_base.h:652:13:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kclass std::_Sp_counted_ptr_inplace<Feature, std::allocator<void>, __gnu_cxx::_S_atomic>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.048352] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr_base.h:968:43:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::__shared_count<_Lp>::\x1b[01;32m\x1b[K__shared_count\x1b[m\x1b[K(_Tp*&, std::_Sp_alloc_shared_tag<_Alloc>, _Args&& ...) \x1b[35m\x1b[K[with _Tp = Feature; _Alloc = std::allocator<void>; _Args = {double&, double&, double&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.048512] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr_base.h:1712:14:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::__shared_ptr<_Tp, _Lp>::\x1b[01;32m\x1b[K__shared_ptr\x1b[m\x1b[K(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) \x1b[35m\x1b[K[with _Alloc = std::allocator<void>; _Args = {double&, double&, double&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; _Tp = Feature; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.048655] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr.h:464:59:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::shared_ptr<_Tp>::\x1b[01;32m\x1b[Kshared_ptr\x1b[m\x1b[K(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) \x1b[35m\x1b[K[with _Alloc = std::allocator<void>; _Args = {double&, double&, double&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; _Tp = Feature]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.048739] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr.h:1009:14:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::shared_ptr<typename std::enable_if<(! std::is_array< <template-parameter-1-1> >::value), _Tp>::type> std::\x1b[01;32m\x1b[Kmake_shared\x1b[m\x1b[K(_Args&& ...) \x1b[35m\x1b[K[with _Tp = Feature; _Args = {double&, double&, double&, __cxx11::basic_string<char, char_traits<char>, allocator<char> >&}; typename enable_if<(! is_array< <template-parameter-1-1> >::value), _Tp>::type = Feature]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.048814] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:40:49:\x1b[m\x1b[K   required from here\n'}
+[1.048884] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/ext/aligned_buffer.h:93:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid application of \xe2\x80\x98\x1b[01m\x1b[Ksizeof\x1b[m\x1b[K\xe2\x80\x99 to incomplete type \xe2\x80\x98\x1b[01m\x1b[KFeature\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.048956] (robot_localization_package) StderrLine: {'line': b'   93 |     : std::aligned_storage<\x1b[01;31m\x1b[Ksizeof(_Tp)\x1b[m\x1b[K, __alignof__(_Tp)>\n'}
+[1.049025] (robot_localization_package) StderrLine: {'line': b'      |                            \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.049095] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/ext/aligned_buffer.h:93:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid application of \xe2\x80\x98\x1b[01m\x1b[Ksizeof\x1b[m\x1b[K\xe2\x80\x99 to incomplete type \xe2\x80\x98\x1b[01m\x1b[KFeature\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.103820] (-) TimerEvent: {}
+[1.204192] (-) TimerEvent: {}
+[1.216203] (robot_localization_package) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:90: CMakeFiles/particle_filter.dir/src/MapLoader.cpp.o] Error 1\n'}
+[1.216469] (robot_localization_package) StderrLine: {'line': b'gmake[2]: *** Waiting for unfinished jobs....\n'}
+[1.304381] (-) TimerEvent: {}
+[1.404803] (-) TimerEvent: {}
+[1.505192] (-) TimerEvent: {}
+[1.605614] (-) TimerEvent: {}
+[1.706027] (-) TimerEvent: {}
+[1.806515] (-) TimerEvent: {}
+[1.906920] (-) TimerEvent: {}
+[2.007319] (-) TimerEvent: {}
+[2.107738] (-) TimerEvent: {}
+[2.208145] (-) TimerEvent: {}
+[2.308560] (-) TimerEvent: {}
+[2.408964] (-) TimerEvent: {}
+[2.509375] (-) TimerEvent: {}
+[2.537221] (robot_localization_package) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:18\x1b[m\x1b[K,\n'}
+[2.537675] (robot_localization_package) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1\x1b[m\x1b[K:\n'}
+[2.537756] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kdouble map_features::FeaturePointCloud::\x1b[01;32m\x1b[Kkdtree_get_pt\x1b[m\x1b[K(size_t, size_t) const\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.537828] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:40:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<map_features::Feature, __gnu_cxx::_S_atomic, false, false>::element_type = struct map_features::Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct map_features::Feature\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KgetX\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.537922] (robot_localization_package) StderrLine: {'line': b'   40 |         if (dim == 0) return features[idx]->\x1b[01;31m\x1b[KgetX\x1b[m\x1b[K();\n'}
+[2.537995] (robot_localization_package) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[2.538064] (robot_localization_package) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:41:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing std::__shared_ptr_access<map_features::Feature, __gnu_cxx::_S_atomic, false, false>::element_type = struct map_features::Feature\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct map_features::Feature\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KgetY\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.538139] (robot_localization_package) StderrLine: {'line': b'   41 |         else return features[idx]->\x1b[01;31m\x1b[KgetY\x1b[m\x1b[K();\n'}
+[2.538209] (robot_localization_package) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[2.609580] (-) TimerEvent: {}
+[2.709988] (-) TimerEvent: {}
+[2.810368] (-) TimerEvent: {}
+[2.910730] (-) TimerEvent: {}
+[3.011124] (-) TimerEvent: {}
+[3.111571] (-) TimerEvent: {}
+[3.211974] (-) TimerEvent: {}
+[3.312365] (-) TimerEvent: {}
+[3.412739] (-) TimerEvent: {}
+[3.513165] (-) TimerEvent: {}
+[3.613598] (-) TimerEvent: {}
+[3.714020] (-) TimerEvent: {}
+[3.814435] (-) TimerEvent: {}
+[3.914923] (-) TimerEvent: {}
+[4.015281] (-) TimerEvent: {}
+[4.115587] (-) TimerEvent: {}
+[4.215994] (-) TimerEvent: {}
+[4.316417] (-) TimerEvent: {}
+[4.416846] (-) TimerEvent: {}
+[4.517254] (-) TimerEvent: {}
+[4.617706] (-) TimerEvent: {}
+[4.718124] (-) TimerEvent: {}
+[4.818578] (-) TimerEvent: {}
+[4.918981] (-) TimerEvent: {}
+[5.019375] (-) TimerEvent: {}
+[5.119810] (-) TimerEvent: {}
+[5.220230] (-) TimerEvent: {}
+[5.320615] (-) TimerEvent: {}
+[5.421055] (-) TimerEvent: {}
+[5.521501] (-) TimerEvent: {}
+[5.621925] (-) TimerEvent: {}
+[5.722336] (-) TimerEvent: {}
+[5.822773] (-) TimerEvent: {}
+[5.923194] (-) TimerEvent: {}
+[6.023600] (-) TimerEvent: {}
+[6.124024] (-) TimerEvent: {}
+[6.224433] (-) TimerEvent: {}
+[6.324873] (-) TimerEvent: {}
+[6.425285] (-) TimerEvent: {}
+[6.525743] (-) TimerEvent: {}
+[6.626152] (-) TimerEvent: {}
+[6.726585] (-) TimerEvent: {}
+[6.826939] (-) TimerEvent: {}
+[6.927412] (-) TimerEvent: {}
+[7.027904] (-) TimerEvent: {}
+[7.128388] (-) TimerEvent: {}
+[7.228827] (-) TimerEvent: {}
+[7.329202] (-) TimerEvent: {}
+[7.428253] (robot_localization_package) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1\n'}
+[7.428734] (robot_localization_package) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2\n'}
+[7.429154] (robot_localization_package) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[7.429333] (-) TimerEvent: {}
+[7.432032] (robot_localization_package) CommandEnded: {'returncode': 2}
+[7.440994] (robot_localization_package) JobEnded: {'identifier': 'robot_localization_package', 'rc': 2}
+[7.451891] (-) EventReactorShutdown: {}

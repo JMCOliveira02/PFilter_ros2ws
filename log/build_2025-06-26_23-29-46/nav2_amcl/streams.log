@@ -1,0 +1,56 @@
+[0.029s] Invoking command in '/home/joao/ros2_ws/build/nav2_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16
+[0.563s] [ 44%] Built target map_lib
+[0.564s] [ 48%] Built target pf_lib
+[0.564s] [ 76%] Built target motions_lib
+[0.564s] [ 80%] Built target sensors_lib
+[0.564s] [ 92%] Built target amcl_core
+[0.564s] [100%] Built target amcl
+[0.580s] Invoked command in '/home/joao/ros2_ws/build/nav2_amcl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16
+[0.581s] Invoking command in '/home/joao/ros2_ws/build/nav2_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/nav2_amcl
+[0.849s] -- Install configuration: "Release"
+[0.849s] -- Execute custom install script
+[0.849s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/lib/libpf_lib.so
+[0.849s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/lib/libmap_lib.so
+[0.849s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/lib/libmotions_lib.so
+[0.849s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/lib/libsensors_lib.so
+[0.849s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/lib/libamcl_core.so
+[0.849s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/lib/nav2_amcl/amcl
+[0.850s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/FeatureStruct.hpp
+[0.850s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/MapLoader.hpp
+[0.850s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/amcl_node.hpp
+[0.850s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/angleutils.hpp
+[0.850s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/map/map.hpp
+[0.850s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/motion_model/differential_motion_model.hpp
+[0.850s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/motion_model/motion_model.hpp
+[0.850s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/motion_model/omni_motion_model.hpp
+[0.851s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/pf/eig3.hpp
+[0.851s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/pf/pf.hpp
+[0.851s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/pf/pf_kdtree.hpp
+[0.851s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/pf/pf_pdf.hpp
+[0.851s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/pf/pf_vector.hpp
+[0.851s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/portable_utils.hpp
+[0.851s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/include//nav2_amcl/sensors/laser/laser.hpp
+[0.851s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/environment/library_path.sh
+[0.851s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/environment/library_path.dsv
+[0.851s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl//plugins.xml
+[0.852s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/ament_index/resource_index/package_run_dependencies/nav2_amcl
+[0.852s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/ament_index/resource_index/parent_prefix_path/nav2_amcl
+[0.852s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/environment/ament_prefix_path.sh
+[0.852s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/environment/ament_prefix_path.dsv
+[0.852s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/environment/path.sh
+[0.852s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/environment/path.dsv
+[0.852s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/local_setup.bash
+[0.852s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/local_setup.sh
+[0.852s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/local_setup.zsh
+[0.853s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/local_setup.dsv
+[0.853s] -- Symlinking: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.dsv
+[0.853s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/ament_index/resource_index/packages/nav2_amcl
+[0.853s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/ament_index/resource_index/nav2_amcl__pluginlib__plugin/nav2_amcl
+[0.853s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/ament_index/resource_index/rclcpp_components/nav2_amcl
+[0.853s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.853s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/cmake/ament_cmake_export_libraries-extras.cmake
+[0.854s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.854s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/cmake/nav2_amclConfig.cmake
+[0.854s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/cmake/nav2_amclConfig-version.cmake
+[0.854s] -- Up-to-date symlink: /home/joao/ros2_ws/install/nav2_amcl/share/nav2_amcl/package.xml
+[0.897s] Invoked command in '/home/joao/ros2_ws/build/nav2_amcl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/nav2_amcl

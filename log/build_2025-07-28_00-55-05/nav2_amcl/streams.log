@@ -1,0 +1,15 @@
+[0.035s] Invoking command in '/home/joao/ros2_ws/build/nav2_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16
+[0.707s] [ 44%] Built target map_lib
+[0.708s] [ 48%] Built target pf_lib
+[0.708s] [ 68%] Built target sensors_lib
+[0.708s] [ 80%] Built target motions_lib
+[0.708s] [ 84%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m
+[4.261s] [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:[m[K In member function ‘[01m[Kbool nav2_amcl::AmclNode::[01;32m[KupdateFilter[m[K(const int&, const sensor_msgs::msg::LaserScan_<std::allocator<void> >::ConstSharedPtr&, const pf_vector_t&)[m[K’:
+[4.261s] [01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:953:8:[m[K [01;31m[Kerror: [m[Kvariable ‘[01m[Kstart[m[K’ set but not used [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Werror=unused-but-set-variable]8;;[m[K]
+[4.261s]   953 |   auto [01;31m[Kstart[m[K = std::chrono::high_resolution_clock::now();
+[4.262s]       |        [01;31m[K^~~~~[m[K
+[32.348s] cc1plus: all warnings being treated as errors
+[32.476s] gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+[32.476s] gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2
+[32.477s] gmake: *** [Makefile:146: all] Error 2
+[32.480s] Invoked command in '/home/joao/ros2_ws/build/nav2_amcl' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/nav2_amcl -- -j16 -l16

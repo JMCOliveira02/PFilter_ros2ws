@@ -1,0 +1,23 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o[0m
+In file included from [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:265:12:[m[K [01;31m[Kerror: [m[Kextra qualification ‘[01m[KParticleFilter::[m[K’ on member ‘[01m[KcomputeLikelihoodFeatureKDtree[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+  265 |     double [01;31m[KParticleFilter[m[K::computeLikelihoodFeatureKDtree(
+      |            [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:677:8:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kdouble ParticleFilter::[01;32m[KcomputeLikelihoodFeatureKDtree[m[K(const Particle&, double, double, double, double, double, double, double, double, const std::string&, double)[m[K’
+  677 | double [01;31m[KParticleFilter[m[K::computeLikelihoodFeatureKDtree(const Particle &p,
+      |        [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:265:12:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Kdouble ParticleFilter::[01;32m[KcomputeLikelihoodFeatureKDtree[m[K(const Particle&, double, double, double, double, double, double, double, double, const std::string&)[m[K’
+  265 |     double [01;36m[KParticleFilter[m[K::computeLikelihoodFeatureKDtree(
+      |            [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:86:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass ParticleFilter[m[K’ defined here
+   86 | class [01;36m[KParticleFilter[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:677:61:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct ParticleFilter::Particle[m[K’ is private within this context
+  677 | double ParticleFilter::computeLikelihoodFeatureKDtree(const [01;31m[KParticle[m[K &p,
+      |                                                             [01;31m[K^~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:94:12:[m[K [01;36m[Knote: [m[Kdeclared private here
+   94 |     struct [01;36m[KParticle[m[K
+      |            [01;36m[K^~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

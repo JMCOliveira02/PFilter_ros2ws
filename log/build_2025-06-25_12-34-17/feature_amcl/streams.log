@@ -1,0 +1,66 @@
+[0.030s] Invoking command in '/home/joao/ros2_ws/build/feature_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16
+[0.415s] [ 16%] [32mBuilding C object src/map/CMakeFiles/map_lib.dir/map_range.c.o[0m
+[0.416s] [ 16%] [32mBuilding C object src/map/CMakeFiles/map_lib.dir/map_draw.c.o[0m
+[0.416s] [ 16%] [32mBuilding C object src/pf/CMakeFiles/pf_lib.dir/pf.c.o[0m
+[0.416s] [ 16%] [32mBuilding C object src/map/CMakeFiles/map_lib.dir/map.c.o[0m
+[0.416s] [ 32%] [32mBuilding CXX object src/map/CMakeFiles/map_lib.dir/map_cspace.cpp.o[0m
+[0.416s] [ 32%] [32mBuilding C object src/pf/CMakeFiles/pf_lib.dir/pf_draw.c.o[0m
+[0.416s] [ 32%] [32mBuilding C object src/pf/CMakeFiles/pf_lib.dir/pf_pdf.c.o[0m
+[0.416s] [ 32%] [32mBuilding C object src/pf/CMakeFiles/pf_lib.dir/pf_kdtree.c.o[0m
+[0.416s] [ 36%] [32mBuilding C object src/pf/CMakeFiles/pf_lib.dir/pf_vector.c.o[0m
+[0.416s] [ 40%] [32m[1mLinking C shared library libpf_lib.so[0m
+[0.423s] [ 44%] Built target pf_lib
+[0.473s] [ 52%] [32mBuilding CXX object src/motion_model/CMakeFiles/motions_lib.dir/differential_motion_model.cpp.o[0m
+[0.473s] [ 52%] [32mBuilding CXX object src/motion_model/CMakeFiles/motions_lib.dir/omni_motion_model.cpp.o[0m
+[0.607s] [ 56%] [32m[1mLinking CXX shared library libmap_lib.so[0m
+[0.758s] [ 56%] Built target map_lib
+[0.792s] [ 72%] [32mBuilding CXX object src/sensors/CMakeFiles/sensors_lib.dir/laser/laser.cpp.o[0m
+[0.793s] [ 72%] [32mBuilding CXX object src/sensors/CMakeFiles/sensors_lib.dir/laser/likelihood_field_model.cpp.o[0m
+[0.793s] [ 72%] [32mBuilding CXX object src/sensors/CMakeFiles/sensors_lib.dir/laser/likelihood_field_model_prob.cpp.o[0m
+[0.794s] [ 72%] [32mBuilding CXX object src/sensors/CMakeFiles/sensors_lib.dir/laser/beam_model.cpp.o[0m
+[1.008s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/motion_model/omni_motion_model.cpp:[m[K In member function ‘[01m[Kvirtual void feature_amcl::OmniMotionModel::[01;32m[KodometryUpdate[m[K(pf_t*, const pf_vector_t&, const pf_vector_t&)[m[K’:
+[1.008s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/motion_model/omni_motion_model.cpp:72:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kangleutils[m[K’ has not been declared
+[1.009s]    72 |     delta_bearing = [01;31m[Kangleutils[m[K::angle_diff(
+[1.009s]       |                     [01;31m[K^~~~~~~~~~[m[K
+[1.037s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/motion_model/differential_motion_model.cpp:[m[K In member function ‘[01m[Kvirtual void feature_amcl::DifferentialMotionModel::[01;32m[KodometryUpdate[m[K(pf_t*, const pf_vector_t&, const pf_vector_t&)[m[K’:
+[1.037s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/motion_model/differential_motion_model.cpp:63:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kangleutils[m[K’ has not been declared
+[1.037s]    63 |     delta_rot1 = [01;31m[Kangleutils[m[K::angle_diff(
+[1.038s]       |                  [01;31m[K^~~~~~~~~~[m[K
+[1.038s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/motion_model/differential_motion_model.cpp:70:16:[m[K [01;31m[Kerror: [m[K‘[01m[Kangleutils[m[K’ has not been declared
+[1.038s]    70 |   delta_rot2 = [01;31m[Kangleutils[m[K::angle_diff(delta.v[2], delta_rot1);
+[1.038s]       |                [01;31m[K^~~~~~~~~~[m[K
+[1.038s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/motion_model/differential_motion_model.cpp:76:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kangleutils[m[K’ has not been declared
+[1.038s]    76 |     fabs([01;31m[Kangleutils[m[K::angle_diff(delta_rot1, 0.0)),
+[1.039s]       |          [01;31m[K^~~~~~~~~~[m[K
+[1.039s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/motion_model/differential_motion_model.cpp:77:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kangleutils[m[K’ has not been declared
+[1.039s]    77 |     fabs([01;31m[Kangleutils[m[K::angle_diff(delta_rot1, M_PI)));
+[1.039s]       |          [01;31m[K^~~~~~~~~~[m[K
+[1.039s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/motion_model/differential_motion_model.cpp:79:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kangleutils[m[K’ has not been declared
+[1.039s]    79 |     fabs([01;31m[Kangleutils[m[K::angle_diff(delta_rot2, 0.0)),
+[1.039s]       |          [01;31m[K^~~~~~~~~~[m[K
+[1.040s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/motion_model/differential_motion_model.cpp:80:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kangleutils[m[K’ has not been declared
+[1.040s]    80 |     fabs([01;31m[Kangleutils[m[K::angle_diff(delta_rot2, M_PI)));
+[1.040s]       |          [01;31m[K^~~~~~~~~~[m[K
+[1.040s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/motion_model/differential_motion_model.cpp:86:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kangleutils[m[K’ has not been declared
+[1.040s]    86 |     delta_rot1_hat = [01;31m[Kangleutils[m[K::angle_diff(
+[1.043s]       |                      [01;31m[K^~~~~~~~~~[m[K
+[1.043s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/motion_model/differential_motion_model.cpp:98:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kangleutils[m[K’ has not been declared
+[1.044s]    98 |     delta_rot2_hat = [01;31m[Kangleutils[m[K::angle_diff(
+[1.044s]       |                      [01;31m[K^~~~~~~~~~[m[K
+[1.371s] [ 76%] [32m[1mLinking CXX shared library libsensors_lib.so[0m
+[1.467s] gmake[2]: *** [src/motion_model/CMakeFiles/motions_lib.dir/build.make:76: src/motion_model/CMakeFiles/motions_lib.dir/omni_motion_model.cpp.o] Error 1
+[1.467s] gmake[2]: *** Waiting for unfinished jobs....
+[1.520s] [ 76%] Built target sensors_lib
+[1.554s] gmake[2]: *** [src/motion_model/CMakeFiles/motions_lib.dir/build.make:90: src/motion_model/CMakeFiles/motions_lib.dir/differential_motion_model.cpp.o] Error 1
+[1.555s] gmake[1]: *** [CMakeFiles/Makefile2:319: src/motion_model/CMakeFiles/motions_lib.dir/all] Error 2
+[1.555s] gmake[1]: *** Waiting for unfinished jobs....
+[1.579s] [ 80%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m
+[1.580s] [ 84%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/MapLoader.cpp.o[0m
+[5.299s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:[m[K In member function ‘[01m[Kbool feature_amcl::AmclNode::[01;32m[KshouldUpdateFilter[m[K(pf_vector_t, pf_vector_t&)[m[K’:
+[5.300s] [01m[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:804:16:[m[K [01;31m[Kerror: [m[K‘[01m[Kangleutils[m[K’ has not been declared
+[5.300s]   804 |   delta.v[2] = [01;31m[Kangleutils[m[K::angle_diff(pose.v[2], pf_odom_pose_.v[2]);
+[5.300s]       |                [01;31m[K^~~~~~~~~~[m[K
+[11.181s] gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+[11.181s] gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2
+[11.181s] gmake: *** [Makefile:146: all] Error 2
+[11.184s] Invoked command in '/home/joao/ros2_ws/build/feature_amcl' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16

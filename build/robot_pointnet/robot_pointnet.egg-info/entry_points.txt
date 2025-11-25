@@ -1,0 +1,4 @@
+[console_scripts]
+dataset_maker = robot_pointnet.dataset_maker:main
+fake_segmentator = robot_pointnet.fake_segmentator:main
+pointnet_segmentator = robot_pointnet.pointnet_segmentator:main

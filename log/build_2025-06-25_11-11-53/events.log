@@ -1,0 +1,147 @@
+[0.000000] (-) TimerEvent: {}
+[0.000791] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.000872] (-) JobUnselected: {'identifier': 'robot_feature_detector'}
+[0.000917] (-) JobUnselected: {'identifier': 'robot_localization_package'}
+[0.000954] (-) JobUnselected: {'identifier': 'robot_msgs'}
+[0.000989] (-) JobUnselected: {'identifier': 'robot_pointnet'}
+[0.001025] (-) JobUnselected: {'identifier': 'robot_worlds'}
+[0.001062] (feature_amcl) JobQueued: {'identifier': 'feature_amcl', 'dependencies': OrderedDict()}
+[0.001104] (feature_amcl) JobStarted: {'identifier': 'feature_amcl'}
+[0.010840] (feature_amcl) JobProgress: {'identifier': 'feature_amcl', 'progress': 'cmake'}
+[0.011784] (feature_amcl) JobProgress: {'identifier': 'feature_amcl', 'progress': 'build'}
+[0.012415] (feature_amcl) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/joao/ros2_ws/build/feature_amcl', '--', '-j16', '-l16'], 'cwd': '/home/joao/ros2_ws/build/feature_amcl', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/3703-0-joao-IdeaPad-3-15ALC6_TIME96084', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'joao', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/joao/ros2_ws/install/robot_worlds/lib:/home/joao/ros2_ws/install/robot_msgs/lib:/home/joao/ros2_ws/install/nav2_amcl/lib:/home/joao/ros2_ws/install/feature_amcl/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/joao', 'OLDPWD': '/home/joao', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '3389', 'SYSTEMD_EXEC_PID': '3703', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '12880', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/joao/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'joao', 'JOURNAL_STREAM': '9:27177', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'joao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/joao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/joao-IdeaPad-3-15ALC6:@/tmp/.ICE-unix/3645,unix/joao-IdeaPad-3-15ALC6:/tmp/.ICE-unix/3645', 'INVOCATION_ID': '82a0ee747f764071851c5c2faff86f8a', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.E0RQ82', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/mcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:bba3162b-b7ed-4759-a9b0-5b9a83463481', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'WEBOTS_HOME': '/usr/local/webots', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/joao/ros2_ws/build/feature_amcl', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/joao/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/joao/ros2_ws/build/robot_pointnet:/home/joao/ros2_ws/install/robot_pointnet/lib/python3.12/site-packages:/home/joao/ros2_ws/install/robot_msgs/lib/python3.12/site-packages:/home/joao/ros2_ws/build/robot_feature_detector:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:/home/joao/ros2_ws/build/mcl:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/joao/ros2_ws/install/robot_worlds:/home/joao/ros2_ws/install/robot_localization_package:/home/joao/ros2_ws/install/robot_msgs:/home/joao/ros2_ws/install/nav2_amcl:/home/joao/ros2_ws/install/feature_amcl:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy'}), 'shell': False}
+[0.084020] (feature_amcl) StdoutLine: {'line': b'[ 40%] Built target map_lib\n'}
+[0.084465] (feature_amcl) StdoutLine: {'line': b'[ 48%] Built target pf_lib\n'}
+[0.099693] (-) TimerEvent: {}
+[0.114958] (feature_amcl) StdoutLine: {'line': b'[ 60%] Built target motions_lib\n'}
+[0.144995] (feature_amcl) StdoutLine: {'line': b'[ 80%] Built target sensors_lib\n'}
+[0.194148] (feature_amcl) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o\x1b[0m\n'}
+[0.199821] (-) TimerEvent: {}
+[0.300150] (-) TimerEvent: {}
+[0.400548] (-) TimerEvent: {}
+[0.500960] (-) TimerEvent: {}
+[0.601340] (-) TimerEvent: {}
+[0.701690] (-) TimerEvent: {}
+[0.802005] (-) TimerEvent: {}
+[0.902431] (-) TimerEvent: {}
+[1.002841] (-) TimerEvent: {}
+[1.103185] (-) TimerEvent: {}
+[1.203617] (-) TimerEvent: {}
+[1.303949] (-) TimerEvent: {}
+[1.404307] (-) TimerEvent: {}
+[1.504691] (-) TimerEvent: {}
+[1.605069] (-) TimerEvent: {}
+[1.705406] (-) TimerEvent: {}
+[1.805723] (-) TimerEvent: {}
+[1.906023] (-) TimerEvent: {}
+[2.006334] (-) TimerEvent: {}
+[2.106678] (-) TimerEvent: {}
+[2.207036] (-) TimerEvent: {}
+[2.307339] (-) TimerEvent: {}
+[2.407712] (-) TimerEvent: {}
+[2.508176] (-) TimerEvent: {}
+[2.608557] (-) TimerEvent: {}
+[2.708974] (-) TimerEvent: {}
+[2.809380] (-) TimerEvent: {}
+[2.909815] (-) TimerEvent: {}
+[3.010280] (-) TimerEvent: {}
+[3.110659] (-) TimerEvent: {}
+[3.211044] (-) TimerEvent: {}
+[3.311431] (-) TimerEvent: {}
+[3.411857] (-) TimerEvent: {}
+[3.512227] (-) TimerEvent: {}
+[3.612651] (-) TimerEvent: {}
+[3.713037] (-) TimerEvent: {}
+[3.746188] (feature_amcl) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27\x1b[m\x1b[K,\n'}
+[3.746761] (feature_amcl) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171\x1b[m\x1b[K,\n'}
+[3.746848] (feature_amcl) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/message_filters/message_filters/subscriber.h:41\x1b[m\x1b[K,\n'}
+[3.746925] (feature_amcl) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/joao/ros2_ws/src/feature_amcl/include/nav2_amcl/amcl_node.hpp:32\x1b[m\x1b[K,\n'}
+[3.746997] (feature_amcl) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:23\x1b[m\x1b[K:\n'}
+[3.747069] (feature_amcl) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid nav2_amcl::\x1b[01;32m\x1b[KfeatureReceived\x1b[m\x1b[K(robot_msgs::msg::FeatureArray_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.747144] (feature_amcl) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:15:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_logger\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.747218] (feature_amcl) StderrLine: {'line': b'  791 |   RCLCPP_INFO(\x1b[01;31m\x1b[Kget_logger\x1b[m\x1b[K(), "Feature received!");\n'}
+[3.747289] (feature_amcl) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.747361] (feature_amcl) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:26\x1b[m\x1b[K:\n'}
+[3.747442] (feature_amcl) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/logger.hpp:107:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[3.747514] (feature_amcl) StderrLine: {'line': b'  107 |   friend Logger \x1b[01;36m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(const std::string & name);\n'}
+[3.747597] (feature_amcl) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.747686] (feature_amcl) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[3.747758] (feature_amcl) StderrLine: {'line': b'  791 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Feature received!");\n'}
+[3.747830] (feature_amcl) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.747902] (feature_amcl) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[3.747973] (feature_amcl) StderrLine: {'line': b'  791 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Feature received!");\n'}
+[3.748044] (feature_amcl) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.748114] (feature_amcl) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:791:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[3.748185] (feature_amcl) StderrLine: {'line': b'  791 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Feature received!");\n'}
+[3.748256] (feature_amcl) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.751054] (feature_amcl) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:792:8:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kactive_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.751341] (feature_amcl) StderrLine: {'line': b'  792 |   if (!\x1b[01;31m\x1b[Kactive_\x1b[m\x1b[K) {return;}\n'}
+[3.751526] (feature_amcl) StderrLine: {'line': b'      |        \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.751667] (feature_amcl) StderrLine: {'line': b'\x1b[01m\x1b[K/home/joao/ros2_ws/src/feature_amcl/src/amcl_node.cpp:788:50:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kmsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;31m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Werror=unused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.751750] (feature_amcl) StderrLine: {'line': b'  788 |   \x1b[01;31m\x1b[Kconst robot_msgs::msg::FeatureArray::SharedPtr msg\x1b[m\x1b[K\n'}
+[3.751826] (feature_amcl) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[3.813197] (-) TimerEvent: {}
+[3.913628] (-) TimerEvent: {}
+[4.014015] (-) TimerEvent: {}
+[4.114420] (-) TimerEvent: {}
+[4.214839] (-) TimerEvent: {}
+[4.315199] (-) TimerEvent: {}
+[4.415612] (-) TimerEvent: {}
+[4.516005] (-) TimerEvent: {}
+[4.616398] (-) TimerEvent: {}
+[4.716792] (-) TimerEvent: {}
+[4.817192] (-) TimerEvent: {}
+[4.917626] (-) TimerEvent: {}
+[5.018099] (-) TimerEvent: {}
+[5.118458] (-) TimerEvent: {}
+[5.218919] (-) TimerEvent: {}
+[5.319311] (-) TimerEvent: {}
+[5.419770] (-) TimerEvent: {}
+[5.520204] (-) TimerEvent: {}
+[5.620617] (-) TimerEvent: {}
+[5.720964] (-) TimerEvent: {}
+[5.821432] (-) TimerEvent: {}
+[5.921920] (-) TimerEvent: {}
+[6.022330] (-) TimerEvent: {}
+[6.122768] (-) TimerEvent: {}
+[6.223097] (-) TimerEvent: {}
+[6.323494] (-) TimerEvent: {}
+[6.423986] (-) TimerEvent: {}
+[6.524454] (-) TimerEvent: {}
+[6.624950] (-) TimerEvent: {}
+[6.725417] (-) TimerEvent: {}
+[6.825955] (-) TimerEvent: {}
+[6.926390] (-) TimerEvent: {}
+[7.026829] (-) TimerEvent: {}
+[7.127275] (-) TimerEvent: {}
+[7.227730] (-) TimerEvent: {}
+[7.328176] (-) TimerEvent: {}
+[7.428554] (-) TimerEvent: {}
+[7.529009] (-) TimerEvent: {}
+[7.629472] (-) TimerEvent: {}
+[7.729938] (-) TimerEvent: {}
+[7.830334] (-) TimerEvent: {}
+[7.930813] (-) TimerEvent: {}
+[8.031274] (-) TimerEvent: {}
+[8.131717] (-) TimerEvent: {}
+[8.232201] (-) TimerEvent: {}
+[8.332683] (-) TimerEvent: {}
+[8.433176] (-) TimerEvent: {}
+[8.533681] (-) TimerEvent: {}
+[8.634119] (-) TimerEvent: {}
+[8.734520] (-) TimerEvent: {}
+[8.835014] (-) TimerEvent: {}
+[8.935369] (-) TimerEvent: {}
+[9.035832] (-) TimerEvent: {}
+[9.136211] (-) TimerEvent: {}
+[9.236673] (-) TimerEvent: {}
+[9.337076] (-) TimerEvent: {}
+[9.436503] (feature_amcl) StderrLine: {'line': b'cc1plus: all warnings being treated as errors\n'}
+[9.437187] (-) TimerEvent: {}
+[9.526716] (feature_amcl) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1\n'}
+[9.527275] (feature_amcl) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2\n'}
+[9.527725] (feature_amcl) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[9.530518] (feature_amcl) CommandEnded: {'returncode': 2}
+[9.538145] (-) TimerEvent: {}
+[9.542452] (feature_amcl) JobEnded: {'identifier': 'feature_amcl', 'rc': 2}
+[9.553465] (-) EventReactorShutdown: {}

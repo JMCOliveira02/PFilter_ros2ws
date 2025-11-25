@@ -1,0 +1,22 @@
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:[m[K In static member function ‘[01m[Kstatic map_features::FeaturePtr map_features::MapLoader::[01;32m[KfindNearestNeighbor[m[K(double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:75:64:[m[K [01;31m[Kerror: [m[K‘[01m[KSearchParams[m[K’ is not a member of ‘[01m[Knanoflann[m[K’; did you mean ‘[01m[KSearchParameters[m[K’?
+   75 |     kdtree_->findNeighbors(resultSet, &query_pt[0], nanoflann::[01;31m[KSearchParams[m[K(10));
+      |                                                                [01;31m[K^~~~~~~~~~~~[m[K
+      |                                                                [32m[KSearchParameters[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:[m[K In static member function ‘[01m[Kstatic std::vector<std::shared_ptr<map_features::Feature> > map_features::MapLoader::[01;32m[KfindNearestNeighbors[m[K(double, double, size_t)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:96:64:[m[K [01;31m[Kerror: [m[K‘[01m[KSearchParams[m[K’ is not a member of ‘[01m[Knanoflann[m[K’; did you mean ‘[01m[KSearchParameters[m[K’?
+   96 |     kdtree_->findNeighbors(resultSet, &query_pt[0], nanoflann::[01;31m[KSearchParams[m[K(10));
+      |                                                                [01;31m[K^~~~~~~~~~~~[m[K
+      |                                                                [32m[KSearchParameters[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:[m[K In static member function ‘[01m[Kstatic std::vector<std::shared_ptr<map_features::Feature> > map_features::MapLoader::[01;32m[KfindNeighborsInRadius[m[K(double, double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:114:16:[m[K [01;31m[Kerror: [m[K‘[01m[KSearchParams[m[K’ is not a member of ‘[01m[Knanoflann[m[K’; did you mean ‘[01m[KSearchParameters[m[K’?
+  114 |     nanoflann::[01;31m[KSearchParams[m[K params;
+      |                [01;31m[K^~~~~~~~~~~~[m[K
+      |                [32m[KSearchParameters[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:115:89:[m[K [01;31m[Kerror: [m[K‘[01m[Kparams[m[K’ was not declared in this scope
+  115 |     size_t nMatches = kdtree_->radiusSearch(&query_pt[0], radius * radius, ret_matches, [01;31m[Kparams[m[K);
+      |                                                                                         [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:90: CMakeFiles/particle_filter.dir/src/MapLoader.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

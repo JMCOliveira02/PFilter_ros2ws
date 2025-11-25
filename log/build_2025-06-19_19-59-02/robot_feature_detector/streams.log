@@ -1,0 +1,75 @@
+[3.998s] Invoking command in '/home/joao/ros2_ws/build/robot_feature_detector': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_feature_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/robot_feature_detector/build --no-deps symlink_data
+[4.110s] Traceback (most recent call last):
+[4.111s]   File "/home/joao/ros2_ws/build/robot_feature_detector/setup.py", line 1, in <module>
+[4.111s]     from setuptools import find_packages, setup
+[4.111s]   File "/usr/lib/python3/dist-packages/setuptools/__init__.py", line 7, in <module>
+[4.115s]     import _distutils_hack.override  # noqa: F401
+[4.115s]     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.115s]   File "/usr/lib/python3/dist-packages/_distutils_hack/override.py", line 1, in <module>
+[4.117s]     __import__('_distutils_hack').do_override()
+[4.120s]   File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 77, in do_override
+[4.120s]     ensure_local_distutils()
+[4.121s]   File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 60, in ensure_local_distutils
+[4.122s]     importlib.import_module('distutils')
+[4.122s]   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[4.122s]     return _bootstrap._gcd_import(name[level:], package, level)
+[4.122s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.122s]   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+[4.123s]   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[4.123s]   File "<frozen importlib._bootstrap>", line 1322, in _find_and_load_unlocked
+[4.123s]   File "<frozen importlib._bootstrap>", line 1262, in _find_spec
+[4.123s]   File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 97, in find_spec
+[4.123s]     return method()
+[4.124s]            ^^^^^^^^
+[4.124s]   File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 108, in spec_for_distutils
+[4.124s]     mod = importlib.import_module('setuptools._distutils')
+[4.124s]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.125s]   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[4.125s]     return _bootstrap._gcd_import(name[level:], package, level)
+[4.125s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.125s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/__init__.py", line 12, in <module>
+[4.126s]     importlib.import_module('_distutils_system_mod')
+[4.126s]   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[4.126s]     return _bootstrap._gcd_import(name[level:], package, level)
+[4.126s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.126s]   File "/usr/lib/python3.12/_distutils_system_mod.py", line 15, in <module>
+[4.127s]     import distutils.command.install as orig_install
+[4.127s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/command/install.py", line 11, in <module>
+[4.127s]     from distutils._log import log
+[4.127s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/_log.py", line 1, in <module>
+[4.127s]     import logging
+[4.128s]   File "/usr/lib/python3.12/logging/__init__.py", line 26, in <module>
+[4.128s]     import sys, os, time, io, re, traceback, warnings, weakref, collections.abc
+[4.128s]   File "/usr/lib/python3.12/traceback.py", line 7, in <module>
+[4.128s]     import textwrap
+[4.128s]   File "/usr/lib/python3.12/textwrap.py", line 17, in <module>
+[4.128s]     class TextWrapper:
+[4.128s]   File "/usr/lib/python3.12/textwrap.py", line 78, in TextWrapper
+[4.129s]     wordsep_re = re.compile(r'''
+[4.129s]                  ^^^^^^^^^^^^^^^
+[4.129s]   File "/usr/lib/python3.12/re/__init__.py", line 228, in compile
+[4.129s]     return _compile(pattern, flags)
+[4.129s]            ^^^^^^^^^^^^^^^^^^^^^^^^
+[4.129s]   File "/usr/lib/python3.12/re/__init__.py", line 307, in _compile
+[4.130s]     p = _compiler.compile(pattern, flags)
+[4.130s]         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.130s]   File "/usr/lib/python3.12/re/_compiler.py", line 749, in compile
+[4.130s]     code = _code(p, flags)
+[4.130s]            ^^^^^^^^^^^^^^^
+[4.131s]   File "/usr/lib/python3.12/re/_compiler.py", line 582, in _code
+[4.138s]     _compile(code, p.data, flags)
+[4.139s]   File "/usr/lib/python3.12/re/_compiler.py", line 128, in _compile
+[4.139s]     _compile(code, p, _combine_flags(flags, add_flags, del_flags))
+[4.139s]   File "/usr/lib/python3.12/re/_compiler.py", line 176, in _compile
+[4.139s]     _compile(code, av, flags)
+[4.139s]   File "/usr/lib/python3.12/re/_compiler.py", line 176, in _compile
+[4.139s]     _compile(code, av, flags)
+[4.139s]   File "/usr/lib/python3.12/re/_compiler.py", line 157, in _compile
+[4.140s]     _compile(code, av[1], flags)
+[4.140s]   File "/usr/lib/python3.12/re/_compiler.py", line 86, in _compile
+[4.140s]     charset, hascased = _optimize_charset(av, iscased, tolower, fixes)
+[4.140s]                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.141s]   File "/usr/lib/python3.12/re/_compiler.py", line 247, in _optimize_charset
+[4.141s]     charmap = bytearray(256)
+[4.141s]               ^^^^^^^^^^^^^^
+[4.141s] KeyboardInterrupt

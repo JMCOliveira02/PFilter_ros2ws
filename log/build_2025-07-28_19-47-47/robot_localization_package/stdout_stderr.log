@@ -1,0 +1,53 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o[0m
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:569:23:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kmap_features::Feature ParticleFilter::[01;32m[KtransformToGlobal[m[K(double, double, double, const std::string&, const Particle&, double, double, double)[m[K’
+  569 | map_features::Feature [01;31m[KParticleFilter[m[K::transformToGlobal(double feature_x_particle, double feature_y_particle, double feature_theta_particle,
+      |                       [01;31m[K^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:251:27:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Kmap_features::Feature ParticleFilter::[01;32m[KtransformToGlobal[m[K(double, double, double, double, const std::string&, const Particle&, double, double, double)[m[K’
+  251 |     map_features::Feature [01;36m[KtransformToGlobal[m[K(double particle_x, double particle_y, double particle_theta, double feature_theta,
+      |                           [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:86:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass ParticleFilter[m[K’ defined here
+   86 | class [01;36m[KParticleFilter[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:570:72:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct ParticleFilter::Particle[m[K’ is private within this context
+  570 |                              const std::string& type, const [01;31m[KParticle[m[K& p,
+      |                                                             [01;31m[K^~~~~~~~[m[K
+
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:94:12:[m[K [01;36m[Knote: [m[Kdeclared private here
+   94 |     struct [01;36m[KParticle[m[K
+      |            [01;36m[K^~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kstd::pair<std::shared_ptr<map_features::Feature>, double> ParticleFilter::[01;32m[KfindMatchingFeatureWithDistance[m[K(double, double, double, const std::string&, const Particle&, double, double, double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:600:44:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KParticleFilter::transformToGlobal(double&, double&, double&, const std::string&, const ParticleFilter::Particle&, double&, double&, double&)[m[K’
+  600 |     auto global_feature = [01;31m[KtransformToGlobal(particle_x, particle_y, feature_theta, type, p,[m[K
+      |                           [01;31m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+  601 | [01;31m[K                                          delta_scan_x, delta_scan_y, delta_scan_theta)[m[K;
+      |                                           [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:251:27:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kmap_features::Feature ParticleFilter::[01;32m[KtransformToGlobal[m[K(double, double, double, double, const std::string&, const Particle&, double, double, double)[m[K’
+  251 |     map_features::Feature [01;36m[KtransformToGlobal[m[K(double particle_x, double particle_y, double particle_theta, double feature_theta,
+      |                           [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:251:27:[m[K [01;36m[Knote: [m[K  candidate expects 9 arguments, 8 provided
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kdouble ParticleFilter::[01;32m[KtransformAngleToGlobalFrame[m[K(double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:673:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeature_theta_map[m[K’ was not declared in this scope; did you mean ‘[01m[Kfeature_theta_particle[m[K’?
+  673 |     [01;31m[Kfeature_theta_map[m[K = feature_theta_map * (M_PI / 180.0);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+      |     [32m[Kfeature_theta_particle[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kdouble ParticleFilter::[01;32m[KcomputeAngleLikelihood[m[K(double, double, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:694:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmeasured_angle[m[K’ was not declared in this scope
+  694 |     if ([01;31m[Kmeasured_angle[m[K > M_PI)
+      |         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:696:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmeasured_angle[m[K’ was not declared in this scope
+  696 |     if ([01;31m[Kmeasured_angle[m[K < -M_PI)
+      |         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kdouble ParticleFilter::[01;32m[KcomputeLikelihoodFeatureKDtree[m[K(const Particle&, double, double, double, double, double, double, double, double, const std::string&, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:731:44:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KParticleFilter::transformToGlobal(double&, double&, double&, const std::string&, const ParticleFilter::Particle&, double&, double&, double&)[m[K’
+  731 |     auto global_feature = [01;31m[KtransformToGlobal(noisy_x, noisy_y, measured_theta, type, p,[m[K
+      |                           [01;31m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+  732 | [01;31m[K                                          delta_scan_x, delta_scan_y, delta_scan_theta)[m[K;
+      |                                           [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:251:27:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kmap_features::Feature ParticleFilter::[01;32m[KtransformToGlobal[m[K(double, double, double, double, const std::string&, const Particle&, double, double, double)[m[K’
+  251 |     map_features::Feature [01;36m[KtransformToGlobal[m[K(double particle_x, double particle_y, double particle_theta, double feature_theta,
+      |                           [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/particle_filter.hpp:251:27:[m[K [01;36m[Knote: [m[K  candidate expects 9 arguments, 8 provided
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

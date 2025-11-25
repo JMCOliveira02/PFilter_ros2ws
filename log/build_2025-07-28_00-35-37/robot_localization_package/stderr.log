@@ -1,0 +1,13 @@
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kdouble ParticleFilter::[01;32m[KcomputeLikelihoodFeatureKDtree[m[K(const Particle&, double, double, double, double, double, double, double, double, const std::string&, double)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:688:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct std::pair<std::shared_ptr<map_features::Feature>, double>[m[K’ has no member named ‘[01m[Kfound[m[K’
+  688 |     if (!result.[01;31m[Kfound[m[K) {
+      |                 [01;31m[K^~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:693:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct std::pair<std::shared_ptr<map_features::Feature>, double>[m[K’ has no member named ‘[01m[Kdistance[m[K’
+  693 |     double min_dist = result.[01;31m[Kdistance[m[K;
+      |                              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:694:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct std::pair<std::shared_ptr<map_features::Feature>, double>[m[K’ has no member named ‘[01m[Kfeature[m[K’
+  694 |     auto best_feature = result.[01;31m[Kfeature[m[K;
+      |                                [01;31m[K^~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

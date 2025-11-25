@@ -1,0 +1,10 @@
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/FakeDetector.cpp:[m[K In member function ‘[01m[Kvoid KeypointDetector::[01;32m[KpublishTransformedFeatures[m[K(const geometry_msgs::msg::TransformStamped&)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/FakeDetector.cpp:86:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kdouble[m[K’
+   86 |         [01;31m[Kdouble[m[K noise_angle = 0.5;
+      |         [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/FakeDetector.cpp:90:59:[m[K [01;31m[Kerror: [m[K‘[01m[Knoise_angle[m[K’ was not declared in this scope
+   90 |         std::normal_distribution<double> noise_theta(0.0, [01;31m[Knoise_angle[m[K);
+      |                                                           [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/fake_detector.dir/build.make:76: CMakeFiles/fake_detector.dir/src/FakeDetector.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/fake_detector.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

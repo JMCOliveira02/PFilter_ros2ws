@@ -1,0 +1,15 @@
+[0.028s] Invoking command in '/home/joao/ros2_ws/build/feature_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16
+[0.365s] [ 50%] Built target map_lib
+[0.365s] [ 50%] Built target pf_lib
+[0.365s] [ 70%] Built target sensors_lib
+[0.365s] [ 83%] Built target motions_lib
+[0.365s] [ 87%] [32mBuilding CXX object CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o[0m
+[29.236s] [ 91%] [32m[1mLinking CXX shared library libamcl_core.so[0m
+[29.615s] [ 91%] Built target amcl_core
+[29.657s] [ 95%] [32m[1mLinking CXX executable amcl[0m
+[29.893s] /usr/bin/ld: libamcl_core.so: undefined reference to `nav2_amcl::AmclNode::initFeatureMap()'
+[29.903s] collect2: error: ld returned 1 exit status
+[29.906s] gmake[2]: *** [CMakeFiles/amcl.dir/build.make:285: amcl] Error 1
+[29.907s] gmake[1]: *** [CMakeFiles/Makefile2:213: CMakeFiles/amcl.dir/all] Error 2
+[29.907s] gmake: *** [Makefile:146: all] Error 2
+[29.911s] Invoked command in '/home/joao/ros2_ws/build/feature_amcl' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16

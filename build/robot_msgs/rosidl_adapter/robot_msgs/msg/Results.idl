@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from robot_msgs/msg/Results.msg
+// generated code does not contain a copyright notice
+
+
+module robot_msgs {
+  module msg {
+    struct Results {
+      @verbatim (language="comment", text=
+        "instance IDs per point (length N)")
+      sequence<int32> mask;
+
+      @verbatim (language="comment", text=
+        "semantic class ID per instance (length M)")
+      sequence<int32> labels;
+
+      @verbatim (language="comment", text=
+        "confidence per instance (length M)")
+      sequence<float> scores;
+    };
+  };
+};

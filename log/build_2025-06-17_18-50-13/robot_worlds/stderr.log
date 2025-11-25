@@ -1,0 +1,84 @@
+In file included from [01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:1[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:32:46:[m[K [01;31m[Kerror: [m[K‘[01m[KPoseWithCovarianceStamped[m[K’ is not a member of ‘[01m[Kgeometry_msgs::msg[m[K’
+   32 |     rclcpp::Subscription<geometry_msgs::msg::[01;31m[KPoseWithCovarianceStamped[m[K>::SharedPtr pose_sub_;
+      |                                              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:32:71:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   32 |     rclcpp::Subscription<geometry_msgs::msg::PoseWithCovarianceStamped[01;31m[K>[m[K::SharedPtr pose_sub_;
+      |                                                                       [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:32:71:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:32:71:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:32:71:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:32:74:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   32 |     rclcpp::Subscription<geometry_msgs::msg::PoseWithCovarianceStamped>::[01;31m[KSharedPtr[m[K pose_sub_;
+      |                                                                          [01;31m[K^~~~~~~~~[m[K
+      |                                                                                   [32m[K;[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:32:84:[m[K [01;31m[Kerror: [m[K‘[01m[Kpose_sub_[m[K’ does not name a type
+   32 |     rclcpp::Subscription<geometry_msgs::msg::PoseWithCovarianceStamped>::SharedPtr [01;31m[Kpose_sub_[m[K;
+      |                                                                                    [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:53:49:[m[K [01;31m[Kerror: [m[K‘[01m[KPoseWithCovarianceStamped[m[K’ in namespace ‘[01m[Kgeometry_msgs::msg[m[K’ does not name a type
+   53 |     void poseCallback(const geometry_msgs::msg::[01;31m[KPoseWithCovarianceStamped[m[K::SharedPtr msg);
+      |                                                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:53:86:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kmsg[m[K’
+   53 |     void poseCallback(const geometry_msgs::msg::PoseWithCovarianceStamped::SharedPtr [01;31m[Kmsg[m[K);
+      |                                                                                      [01;31m[K^~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:53:85:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kmsg[m[K’
+   53 |     void poseCallback[34m[K([m[Kconst geometry_msgs::msg::PoseWithCovarianceStamped::SharedPtr[01;31m[K [m[K[32m[Kmsg[m[K);
+      |                      [34m[K~[m[K                                                              [01;31m[K^[m[K[32m[K~~~[m[K
+      |                                                                                     [32m[K)[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:53:76:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   53 |     void poseCallback(const geometry_msgs::msg::PoseWithCovarianceStamped::[01;31m[KSharedPtr[m[K msg);
+      |                                                                            [01;31m[K^~~~~~~~~[m[K
+      |                                                                                     [32m[K;[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:53:86:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsg[m[K’ does not name a type
+   53 |     void poseCallback(const geometry_msgs::msg::PoseWithCovarianceStamped::SharedPtr [01;31m[Kmsg[m[K);
+      |                                                                                      [01;31m[K^~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:[m[K In constructor ‘[01m[KPathTracker::[01;32m[KPathTracker[m[K()[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:9:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpose_sub_[m[K’ was not declared in this scope
+    9 |     [01;31m[Kpose_sub_[m[K = this->create_subscription<geometry_msgs::msg::PoseWithCovarianceStamped>(
+      |     [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:9:63:[m[K [01;31m[Kerror: [m[K‘[01m[KPoseWithCovarianceStamped[m[K’ is not a member of ‘[01m[Kgeometry_msgs::msg[m[K’
+    9 |     pose_sub_ = this->create_subscription<geometry_msgs::msg::[01;31m[KPoseWithCovarianceStamped[m[K>(
+      |                                                               [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:9:89:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KPathTracker::create_subscription<<expression error> >(const char [15], int, std::_Bind_helper<false, void (PathTracker::*)(...), PathTracker*, const std::_Placeholder<1>&>::type)[m[K’
+    9 |     pose_sub_ = [01;31m[Kthis->create_subscription<geometry_msgs::msg::PoseWithCovarianceStamped>([m[K
+      |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   10 | [01;31m[K        "estimated_pose", 10,[m[K
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~[m[K                                                            
+   11 | [01;31m[K        std::bind(&PathTracker::poseCallback, this, std::placeholders::_1)[m[K
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K               
+   12 | [01;31m[K    )[m[K;
+      |     [01;31m[K~[m[K                                                                                    
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+                 from [01m[K/home/joao/ros2_ws/src/robot_worlds/include/robot_worlds/PathTracker.hpp:4[m[K:
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:221:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::[01;32m[Kcreate_subscription[m[K(const std::string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+  221 |   [01;36m[Kcreate_subscription[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:221:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:9:89:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+    9 |     pose_sub_ = [01;31m[Kthis->create_subscription<geometry_msgs::msg::PoseWithCovarianceStamped>([m[K
+      |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   10 | [01;31m[K        "estimated_pose", 10,[m[K
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~[m[K                                                            
+   11 | [01;31m[K        std::bind(&PathTracker::poseCallback, this, std::placeholders::_1)[m[K
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K               
+   12 | [01;31m[K    )[m[K;
+      |     [01;31m[K~[m[K                                                                                    
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:[m[K At global scope:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:74:58:[m[K [01;31m[Kerror: [m[K‘[01m[KPoseWithCovarianceStamped[m[K’ in namespace ‘[01m[Kgeometry_msgs::msg[m[K’ does not name a type
+   74 | void PathTracker::poseCallback(const geometry_msgs::msg::[01;31m[KPoseWithCovarianceStamped[m[K::SharedPtr est_pose) {
+      |                                                          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:74:95:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kest_pose[m[K’
+   74 | void PathTracker::poseCallback(const geometry_msgs::msg::PoseWithCovarianceStamped::SharedPtr [01;31m[Kest_pose[m[K) {
+      |                                                                                               [01;31m[K^~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:74:94:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kest_pose[m[K’
+   74 | void PathTracker::poseCallback[34m[K([m[Kconst geometry_msgs::msg::PoseWithCovarianceStamped::SharedPtr[01;31m[K [m[K[32m[Kest_pose[m[K) {
+      |                               [34m[K~[m[K                                                              [01;31m[K^[m[K[32m[K~~~~~~~~[m[K
+      |                                                                                              [32m[K)[m[K
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/PathTracker.cpp:74:95:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kest_pose[m[K’
+   74 | void PathTracker::poseCallback(const geometry_msgs::msg::PoseWithCovarianceStamped::SharedPtr [01;31m[Kest_pose[m[K) {
+      |                                                                                               [01;31m[K^~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/path_tracker.dir/build.make:76: CMakeFiles/path_tracker.dir/src/PathTracker.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/path_tracker.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,10 @@
+[ 57%] Built target path_tracker
+[ 71%] Built target fake_detector
+[ 85%] [32mBuilding CXX object CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o[0m
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:[m[K In member function ‘[01m[Kvirtual void robot_controller::RobotController::[01;32m[Kstep[m[K()[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_worlds/src/RobotController.cpp:109:3:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kif[m[K’
+  109 |   [01;31m[Kif[m[K(spawn_){
+      |   [01;31m[K^~[m[K
+gmake[2]: *** [CMakeFiles/robot_worlds.dir/build.make:76: CMakeFiles/robot_worlds.dir/src/RobotController.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_worlds.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

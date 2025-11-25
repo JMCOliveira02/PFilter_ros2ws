@@ -1,0 +1,39 @@
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:8:5:[m[K [01;31m[Kerror: [m[K‘[01m[KFeaturePointCloud[m[K’ does not name a type
+    8 |     [01;31m[KFeaturePointCloud[m[K MapLoader::feature_cloud_;
+      |     [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:9:32:[m[K [01;31m[Kerror: [m[K‘[01m[KKDTree[m[K’ is not a member of ‘[01m[Kmap_features::MapLoader[m[K’
+    9 |     std::unique_ptr<MapLoader::[01;31m[KKDTree[m[K> MapLoader::kd_tree_ = nullptr;
+      |                                [01;31m[K^~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:9:38:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+    9 |     std::unique_ptr<MapLoader::KDTree[01;31m[K>[m[K MapLoader::kd_tree_ = nullptr;
+      |                                      [01;31m[K^[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:9:38:[m[K [01;31m[Kerror: [m[Ktemplate argument 2 is invalid
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:9:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kint map_features::MapLoader::kd_tree_[m[K’ is not a static data member of ‘[01m[Kclass map_features::MapLoader[m[K’
+    9 |     std::unique_ptr<MapLoader::KDTree> [01;31m[KMapLoader[m[K::kd_tree_ = nullptr;
+      |                                        [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:9:62:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kstd::nullptr_t[m[K’ to ‘[01m[Kint[m[K’ in initialization
+    9 |     std::unique_ptr<MapLoader::KDTree> MapLoader::kd_tree_ = [01;31m[Knullptr[m[K;
+      |                                                              [01;31m[K^~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:[m[K In member function ‘[01m[Kvoid map_features::MapLoader::[01;32m[KloadToGlobalMap[m[K(const std::string&)[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:36:9:[m[K [01;31m[Kerror: [m[K‘[01m[KbuildKDTree[m[K’ was not declared in this scope
+   36 |         [01;31m[KbuildKDTree[m[K();  // Build KD-Tree after loading features
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:[m[K At global scope:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:49:10:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid map_features::MapLoader::[01;32m[KbuildKDTree[m[K()[m[K’
+   49 |     void [01;31m[KMapLoader[m[K::buildKDTree()
+      |          [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:49:10:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid map_features::MapLoader::[01;32m[KbuildKDTree[m[K()[m[K’
+In file included from [01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:1[m[K:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:17:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass map_features::MapLoader[m[K’ defined here
+   17 | class [01;36m[KMapLoader[m[K {
+      |       [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:56:29:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kstd::vector<std::shared_ptr<map_features::Feature> > map_features::MapLoader::[01;32m[KradiusSearch[m[K(double, double, double)[m[K’
+   56 |     std::vector<FeaturePtr> [01;31m[KMapLoader[m[K::radiusSearch(double x, double y, double radius)
+      |                             [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/MapLoader.cpp:56:29:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kstd::vector<std::shared_ptr<map_features::Feature> > map_features::MapLoader::[01;32m[KradiusSearch[m[K(double, double, double)[m[K’
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/include/robot_localization_package/MapLoader.hpp:17:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass map_features::MapLoader[m[K’ defined here
+   17 | class [01;36m[KMapLoader[m[K {
+      |       [01;36m[K^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:90: CMakeFiles/particle_filter.dir/src/MapLoader.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

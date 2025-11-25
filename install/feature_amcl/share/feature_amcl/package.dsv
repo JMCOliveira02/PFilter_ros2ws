@@ -1,0 +1,11 @@
+source;share/feature_amcl/hook/cmake_prefix_path.ps1
+source;share/feature_amcl/hook/cmake_prefix_path.dsv
+source;share/feature_amcl/hook/cmake_prefix_path.sh
+source;share/feature_amcl/hook/ld_library_path_lib.ps1
+source;share/feature_amcl/hook/ld_library_path_lib.dsv
+source;share/feature_amcl/hook/ld_library_path_lib.sh
+source;share/feature_amcl/local_setup.bash
+source;share/feature_amcl/local_setup.dsv
+source;share/feature_amcl/local_setup.ps1
+source;share/feature_amcl/local_setup.sh
+source;share/feature_amcl/local_setup.zsh

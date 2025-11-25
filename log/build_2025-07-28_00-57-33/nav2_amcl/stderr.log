@@ -1,0 +1,12 @@
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:[m[K In member function ‘[01m[Kbool nav2_amcl::AmclNode::[01;32m[KupdateFilter[m[K(const int&, const sensor_msgs::msg::LaserScan_<std::allocator<void> >::ConstSharedPtr&, const pf_vector_t&)[m[K’:
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:1028:73:[m[K [01;31m[Kerror: [m[K‘[01m[Kend_time[m[K’ was not declared in this scope
+ 1028 | ion = std::chrono::duration_cast<std::chrono::microseconds>([01;31m[Kend_time[m[K - start_time);
+      |                                                             [01;31m[K^~~~~~~~[m[K
+
+[01m[K/home/joao/ros2_ws/src/nav2_amcl/src/amcl_node.cpp:1028:84:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart_time[m[K’ was not declared in this scope; did you mean ‘[01m[Kstrptime[m[K’?
+ 1028 | chrono::duration_cast<std::chrono::microseconds>(end_time - [01;31m[Kstart_time[m[K);
+      |                                                             [01;31m[K^~~~~~~~~~[m[K
+      |                                                             [32m[Kstrptime[m[K
+gmake[2]: *** [CMakeFiles/amcl_core.dir/build.make:76: CMakeFiles/amcl_core.dir/src/amcl_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:241: CMakeFiles/amcl_core.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

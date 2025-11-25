@@ -1,0 +1,19 @@
+[3.889s] Invoking command in '/home/joao/ros2_ws/build/mcl': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/mcl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/mcl/build --no-deps symlink_data
+[4.544s] running develop
+[4.910s] running egg_info
+[4.941s] writing mcl.egg-info/PKG-INFO
+[4.941s] writing dependency_links to mcl.egg-info/dependency_links.txt
+[4.942s] writing entry points to mcl.egg-info/entry_points.txt
+[4.942s] writing requirements to mcl.egg-info/requires.txt
+[4.942s] writing top-level names to mcl.egg-info/top_level.txt
+[5.005s] reading manifest file 'mcl.egg-info/SOURCES.txt'
+[5.006s] writing manifest file 'mcl.egg-info/SOURCES.txt'
+[5.040s] running build_ext
+[5.040s] Creating /home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages/mcl.egg-link (link to .)
+[5.041s] Installing mission_controller script to /home/joao/ros2_ws/install/mcl/lib/mcl
+[5.041s] Installing monte_carlo_localizer script to /home/joao/ros2_ws/install/mcl/lib/mcl
+[5.041s] Installing random_bounce script to /home/joao/ros2_ws/install/mcl/lib/mcl
+[5.042s] 
+[5.042s] Installed /home/joao/ros2_ws/build/mcl
+[5.042s] running symlink_data
+[5.133s] Invoked command in '/home/joao/ros2_ws/build/mcl' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/mcl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/mcl/build --no-deps symlink_data

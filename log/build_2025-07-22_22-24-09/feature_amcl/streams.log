@@ -1,0 +1,56 @@
+[0.067s] Invoking command in '/home/joao/ros2_ws/build/feature_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16
+[1.066s] [ 40%] Built target pf_lib
+[1.066s] [ 48%] Built target map_lib
+[1.066s] [ 60%] Built target motions_lib
+[1.066s] [ 80%] Built target sensors_lib
+[1.066s] [ 92%] Built target amcl_core
+[1.066s] [100%] Built target amcl
+[1.095s] Invoked command in '/home/joao/ros2_ws/build/feature_amcl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/joao/ros2_ws/build/feature_amcl -- -j16 -l16
+[1.097s] Invoking command in '/home/joao/ros2_ws/build/feature_amcl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/feature_amcl
+[1.583s] -- Install configuration: "Release"
+[1.583s] -- Execute custom install script
+[1.583s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/libpf_lib.so
+[1.583s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/libmap_lib.so
+[1.583s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/libmotions_lib.so
+[1.583s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/libsensors_lib.so
+[1.583s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/libamcl_core.so
+[1.584s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/lib/feature_amcl/amcl
+[1.584s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/FeatureStruct.hpp
+[1.584s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/MapLoader.hpp
+[1.584s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/amcl_node.hpp
+[1.584s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/angleutils.hpp
+[1.584s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/map/map.hpp
+[1.584s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/motion_model/differential_motion_model.hpp
+[1.585s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/motion_model/motion_model.hpp
+[1.585s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/motion_model/omni_motion_model.hpp
+[1.585s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/pf/eig3.hpp
+[1.585s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/pf/pf.hpp
+[1.585s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/pf/pf_kdtree.hpp
+[1.585s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/pf/pf_pdf.hpp
+[1.585s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/pf/pf_vector.hpp
+[1.585s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/portable_utils.hpp
+[1.586s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/include//feature_amcl/sensors/laser/laser.hpp
+[1.586s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/library_path.sh
+[1.586s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/library_path.dsv
+[1.586s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl//plugins.xml
+[1.587s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/ament_index/resource_index/package_run_dependencies/feature_amcl
+[1.587s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/ament_index/resource_index/parent_prefix_path/feature_amcl
+[1.587s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/ament_prefix_path.sh
+[1.587s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/ament_prefix_path.dsv
+[1.587s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/path.sh
+[1.587s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/environment/path.dsv
+[1.587s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/local_setup.bash
+[1.588s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/local_setup.sh
+[1.588s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/local_setup.zsh
+[1.588s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/local_setup.dsv
+[1.588s] -- Symlinking: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.dsv
+[1.588s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/ament_index/resource_index/packages/feature_amcl
+[1.588s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/ament_index/resource_index/feature_amcl__pluginlib__plugin/feature_amcl
+[1.588s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/ament_index/resource_index/rclcpp_components/feature_amcl
+[1.589s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.589s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/cmake/ament_cmake_export_libraries-extras.cmake
+[1.589s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.589s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/cmake/feature_amclConfig.cmake
+[1.589s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/cmake/feature_amclConfig-version.cmake
+[1.589s] -- Up-to-date symlink: /home/joao/ros2_ws/install/feature_amcl/share/feature_amcl/package.xml
+[1.604s] Invoked command in '/home/joao/ros2_ws/build/feature_amcl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/joao/ros2_ws/install/robot_waypoint_follower:/home/joao/ros2_ws/install/robot_pointnet:/home/joao/ros2_ws/install/robot_feature_detector:/home/joao/ros2_ws/install/mcl:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/joao/ros2_ws/build/feature_amcl

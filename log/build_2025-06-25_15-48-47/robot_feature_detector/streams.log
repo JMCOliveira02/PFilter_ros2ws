@@ -1,0 +1,47 @@
+[1.631s] Invoking command in '/home/joao/ros2_ws/build/robot_feature_detector': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_feature_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/joao/ros2_ws/build/robot_feature_detector/build
+[2.198s] running develop
+[2.667s] Removing /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot-feature-detector.egg-link (link to .)
+[2.782s] Invoked command in '/home/joao/ros2_ws/build/robot_feature_detector' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_feature_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/joao/ros2_ws/build/robot_feature_detector/build
+[2.783s] Invoking command in '/home/joao/ros2_ws/src/robot_feature_detector': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_feature_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_feature_detector build --build-base /home/joao/ros2_ws/build/robot_feature_detector/build install --record /home/joao/ros2_ws/build/robot_feature_detector/install.log --single-version-externally-managed install_data --force
+[3.285s] running egg_info
+[3.327s] writing ../../build/robot_feature_detector/robot_feature_detector.egg-info/PKG-INFO
+[3.328s] writing dependency_links to ../../build/robot_feature_detector/robot_feature_detector.egg-info/dependency_links.txt
+[3.328s] writing entry points to ../../build/robot_feature_detector/robot_feature_detector.egg-info/entry_points.txt
+[3.328s] writing requirements to ../../build/robot_feature_detector/robot_feature_detector.egg-info/requires.txt
+[3.329s] writing top-level names to ../../build/robot_feature_detector/robot_feature_detector.egg-info/top_level.txt
+[3.404s] reading manifest file '../../build/robot_feature_detector/robot_feature_detector.egg-info/SOURCES.txt'
+[3.405s] writing manifest file '../../build/robot_feature_detector/robot_feature_detector.egg-info/SOURCES.txt'
+[3.405s] running build
+[3.406s] running build_py
+[3.406s] creating /home/joao/ros2_ws/build/robot_feature_detector/build
+[3.406s] creating /home/joao/ros2_ws/build/robot_feature_detector/build/lib
+[3.407s] creating /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector
+[3.407s] copying robot_feature_detector/corners3D_utils.py -> /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector
+[3.407s] copying robot_feature_detector/__init__.py -> /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector
+[3.407s] copying robot_feature_detector/corners.py -> /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector
+[3.407s] copying robot_feature_detector/corners3D.py -> /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector
+[3.408s] running install
+[3.416s] running install_lib
+[3.459s] creating /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector
+[3.460s] copying /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector/corners3D_utils.py -> /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector
+[3.460s] copying /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector/__init__.py -> /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector
+[3.460s] copying /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector/corners.py -> /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector
+[3.460s] copying /home/joao/ros2_ws/build/robot_feature_detector/build/lib/robot_feature_detector/corners3D.py -> /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector
+[3.461s] byte-compiling /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector/corners3D_utils.py to corners3D_utils.cpython-312.pyc
+[3.464s] byte-compiling /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector/__init__.py to __init__.cpython-312.pyc
+[3.464s] byte-compiling /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector/corners.py to corners.cpython-312.pyc
+[3.469s] byte-compiling /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector/corners3D.py to corners3D.cpython-312.pyc
+[3.471s] running install_data
+[3.472s] copying rviz/corners_lidar.rviz -> /home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/rviz
+[3.472s] copying rviz/controller_lidar.rviz -> /home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/rviz
+[3.472s] copying launch/corner_launch.py -> /home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/launch
+[3.473s] copying launch/corner3D_launch.py -> /home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector/launch
+[3.473s] copying resource/robot_feature_detector -> /home/joao/ros2_ws/install/robot_feature_detector/share/ament_index/resource_index/packages
+[3.473s] copying package.xml -> /home/joao/ros2_ws/install/robot_feature_detector/share/robot_feature_detector
+[3.473s] running install_egg_info
+[3.512s] Copying ../../build/robot_feature_detector/robot_feature_detector.egg-info to /home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages/robot_feature_detector-0.0.0-py3.12.egg-info
+[3.513s] running install_scripts
+[3.768s] Installing corners script to /home/joao/ros2_ws/install/robot_feature_detector/lib/robot_feature_detector
+[3.769s] Installing corners_3D script to /home/joao/ros2_ws/install/robot_feature_detector/lib/robot_feature_detector
+[3.769s] writing list of installed files to '/home/joao/ros2_ws/build/robot_feature_detector/install.log'
+[3.882s] Invoked command in '/home/joao/ros2_ws/src/robot_feature_detector' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/robot_feature_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/robot_feature_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_feature_detector build --build-base /home/joao/ros2_ws/build/robot_feature_detector/build install --record /home/joao/ros2_ws/build/robot_feature_detector/install.log --single-version-externally-managed install_data --force

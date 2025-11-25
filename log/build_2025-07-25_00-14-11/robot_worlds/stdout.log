@@ -1,0 +1,3 @@
+[ 28%] Built target robot_worlds
+[ 57%] Built target path_tracker
+[ 71%] [32mBuilding CXX object CMakeFiles/fake_detector.dir/src/FakeDetector.cpp.o[0m

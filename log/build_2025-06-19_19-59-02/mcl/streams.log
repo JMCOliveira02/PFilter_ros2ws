@@ -1,0 +1,48 @@
+[4.000s] Invoking command in '/home/joao/ros2_ws/build/mcl': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joao/ros2_ws/build/mcl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joao/ros2_ws/install/mcl/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joao/ros2_ws/build/mcl/build --no-deps symlink_data
+[4.124s] Traceback (most recent call last):
+[4.125s]   File "/home/joao/ros2_ws/build/mcl/setup.py", line 1, in <module>
+[4.125s]     from setuptools import setup
+[4.125s]   File "/usr/lib/python3/dist-packages/setuptools/__init__.py", line 7, in <module>
+[4.130s]     import _distutils_hack.override  # noqa: F401
+[4.130s]     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.131s]   File "/usr/lib/python3/dist-packages/_distutils_hack/override.py", line 1, in <module>
+[4.131s]     __import__('_distutils_hack').do_override()
+[4.146s]   File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 77, in do_override
+[4.146s]     ensure_local_distutils()
+[4.147s]   File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 60, in ensure_local_distutils
+[4.147s]     importlib.import_module('distutils')
+[4.147s]   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[4.147s]     return _bootstrap._gcd_import(name[level:], package, level)
+[4.147s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.148s]   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+[4.148s]   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[4.148s]   File "<frozen importlib._bootstrap>", line 1322, in _find_and_load_unlocked
+[4.148s]   File "<frozen importlib._bootstrap>", line 1262, in _find_spec
+[4.148s]   File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 97, in find_spec
+[4.148s]     return method()
+[4.149s]            ^^^^^^^^
+[4.149s]   File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 108, in spec_for_distutils
+[4.149s]     mod = importlib.import_module('setuptools._distutils')
+[4.149s]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.149s]   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[4.149s]     return _bootstrap._gcd_import(name[level:], package, level)
+[4.150s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.150s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/__init__.py", line 12, in <module>
+[4.150s]     importlib.import_module('_distutils_system_mod')
+[4.150s]   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[4.151s]     return _bootstrap._gcd_import(name[level:], package, level)
+[4.151s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[4.151s]   File "/usr/lib/python3.12/_distutils_system_mod.py", line 15, in <module>
+[4.151s]     import distutils.command.install as orig_install
+[4.151s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/command/install.py", line 12, in <module>
+[4.151s]     from ..core import Command
+[4.152s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/core.py", line 22, in <module>
+[4.152s]     from .dist import Distribution
+[4.152s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/dist.py", line 26, in <module>
+[4.152s]     from .fancy_getopt import FancyGetopt, translate_longopt
+[4.152s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/fancy_getopt.py", line 14, in <module>
+[4.152s]     import getopt
+[4.152s]   File "<frozen importlib._bootstrap>", line 1357, in _find_and_load
+[4.153s]   File "<frozen importlib._bootstrap>", line 421, in __exit__
+[4.153s]   File "<frozen importlib._bootstrap>", line 378, in release
+[4.153s] KeyboardInterrupt

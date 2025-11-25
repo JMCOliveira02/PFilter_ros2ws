@@ -1,0 +1,16 @@
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:[m[K In member function ‘[01m[Kvoid ParticleFilter::[01;32m[KupdatePoseWithOdometry[m[K()[m[K’:
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1009:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kpose_last_odom_x_[m[K’ was not declared in this scope; did you mean ‘[01m[Klast_odom_x_[m[K’?
+ 1009 |     double delta_x_odom = odom_x - [01;31m[Kpose_last_odom_x_[m[K;
+      |                                    [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+      |                                    [32m[Klast_odom_x_[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1010:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kpose_last_odom_y_[m[K’ was not declared in this scope; did you mean ‘[01m[Klast_odom_y_[m[K’?
+ 1010 |     double delta_y_odom = odom_y - [01;31m[Kpose_last_odom_y_[m[K;
+      |                                    [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+      |                                    [32m[Klast_odom_y_[m[K
+[01m[K/home/joao/ros2_ws/src/robot_localization_package/src/particle_filter.cpp:1016:74:[m[K [01;31m[Kerror: [m[K‘[01m[Kpose_last_odom_theta_[m[K’ was not declared in this scope; did you mean ‘[01m[Klast_odom_theta_[m[K’?
+ 1016 | _distance > motion_delta_distance_ || std::abs(odom_theta - [01;31m[Kpose_last_odom_theta_[m[K) > motion_delta_angle_) {
+      |                                                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                             [32m[Klast_odom_theta_[m[K
+gmake[2]: *** [CMakeFiles/particle_filter.dir/build.make:76: CMakeFiles/particle_filter.dir/src/particle_filter.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/particle_filter.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
